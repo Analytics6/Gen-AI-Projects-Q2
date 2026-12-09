@@ -1,0 +1,110 @@
+{
+  "key": "it_service",
+  "title": "IT Service Desk Automation Platform",
+  "brand": "Switch",
+  "color": "#2756a1",
+  "notice": "Local incident simulation. No device commands, account changes or external notifications.",
+  "number": 8,
+  "port": 8108,
+  "actions": [
+    "Open incident",
+    "Request access",
+    "Request incident resolution"
+  ],
+  "inputs": [
+    "Affected service and symptom",
+    "Role and business reason",
+    "Incident ID"
+  ],
+  "example_detail": "VPN unavailable",
+  "hint": "Use fictional service names. Never paste credentials or live incident details.",
+  "sample": {
+    "incident": "INC-51",
+    "status": "Investigating",
+    "impact": 3,
+    "urgency": 2,
+    "target": 240,
+    "elapsed": 195,
+    "assets": [
+      "LT-81",
+      "Dock-22"
+    ],
+    "windows": [
+      [
+        10,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        15,
+        17
+      ]
+    ],
+    "counts": {
+      "VPN": 7,
+      "Mail": 3,
+      "Print": 2
+    }
+  },
+  "agents": [
+    {
+      "id": "incidents",
+      "title": "Incident triage",
+      "keywords": "incident outage severity priority impact",
+      "rule": "The local priority matrix combines impact and urgency. A duty manager reviews critical incidents.",
+      "example": "Calculate incident priority",
+      "expected": "INC-51 Investigating. Priority P2 using impact 3 and urgency 2 on scales of 1 to 3."
+    },
+    {
+      "id": "access",
+      "title": "Access requests",
+      "keywords": "access permission role",
+      "rule": "Record the requested role and justification. Review never provisions a real account.",
+      "example": "How do I request access",
+      "expected": "Submit a role and business justification. Approval only records a simulated decision."
+    },
+    {
+      "id": "sla",
+      "title": "SLA monitoring",
+      "keywords": "sla breach deadline remaining",
+      "rule": "Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work.",
+      "example": "Check remaining SLA minutes",
+      "expected": "Signed SLA minutes remaining 45. Negative means overdue."
+    },
+    {
+      "id": "assets",
+      "title": "Asset register",
+      "keywords": "asset device laptop inventory",
+      "rule": "Only assigned demonstration equipment is visible.",
+      "example": "List my assigned assets",
+      "expected": "Assigned: LT-81, Dock-22."
+    },
+    {
+      "id": "knowledge",
+      "title": "Knowledge desk",
+      "keywords": "vpn connectivity troubleshoot knowledge",
+      "rule": "Check the approved client status and network availability. Record the displayed error code for the desk.",
+      "example": "Help troubleshoot VPN connectivity",
+      "expected": "Record the client status and error code. If connectivity is still affected, open an incident."
+    },
+    {
+      "id": "changes",
+      "title": "Change calendar",
+      "keywords": "change maintenance release",
+      "rule": "Identify overlapping maintenance windows before scheduling work.",
+      "example": "Check maintenance overlap",
+      "expected": "Overlapping hour windows: [([10, 13], [12, 14])]"
+    },
+    {
+      "id": "problems",
+      "title": "Recurring problems",
+      "keywords": "problem recurring pattern help",
+      "rule": "Group related incidents by service and identify the highest count for investigation.",
+      "example": "Find recurring problems",
+      "expected": "Most frequent service: VPN 7 incidents."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "scores": {
+    "route_hit": 1.0,
+    "reference_hit": 1.0,
+    "expected_text": 1.0,
+    "validated": 1.0
+  },
+  "cases": [
+    {
+      "question": "Calculate incident priority",
+      "routes": [
+        "incidents"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "How do I request access",
+      "routes": [
+        "access"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Check remaining SLA minutes",
+      "routes": [
+        "sla"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "List my assigned assets",
+      "routes": [
+        "assets"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Help troubleshoot VPN connectivity",
+      "routes": [
+        "knowledge",
+        "problems"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Check maintenance overlap",
+      "routes": [
+        "changes"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Find recurring problems",
+      "routes": [
+        "problems"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    }
+  ]
+}

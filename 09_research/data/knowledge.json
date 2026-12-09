@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "revenue",
+    "title": "Revenue analysis / Operating rule",
+    "body": "Compare the latest period with the preceding one using the previous period as denominator.  Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D002",
+    "kind": "revenue",
+    "title": "Revenue analysis / Worked example",
+    "body": "Ask \"Calculate revenue growth\". Compare the answer against the signed-in sample record. Period growth 22.73%. Compare the latest period with the preceding one using the previous period as denominator. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D003",
+    "kind": "revenue",
+    "title": "Revenue analysis / Input checklist",
+    "body": "Use only fictional values. Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline. Compare the latest period with the preceding one using the previous period as denominator. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D004",
+    "kind": "revenue",
+    "title": "Revenue analysis / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Submit analyst question requires Research question. Compare the latest period with the preceding one using the previous period as denominator. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D005",
+    "kind": "revenue",
+    "title": "Revenue analysis / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare the latest period with the preceding one using the previous period as denominator. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D006",
+    "kind": "revenue",
+    "title": "Revenue analysis / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare the latest period with the preceding one using the previous period as denominator. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D007",
+    "kind": "revenue",
+    "title": "Revenue analysis / Practice exercise",
+    "body": "Run \"Calculate revenue growth\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare the latest period with the preceding one using the previous period as denominator. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D008",
+    "kind": "revenue",
+    "title": "Revenue analysis / Cross-team exercise",
+    "body": "Combine this question with \"Calculate gross margin\". Verify both routes, both references and one trace. Compare the latest period with the preceding one using the previous period as denominator. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate revenue growth"
+  },
+  {
+    "id": "D009",
+    "kind": "margin",
+    "title": "Margin analysis / Operating rule",
+    "body": "Subtract cost from sales and divide by sales to obtain gross margin.  Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate gross margin"
+  },
+  {
+    "id": "D010",
+    "kind": "margin",
+    "title": "Margin analysis / Worked example",
+    "body": "Ask \"Calculate gross margin\". Compare the answer against the signed-in sample record. Gross margin 40.00%. Subtract cost from sales and divide by sales to obtain gross margin. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate gross margin"
+  },
+  {
+    "id": "D011",
+    "kind": "margin",
+    "title": "Margin analysis / Input checklist",
+    "body": "Use only fictional values. Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline. Subtract cost from sales and divide by sales to obtain gross margin. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate gross margin"
+  },
+  {
+    "id": "D012",
+    "kind": "margin",
+    "title": "Margin analysis / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request report review requires Report title. Subtract cost from sales and divide by sales to obtain gross margin. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate gross margin"
+  },
+  {
+    "id": "D013",
+    "kind": "margin",
+    "title": "Margin analysis / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Subtract cost from sales and divide by sales to obtain gross margin. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate gross margin"
+  },
+  {
+    "id": "D014",
+    "kind": "margin",
+    "title": "Margin analysis / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Subtract cost from sales and divide by sales to obtain gross margin. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate gross margin"
+  },
+  {
+    "id": "D015",
+    "kind": "margin",
+    "title": "Margin analysis / Practice exercise",
+    "body": "Run \"Calculate gross margin\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Subtract cost from sales and divide by sales to obtain gross margin. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Calculate gross margin"
+  },
+  {
+    "id": "D016",
+    "kind": "segments",
+    "title": "Segment comparison / Operating rule",
+    "body": "Rank regions by recorded sales in the same period.  Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Rank regional segments"
+  },
+  {
+    "id": "D017",
+    "kind": "segments",
+    "title": "Segment comparison / Worked example",
+    "body": "Ask \"Rank regional segments\". Compare the answer against the signed-in sample record. Regional sales in INR: North 62,000, South 48,000, West 25,000. Rank regions by recorded sales in the same period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Rank regional segments"
+  },
+  {
+    "id": "D018",
+    "kind": "segments",
+    "title": "Segment comparison / Input checklist",
+    "body": "Use only fictional values. Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline. Rank regions by recorded sales in the same period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Rank regional segments"
+  },
+  {
+    "id": "D019",
+    "kind": "segments",
+    "title": "Segment comparison / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request publication review requires Brief title. Rank regions by recorded sales in the same period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Rank regional segments"
+  },
+  {
+    "id": "D020",
+    "kind": "segments",
+    "title": "Segment comparison / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Rank regions by recorded sales in the same period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Rank regional segments"
+  },
+  {
+    "id": "D021",
+    "kind": "segments",
+    "title": "Segment comparison / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Rank regions by recorded sales in the same period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Rank regional segments"
+  },
+  {
+    "id": "D022",
+    "kind": "segments",
+    "title": "Segment comparison / Practice exercise",
+    "body": "Run \"Rank regional segments\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Rank regions by recorded sales in the same period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Rank regional segments"
+  },
+  {
+    "id": "D023",
+    "kind": "forecast",
+    "title": "Scenario forecast / Operating rule",
+    "body": "Apply the selected percentage change to the latest sales total. This is a scenario assumption.  Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Forecast sales with 8 percent growth"
+  },
+  {
+    "id": "D024",
+    "kind": "forecast",
+    "title": "Scenario forecast / Worked example",
+    "body": "Ask \"Forecast sales with 8 percent growth\". Compare the answer against the signed-in sample record. Scenario sales INR 145,800.00 assuming 8% change. Apply the selected percentage change to the latest sales total. This is a scenario assumption. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Forecast sales with 8 percent growth"
+  },
+  {
+    "id": "D025",
+    "kind": "forecast",
+    "title": "Scenario forecast / Input checklist",
+    "body": "Use only fictional values. Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline. Apply the selected percentage change to the latest sales total. This is a scenario assumption. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Forecast sales with 8 percent growth"
+  },
+  {
+    "id": "D026",
+    "kind": "forecast",
+    "title": "Scenario forecast / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Submit analyst question requires Research question. Apply the selected percentage change to the latest sales total. This is a scenario assumption. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Forecast sales with 8 percent growth"
+  },
+  {
+    "id": "D027",
+    "kind": "forecast",
+    "title": "Scenario forecast / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Apply the selected percentage change to the latest sales total. This is a scenario assumption. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Forecast sales with 8 percent growth"
+  },
+  {
+    "id": "D028",
+    "kind": "forecast",
+    "title": "Scenario forecast / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Apply the selected percentage change to the latest sales total. This is a scenario assumption. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Forecast sales with 8 percent growth"
+  },
+  {
+    "id": "D029",
+    "kind": "forecast",
+    "title": "Scenario forecast / Practice exercise",
+    "body": "Run \"Forecast sales with 8 percent growth\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Apply the selected percentage change to the latest sales total. This is a scenario assumption. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Forecast sales with 8 percent growth"
+  },
+  {
+    "id": "D030",
+    "kind": "anomaly",
+    "title": "Anomaly screening / Operating rule",
+    "body": "Compare the latest value against the previous three periods and flag deviations above twenty percent.  Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Check revenue anomaly"
+  },
+  {
+    "id": "D031",
+    "kind": "anomaly",
+    "title": "Anomaly screening / Worked example",
+    "body": "Ask \"Check revenue anomaly\". Compare the answer against the signed-in sample record. Deviation 30.65% against the preceding three periods. Review flag True. Compare the latest value against the previous three periods and flag deviations above twenty percent. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Check revenue anomaly"
+  },
+  {
+    "id": "D032",
+    "kind": "anomaly",
+    "title": "Anomaly screening / Input checklist",
+    "body": "Use only fictional values. Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline. Compare the latest value against the previous three periods and flag deviations above twenty percent. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Check revenue anomaly"
+  },
+  {
+    "id": "D033",
+    "kind": "anomaly",
+    "title": "Anomaly screening / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request report review requires Report title. Compare the latest value against the previous three periods and flag deviations above twenty percent. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Check revenue anomaly"
+  },
+  {
+    "id": "D034",
+    "kind": "anomaly",
+    "title": "Anomaly screening / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare the latest value against the previous three periods and flag deviations above twenty percent. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Check revenue anomaly"
+  },
+  {
+    "id": "D035",
+    "kind": "anomaly",
+    "title": "Anomaly screening / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare the latest value against the previous three periods and flag deviations above twenty percent. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Check revenue anomaly"
+  },
+  {
+    "id": "D036",
+    "kind": "anomaly",
+    "title": "Anomaly screening / Practice exercise",
+    "body": "Run \"Check revenue anomaly\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare the latest value against the previous three periods and flag deviations above twenty percent. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Check revenue anomaly"
+  },
+  {
+    "id": "D037",
+    "kind": "research",
+    "title": "Evidence retrieval / Operating rule",
+    "body": "Read the cited methods note and verify the metric definition, population and period.  Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Show research methodology"
+  },
+  {
+    "id": "D038",
+    "kind": "research",
+    "title": "Evidence retrieval / Worked example",
+    "body": "Ask \"Show research methodology\". Compare the answer against the signed-in sample record. One fictional business, four quarterly sales totals in INR and the latest regional split. No external research feed. Read the cited methods note and verify the metric definition, population and period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Show research methodology"
+  },
+  {
+    "id": "D039",
+    "kind": "research",
+    "title": "Evidence retrieval / Input checklist",
+    "body": "Use only fictional values. Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline. Read the cited methods note and verify the metric definition, population and period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Show research methodology"
+  },
+  {
+    "id": "D040",
+    "kind": "research",
+    "title": "Evidence retrieval / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request publication review requires Brief title. Read the cited methods note and verify the metric definition, population and period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Show research methodology"
+  },
+  {
+    "id": "D041",
+    "kind": "research",
+    "title": "Evidence retrieval / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Read the cited methods note and verify the metric definition, population and period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Show research methodology"
+  },
+  {
+    "id": "D042",
+    "kind": "research",
+    "title": "Evidence retrieval / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Read the cited methods note and verify the metric definition, population and period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Show research methodology"
+  },
+  {
+    "id": "D043",
+    "kind": "research",
+    "title": "Evidence retrieval / Practice exercise",
+    "body": "Run \"Show research methodology\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Read the cited methods note and verify the metric definition, population and period. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Show research methodology"
+  },
+  {
+    "id": "D044",
+    "kind": "brief",
+    "title": "Executive briefing / Operating rule",
+    "body": "Summarize the latest period, movement and leading region with explicit limitations.  Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Prepare an executive brief"
+  },
+  {
+    "id": "D045",
+    "kind": "brief",
+    "title": "Executive briefing / Worked example",
+    "body": "Ask \"Prepare an executive brief\". Compare the answer against the signed-in sample record. 2026 Q4 sales INR 135,000, preceding period 110,000. Leading region North. Synthetic sample only. Summarize the latest period, movement and leading region with explicit limitations. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Prepare an executive brief"
+  },
+  {
+    "id": "D046",
+    "kind": "brief",
+    "title": "Executive briefing / Input checklist",
+    "body": "Use only fictional values. Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline. Summarize the latest period, movement and leading region with explicit limitations. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Prepare an executive brief"
+  },
+  {
+    "id": "D047",
+    "kind": "brief",
+    "title": "Executive briefing / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Submit analyst question requires Research question. Summarize the latest period, movement and leading region with explicit limitations. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Prepare an executive brief"
+  },
+  {
+    "id": "D048",
+    "kind": "brief",
+    "title": "Executive briefing / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Summarize the latest period, movement and leading region with explicit limitations. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Prepare an executive brief"
+  },
+  {
+    "id": "D049",
+    "kind": "brief",
+    "title": "Executive briefing / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Summarize the latest period, movement and leading region with explicit limitations. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Prepare an executive brief"
+  },
+  {
+    "id": "D050",
+    "kind": "brief",
+    "title": "Executive briefing / Practice exercise",
+    "body": "Run \"Prepare an executive brief\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Summarize the latest period, movement and leading region with explicit limitations. Synthetic internal research only. No live market feeds or investment advice.",
+    "example": "Prepare an executive brief"
+  }
+]

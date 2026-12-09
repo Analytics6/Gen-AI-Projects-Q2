@@ -1,0 +1,94 @@
+{
+  "key": "research",
+  "title": "Enterprise Research and Business Intelligence Assistant",
+  "brand": "Prism",
+  "color": "#704686",
+  "notice": "Synthetic internal research only. No live market feeds or investment advice.",
+  "number": 9,
+  "port": 8109,
+  "actions": [
+    "Submit analyst question",
+    "Request report review",
+    "Request publication review"
+  ],
+  "inputs": [
+    "Research question",
+    "Report title",
+    "Brief title"
+  ],
+  "example_detail": "Explain quarterly margin",
+  "hint": "Ask for a forecast with one signed percentage. Use the Records tab to verify the baseline.",
+  "sample": {
+    "sales": [
+      98000,
+      102000,
+      110000,
+      135000
+    ],
+    "cost": 81000,
+    "regions": {
+      "North": 62000,
+      "South": 48000,
+      "West": 25000
+    },
+    "period": "2026 Q4"
+  },
+  "agents": [
+    {
+      "id": "revenue",
+      "title": "Revenue analysis",
+      "keywords": "revenue sales growth",
+      "rule": "Compare the latest period with the preceding one using the previous period as denominator.",
+      "example": "Calculate revenue growth",
+      "expected": "Period growth 22.73%."
+    },
+    {
+      "id": "margin",
+      "title": "Margin analysis",
+      "keywords": "margin profit cost",
+      "rule": "Subtract cost from sales and divide by sales to obtain gross margin.",
+      "example": "Calculate gross margin",
+      "expected": "Gross margin 40.00%."
+    },
+    {
+      "id": "segments",
+      "title": "Segment comparison",
+      "keywords": "segment region ranking",
+      "rule": "Rank regions by recorded sales in the same period.",
+      "example": "Rank regional segments",
+      "expected": "Regional sales in INR: North 62,000, South 48,000, West 25,000."
+    },
+    {
+      "id": "forecast",
+      "title": "Scenario forecast",
+      "keywords": "forecast scenario projection",
+      "rule": "Apply the selected percentage change to the latest sales total. This is a scenario assumption.",
+      "example": "Forecast sales with 8 percent growth",
+      "expected": "Scenario sales INR 145,800.00 assuming 8% change."
+    },
+    {
+      "id": "anomaly",
+      "title": "Anomaly screening",
+      "keywords": "anomaly outlier deviation",
+      "rule": "Compare the latest value against the previous three periods and flag deviations above twenty percent.",
+      "example": "Check revenue anomaly",
+      "expected": "Deviation 30.65% against the preceding three periods. Review flag True."
+    },
+    {
+      "id": "research",
+      "title": "Evidence retrieval",
+      "keywords": "research evidence source methodology",
+      "rule": "Read the cited methods note and verify the metric definition, population and period.",
+      "example": "Show research methodology",
+      "expected": "One fictional business, four quarterly sales totals in INR and the latest regional split. No external research feed."
+    },
+    {
+      "id": "brief",
+      "title": "Executive briefing",
+      "keywords": "brief summary executive help",
+      "rule": "Summarize the latest period, movement and leading region with explicit limitations.",
+      "example": "Prepare an executive brief",
+      "expected": "2026 Q4 sales INR 135,000, preceding period 110,000. Leading region North. Synthetic sample only."
+    }
+  ]
+}

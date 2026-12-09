@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "route_hit": 1.0,
+    "reference_hit": 1.0,
+    "expected_text": 1.0,
+    "validated": 1.0
+  },
+  "cases": [
+    {
+      "question": "Track my claim",
+      "routes": [
+        "claims"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Show my coverage limit",
+      "routes": [
+        "coverage"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Estimate my settlement after deductible",
+      "routes": [
+        "estimate"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "What evidence is missing",
+      "routes": [
+        "evidence"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Check duplicate flags",
+      "routes": [
+        "review"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Track payment status",
+      "routes": [
+        "payment"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "How do I submit an appeal",
+      "routes": [
+        "appeals"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    }
+  ]
+}

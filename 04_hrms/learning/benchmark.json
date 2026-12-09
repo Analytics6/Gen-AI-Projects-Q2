@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "route_hit": 1.0,
+    "reference_hit": 1.0,
+    "expected_text": 1.0,
+    "validated": 1.0
+  },
+  "cases": [
+    {
+      "question": "Show remaining leave days",
+      "routes": [
+        "leave"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Calculate my net payroll",
+      "routes": [
+        "payroll"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Review attendance hours",
+      "routes": [
+        "attendance"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Show remaining benefits",
+      "routes": [
+        "benefits"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Show training options",
+      "routes": [
+        "learning"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "List onboarding tasks",
+      "routes": [
+        "onboarding"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Explain remote work policy",
+      "routes": [
+        "policy"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    }
+  ]
+}

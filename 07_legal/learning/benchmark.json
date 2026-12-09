@@ -1,0 +1,82 @@
+{
+  "scores": {
+    "route_hit": 1.0,
+    "reference_hit": 1.0,
+    "expected_text": 1.0,
+    "validated": 1.0
+  },
+  "cases": [
+    {
+      "question": "Extract contract clauses",
+      "routes": [
+        "clauses"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Calculate renewal notice deadline",
+      "routes": [
+        "renewal"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Check privacy retention terms",
+      "routes": [
+        "privacy"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Review liability cap",
+      "routes": [
+        "liability"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "List contract obligations",
+      "routes": [
+        "clauses",
+        "obligations"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Check missing compliance terms",
+      "routes": [
+        "compliance"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Compare contract versions",
+      "routes": [
+        "clauses",
+        "research"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    }
+  ]
+}

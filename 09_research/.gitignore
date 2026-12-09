@@ -1,0 +1,10 @@
+runtime/
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+portal/node_modules/
+portal/.next/
+portal/out/
+

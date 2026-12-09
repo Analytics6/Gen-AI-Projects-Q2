@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Revenue analysis / Operating rule",
+    "kind": "revenue"
+  },
+  {
+    "id": "D002",
+    "title": "Revenue analysis / Worked example",
+    "kind": "revenue"
+  },
+  {
+    "id": "D003",
+    "title": "Revenue analysis / Input checklist",
+    "kind": "revenue"
+  },
+  {
+    "id": "D004",
+    "title": "Revenue analysis / Review procedure",
+    "kind": "revenue"
+  },
+  {
+    "id": "D005",
+    "title": "Revenue analysis / Evidence guide",
+    "kind": "revenue"
+  },
+  {
+    "id": "D006",
+    "title": "Revenue analysis / Exception handling",
+    "kind": "revenue"
+  },
+  {
+    "id": "D007",
+    "title": "Revenue analysis / Practice exercise",
+    "kind": "revenue"
+  },
+  {
+    "id": "D008",
+    "title": "Revenue analysis / Cross-team exercise",
+    "kind": "revenue"
+  },
+  {
+    "id": "D009",
+    "title": "Margin analysis / Operating rule",
+    "kind": "margin"
+  },
+  {
+    "id": "D010",
+    "title": "Margin analysis / Worked example",
+    "kind": "margin"
+  },
+  {
+    "id": "D011",
+    "title": "Margin analysis / Input checklist",
+    "kind": "margin"
+  },
+  {
+    "id": "D012",
+    "title": "Margin analysis / Review procedure",
+    "kind": "margin"
+  },
+  {
+    "id": "D013",
+    "title": "Margin analysis / Evidence guide",
+    "kind": "margin"
+  },
+  {
+    "id": "D014",
+    "title": "Margin analysis / Exception handling",
+    "kind": "margin"
+  },
+  {
+    "id": "D015",
+    "title": "Margin analysis / Practice exercise",
+    "kind": "margin"
+  },
+  {
+    "id": "D016",
+    "title": "Segment comparison / Operating rule",
+    "kind": "segments"
+  },
+  {
+    "id": "D017",
+    "title": "Segment comparison / Worked example",
+    "kind": "segments"
+  },
+  {
+    "id": "D018",
+    "title": "Segment comparison / Input checklist",
+    "kind": "segments"
+  },
+  {
+    "id": "D019",
+    "title": "Segment comparison / Review procedure",
+    "kind": "segments"
+  },
+  {
+    "id": "D020",
+    "title": "Segment comparison / Evidence guide",
+    "kind": "segments"
+  },
+  {
+    "id": "D021",
+    "title": "Segment comparison / Exception handling",
+    "kind": "segments"
+  },
+  {
+    "id": "D022",
+    "title": "Segment comparison / Practice exercise",
+    "kind": "segments"
+  },
+  {
+    "id": "D023",
+    "title": "Scenario forecast / Operating rule",
+    "kind": "forecast"
+  },
+  {
+    "id": "D024",
+    "title": "Scenario forecast / Worked example",
+    "kind": "forecast"
+  },
+  {
+    "id": "D025",
+    "title": "Scenario forecast / Input checklist",
+    "kind": "forecast"
+  },
+  {
+    "id": "D026",
+    "title": "Scenario forecast / Review procedure",
+    "kind": "forecast"
+  },
+  {
+    "id": "D027",
+    "title": "Scenario forecast / Evidence guide",
+    "kind": "forecast"
+  },
+  {
+    "id": "D028",
+    "title": "Scenario forecast / Exception handling",
+    "kind": "forecast"
+  },
+  {
+    "id": "D029",
+    "title": "Scenario forecast / Practice exercise",
+    "kind": "forecast"
+  },
+  {
+    "id": "D030",
+    "title": "Anomaly screening / Operating rule",
+    "kind": "anomaly"
+  },
+  {
+    "id": "D031",
+    "title": "Anomaly screening / Worked example",
+    "kind": "anomaly"
+  },
+  {
+    "id": "D032",
+    "title": "Anomaly screening / Input checklist",
+    "kind": "anomaly"
+  },
+  {
+    "id": "D033",
+    "title": "Anomaly screening / Review procedure",
+    "kind": "anomaly"
+  },
+  {
+    "id": "D034",
+    "title": "Anomaly screening / Evidence guide",
+    "kind": "anomaly"
+  },
+  {
+    "id": "D035",
+    "title": "Anomaly screening / Exception handling",
+    "kind": "anomaly"
+  },
+  {
+    "id": "D036",
+    "title": "Anomaly screening / Practice exercise",
+    "kind": "anomaly"
+  },
+  {
+    "id": "D037",
+    "title": "Evidence retrieval / Operating rule",
+    "kind": "research"
+  },
+  {
+    "id": "D038",
+    "title": "Evidence retrieval / Worked example",
+    "kind": "research"
+  },
+  {
+    "id": "D039",
+    "title": "Evidence retrieval / Input checklist",
+    "kind": "research"
+  },
+  {
+    "id": "D040",
+    "title": "Evidence retrieval / Review procedure",
+    "kind": "research"
+  },
+  {
+    "id": "D041",
+    "title": "Evidence retrieval / Evidence guide",
+    "kind": "research"
+  },
+  {
+    "id": "D042",
+    "title": "Evidence retrieval / Exception handling",
+    "kind": "research"
+  },
+  {
+    "id": "D043",
+    "title": "Evidence retrieval / Practice exercise",
+    "kind": "research"
+  },
+  {
+    "id": "D044",
+    "title": "Executive briefing / Operating rule",
+    "kind": "brief"
+  },
+  {
+    "id": "D045",
+    "title": "Executive briefing / Worked example",
+    "kind": "brief"
+  },
+  {
+    "id": "D046",
+    "title": "Executive briefing / Input checklist",
+    "kind": "brief"
+  },
+  {
+    "id": "D047",
+    "title": "Executive briefing / Review procedure",
+    "kind": "brief"
+  },
+  {
+    "id": "D048",
+    "title": "Executive briefing / Evidence guide",
+    "kind": "brief"
+  },
+  {
+    "id": "D049",
+    "title": "Executive briefing / Exception handling",
+    "kind": "brief"
+  },
+  {
+    "id": "D050",
+    "title": "Executive briefing / Practice exercise",
+    "kind": "brief"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "recommend",
+    "title": "Product recommendations / Operating rule",
+    "body": "Rank available items by query match within the stated budget, then by price.  Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D002",
+    "kind": "recommend",
+    "title": "Product recommendations / Worked example",
+    "body": "Ask \"Recommend headphones under 4000\". Compare the answer against the signed-in sample record. Available matches: P1 Orbit headphones INR 2990; P3 Travel headphones INR 3490. Rank available items by query match within the stated budget, then by price. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D003",
+    "kind": "recommend",
+    "title": "Product recommendations / Input checklist",
+    "body": "Use only fictional values. Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review. Rank available items by query match within the stated budget, then by price. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D004",
+    "kind": "recommend",
+    "title": "Product recommendations / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Place demo order requires Product ID for one unit. Rank available items by query match within the stated budget, then by price. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D005",
+    "kind": "recommend",
+    "title": "Product recommendations / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Rank available items by query match within the stated budget, then by price. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D006",
+    "kind": "recommend",
+    "title": "Product recommendations / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Rank available items by query match within the stated budget, then by price. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D007",
+    "kind": "recommend",
+    "title": "Product recommendations / Practice exercise",
+    "body": "Run \"Recommend headphones under 4000\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Rank available items by query match within the stated budget, then by price. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D008",
+    "kind": "recommend",
+    "title": "Product recommendations / Cross-team exercise",
+    "body": "Combine this question with \"Track my order\". Verify both routes, both references and one trace. Rank available items by query match within the stated budget, then by price. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Recommend headphones under 4000"
+  },
+  {
+    "id": "D009",
+    "kind": "orders",
+    "title": "Order tracking / Operating rule",
+    "body": "The order ledger is scoped to the signed-in shopper.  Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Track my order"
+  },
+  {
+    "id": "D010",
+    "kind": "orders",
+    "title": "Order tracking / Worked example",
+    "body": "Ask \"Track my order\". Compare the answer against the signed-in sample record. Orders: O101 Processing, O102 Delivered. The order ledger is scoped to the signed-in shopper. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Track my order"
+  },
+  {
+    "id": "D011",
+    "kind": "orders",
+    "title": "Order tracking / Input checklist",
+    "body": "Use only fictional values. Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review. The order ledger is scoped to the signed-in shopper. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Track my order"
+  },
+  {
+    "id": "D012",
+    "kind": "orders",
+    "title": "Order tracking / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request cancellation requires Processing order ID. The order ledger is scoped to the signed-in shopper. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Track my order"
+  },
+  {
+    "id": "D013",
+    "kind": "orders",
+    "title": "Order tracking / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The order ledger is scoped to the signed-in shopper. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Track my order"
+  },
+  {
+    "id": "D014",
+    "kind": "orders",
+    "title": "Order tracking / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The order ledger is scoped to the signed-in shopper. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Track my order"
+  },
+  {
+    "id": "D015",
+    "kind": "orders",
+    "title": "Order tracking / Practice exercise",
+    "body": "Run \"Track my order\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The order ledger is scoped to the signed-in shopper. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Track my order"
+  },
+  {
+    "id": "D016",
+    "kind": "stock",
+    "title": "Inventory / Operating rule",
+    "body": "Available units exclude completed reservations. Approval checks inventory again.  Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Check stock availability"
+  },
+  {
+    "id": "D017",
+    "kind": "stock",
+    "title": "Inventory / Worked example",
+    "body": "Ask \"Check stock availability\". Compare the answer against the signed-in sample record. Units: P1 Orbit headphones 8, P2 Studio headphones 4, P3 Travel headphones 3, P4 Mini speaker 0, P5 Compact keyboard 9. Available units exclude completed reservations. Approval checks inventory again. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Check stock availability"
+  },
+  {
+    "id": "D018",
+    "kind": "stock",
+    "title": "Inventory / Input checklist",
+    "body": "Use only fictional values. Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review. Available units exclude completed reservations. Approval checks inventory again. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Check stock availability"
+  },
+  {
+    "id": "D019",
+    "kind": "stock",
+    "title": "Inventory / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request return requires Delivered order ID. Available units exclude completed reservations. Approval checks inventory again. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Check stock availability"
+  },
+  {
+    "id": "D020",
+    "kind": "stock",
+    "title": "Inventory / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Available units exclude completed reservations. Approval checks inventory again. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Check stock availability"
+  },
+  {
+    "id": "D021",
+    "kind": "stock",
+    "title": "Inventory / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Available units exclude completed reservations. Approval checks inventory again. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Check stock availability"
+  },
+  {
+    "id": "D022",
+    "kind": "stock",
+    "title": "Inventory / Practice exercise",
+    "body": "Run \"Check stock availability\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Available units exclude completed reservations. Approval checks inventory again. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Check stock availability"
+  },
+  {
+    "id": "D023",
+    "kind": "returns",
+    "title": "Returns / Operating rule",
+    "body": "Only delivered sample orders can enter return review.  Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain return eligibility"
+  },
+  {
+    "id": "D024",
+    "kind": "returns",
+    "title": "Returns / Worked example",
+    "body": "Ask \"Explain return eligibility\". Compare the answer against the signed-in sample record. Eligible for simulated return review: O102. Only delivered sample orders can enter return review. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain return eligibility"
+  },
+  {
+    "id": "D025",
+    "kind": "returns",
+    "title": "Returns / Input checklist",
+    "body": "Use only fictional values. Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review. Only delivered sample orders can enter return review. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain return eligibility"
+  },
+  {
+    "id": "D026",
+    "kind": "returns",
+    "title": "Returns / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Place demo order requires Product ID for one unit. Only delivered sample orders can enter return review. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain return eligibility"
+  },
+  {
+    "id": "D027",
+    "kind": "returns",
+    "title": "Returns / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Only delivered sample orders can enter return review. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain return eligibility"
+  },
+  {
+    "id": "D028",
+    "kind": "returns",
+    "title": "Returns / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Only delivered sample orders can enter return review. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain return eligibility"
+  },
+  {
+    "id": "D029",
+    "kind": "returns",
+    "title": "Returns / Practice exercise",
+    "body": "Run \"Explain return eligibility\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Only delivered sample orders can enter return review. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain return eligibility"
+  },
+  {
+    "id": "D030",
+    "kind": "rewards",
+    "title": "Rewards / Operating rule",
+    "body": "A hundred demo points correspond to one voucher unit.  Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Show my reward points"
+  },
+  {
+    "id": "D031",
+    "kind": "rewards",
+    "title": "Rewards / Worked example",
+    "body": "Ask \"Show my reward points\". Compare the answer against the signed-in sample record. 420 points, equivalent to 4 whole demo voucher units. A hundred demo points correspond to one voucher unit. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Show my reward points"
+  },
+  {
+    "id": "D032",
+    "kind": "rewards",
+    "title": "Rewards / Input checklist",
+    "body": "Use only fictional values. Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review. A hundred demo points correspond to one voucher unit. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Show my reward points"
+  },
+  {
+    "id": "D033",
+    "kind": "rewards",
+    "title": "Rewards / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request cancellation requires Processing order ID. A hundred demo points correspond to one voucher unit. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Show my reward points"
+  },
+  {
+    "id": "D034",
+    "kind": "rewards",
+    "title": "Rewards / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. A hundred demo points correspond to one voucher unit. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Show my reward points"
+  },
+  {
+    "id": "D035",
+    "kind": "rewards",
+    "title": "Rewards / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. A hundred demo points correspond to one voucher unit. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Show my reward points"
+  },
+  {
+    "id": "D036",
+    "kind": "rewards",
+    "title": "Rewards / Practice exercise",
+    "body": "Run \"Show my reward points\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. A hundred demo points correspond to one voucher unit. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Show my reward points"
+  },
+  {
+    "id": "D037",
+    "kind": "shipping",
+    "title": "Shipping options / Operating rule",
+    "body": "The sample standard service takes three to five working days after dispatch.  Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain shipping options"
+  },
+  {
+    "id": "D038",
+    "kind": "shipping",
+    "title": "Shipping options / Worked example",
+    "body": "Ask \"Explain shipping options\". Compare the answer against the signed-in sample record. Standard delivery takes three to five working days after dispatch. The sample standard service takes three to five working days after dispatch. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain shipping options"
+  },
+  {
+    "id": "D039",
+    "kind": "shipping",
+    "title": "Shipping options / Input checklist",
+    "body": "Use only fictional values. Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review. The sample standard service takes three to five working days after dispatch. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain shipping options"
+  },
+  {
+    "id": "D040",
+    "kind": "shipping",
+    "title": "Shipping options / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request return requires Delivered order ID. The sample standard service takes three to five working days after dispatch. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain shipping options"
+  },
+  {
+    "id": "D041",
+    "kind": "shipping",
+    "title": "Shipping options / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The sample standard service takes three to five working days after dispatch. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain shipping options"
+  },
+  {
+    "id": "D042",
+    "kind": "shipping",
+    "title": "Shipping options / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The sample standard service takes three to five working days after dispatch. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain shipping options"
+  },
+  {
+    "id": "D043",
+    "kind": "shipping",
+    "title": "Shipping options / Practice exercise",
+    "body": "Run \"Explain shipping options\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The sample standard service takes three to five working days after dispatch. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain shipping options"
+  },
+  {
+    "id": "D044",
+    "kind": "support",
+    "title": "Customer care / Operating rule",
+    "body": "Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled.  Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain cancellation support"
+  },
+  {
+    "id": "D045",
+    "kind": "support",
+    "title": "Customer care / Worked example",
+    "body": "Ask \"Explain cancellation support\". Compare the answer against the signed-in sample record. Choose Request cancellation and enter a processing order ID. Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain cancellation support"
+  },
+  {
+    "id": "D046",
+    "kind": "support",
+    "title": "Customer care / Input checklist",
+    "body": "Use only fictional values. Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review. Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain cancellation support"
+  },
+  {
+    "id": "D047",
+    "kind": "support",
+    "title": "Customer care / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Place demo order requires Product ID for one unit. Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain cancellation support"
+  },
+  {
+    "id": "D048",
+    "kind": "support",
+    "title": "Customer care / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain cancellation support"
+  },
+  {
+    "id": "D049",
+    "kind": "support",
+    "title": "Customer care / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain cancellation support"
+  },
+  {
+    "id": "D050",
+    "kind": "support",
+    "title": "Customer care / Practice exercise",
+    "body": "Run \"Explain cancellation support\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled. Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+    "example": "Explain cancellation support"
+  }
+]

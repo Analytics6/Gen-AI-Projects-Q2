@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "clauses",
+    "title": "Clause extraction / Operating rule",
+    "body": "Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must.  Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D002",
+    "kind": "clauses",
+    "title": "Clause extraction / Worked example",
+    "body": "Ask \"Extract contract clauses\". Compare the answer against the signed-in sample record. Candidate clauses: Vendor shall deliver monthly reports |  Buyer must review within ten days. Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D003",
+    "kind": "clauses",
+    "title": "Clause extraction / Input checklist",
+    "body": "Use only fictional values. To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday. Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D004",
+    "kind": "clauses",
+    "title": "Clause extraction / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request clause review requires Clause label. Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D005",
+    "kind": "clauses",
+    "title": "Clause extraction / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D006",
+    "kind": "clauses",
+    "title": "Clause extraction / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D007",
+    "kind": "clauses",
+    "title": "Clause extraction / Practice exercise",
+    "body": "Run \"Extract contract clauses\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D008",
+    "kind": "clauses",
+    "title": "Clause extraction / Cross-team exercise",
+    "body": "Combine this question with \"Calculate renewal notice deadline\". Verify both routes, both references and one trace. Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Extract contract clauses"
+  },
+  {
+    "id": "D009",
+    "kind": "renewal",
+    "title": "Renewal calendar / Operating rule",
+    "body": "Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually.  Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Calculate renewal notice deadline"
+  },
+  {
+    "id": "D010",
+    "kind": "renewal",
+    "title": "Renewal calendar / Worked example",
+    "body": "Ask \"Calculate renewal notice deadline\". Compare the answer against the signed-in sample record. Review by 2027-05-16, assuming 45 calendar days before expiry. Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Calculate renewal notice deadline"
+  },
+  {
+    "id": "D011",
+    "kind": "renewal",
+    "title": "Renewal calendar / Input checklist",
+    "body": "Use only fictional values. To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday. Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Calculate renewal notice deadline"
+  },
+  {
+    "id": "D012",
+    "kind": "renewal",
+    "title": "Renewal calendar / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request compliance review requires Checklist gap. Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Calculate renewal notice deadline"
+  },
+  {
+    "id": "D013",
+    "kind": "renewal",
+    "title": "Renewal calendar / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Calculate renewal notice deadline"
+  },
+  {
+    "id": "D014",
+    "kind": "renewal",
+    "title": "Renewal calendar / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Calculate renewal notice deadline"
+  },
+  {
+    "id": "D015",
+    "kind": "renewal",
+    "title": "Renewal calendar / Practice exercise",
+    "body": "Run \"Calculate renewal notice deadline\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Calculate renewal notice deadline"
+  },
+  {
+    "id": "D016",
+    "kind": "privacy",
+    "title": "Privacy review / Operating rule",
+    "body": "Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement.  Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check privacy retention terms"
+  },
+  {
+    "id": "D017",
+    "kind": "privacy",
+    "title": "Privacy review / Worked example",
+    "body": "Ask \"Check privacy retention terms\". Compare the answer against the signed-in sample record. Terms present in excerpt: retention. Verify context. Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check privacy retention terms"
+  },
+  {
+    "id": "D018",
+    "kind": "privacy",
+    "title": "Privacy review / Input checklist",
+    "body": "Use only fictional values. To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday. Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check privacy retention terms"
+  },
+  {
+    "id": "D019",
+    "kind": "privacy",
+    "title": "Privacy review / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request renewal review requires Renewal reference. Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check privacy retention terms"
+  },
+  {
+    "id": "D020",
+    "kind": "privacy",
+    "title": "Privacy review / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check privacy retention terms"
+  },
+  {
+    "id": "D021",
+    "kind": "privacy",
+    "title": "Privacy review / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check privacy retention terms"
+  },
+  {
+    "id": "D022",
+    "kind": "privacy",
+    "title": "Privacy review / Practice exercise",
+    "body": "Run \"Check privacy retention terms\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check privacy retention terms"
+  },
+  {
+    "id": "D023",
+    "kind": "liability",
+    "title": "Liability review / Operating rule",
+    "body": "Flag unlimited wording and locate references to liability limits for counsel.  Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Review liability cap"
+  },
+  {
+    "id": "D024",
+    "kind": "liability",
+    "title": "Liability review / Worked example",
+    "body": "Ask \"Review liability cap\". Compare the answer against the signed-in sample record. Counsel review needed. Unlimited wording detected. Flag unlimited wording and locate references to liability limits for counsel. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Review liability cap"
+  },
+  {
+    "id": "D025",
+    "kind": "liability",
+    "title": "Liability review / Input checklist",
+    "body": "Use only fictional values. To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday. Flag unlimited wording and locate references to liability limits for counsel. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Review liability cap"
+  },
+  {
+    "id": "D026",
+    "kind": "liability",
+    "title": "Liability review / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request clause review requires Clause label. Flag unlimited wording and locate references to liability limits for counsel. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Review liability cap"
+  },
+  {
+    "id": "D027",
+    "kind": "liability",
+    "title": "Liability review / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Flag unlimited wording and locate references to liability limits for counsel. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Review liability cap"
+  },
+  {
+    "id": "D028",
+    "kind": "liability",
+    "title": "Liability review / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Flag unlimited wording and locate references to liability limits for counsel. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Review liability cap"
+  },
+  {
+    "id": "D029",
+    "kind": "liability",
+    "title": "Liability review / Practice exercise",
+    "body": "Run \"Review liability cap\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Flag unlimited wording and locate references to liability limits for counsel. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Review liability cap"
+  },
+  {
+    "id": "D030",
+    "kind": "obligations",
+    "title": "Obligation register / Operating rule",
+    "body": "Record the responsible party, deliverable and due date separately.  Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "List contract obligations"
+  },
+  {
+    "id": "D031",
+    "kind": "obligations",
+    "title": "Obligation register / Worked example",
+    "body": "Ask \"List contract obligations\". Compare the answer against the signed-in sample record. Potential duties: Vendor shall deliver monthly reports | Buyer must review within ten days. Record the responsible party, deliverable and due date separately. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "List contract obligations"
+  },
+  {
+    "id": "D032",
+    "kind": "obligations",
+    "title": "Obligation register / Input checklist",
+    "body": "Use only fictional values. To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday. Record the responsible party, deliverable and due date separately. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "List contract obligations"
+  },
+  {
+    "id": "D033",
+    "kind": "obligations",
+    "title": "Obligation register / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request compliance review requires Checklist gap. Record the responsible party, deliverable and due date separately. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "List contract obligations"
+  },
+  {
+    "id": "D034",
+    "kind": "obligations",
+    "title": "Obligation register / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Record the responsible party, deliverable and due date separately. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "List contract obligations"
+  },
+  {
+    "id": "D035",
+    "kind": "obligations",
+    "title": "Obligation register / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Record the responsible party, deliverable and due date separately. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "List contract obligations"
+  },
+  {
+    "id": "D036",
+    "kind": "obligations",
+    "title": "Obligation register / Practice exercise",
+    "body": "Run \"List contract obligations\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Record the responsible party, deliverable and due date separately. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "List contract obligations"
+  },
+  {
+    "id": "D037",
+    "kind": "compliance",
+    "title": "Checklist comparison / Operating rule",
+    "body": "Compare text with the internal training checklist. Keyword presence cannot establish compliance.  Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check missing compliance terms"
+  },
+  {
+    "id": "D038",
+    "kind": "compliance",
+    "title": "Checklist comparison / Worked example",
+    "body": "Ask \"Check missing compliance terms\". Compare the answer against the signed-in sample record. Checklist terms absent from this excerpt: deletion, audit, notice. Review the full agreement. Compare text with the internal training checklist. Keyword presence cannot establish compliance. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check missing compliance terms"
+  },
+  {
+    "id": "D039",
+    "kind": "compliance",
+    "title": "Checklist comparison / Input checklist",
+    "body": "Use only fictional values. To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday. Compare text with the internal training checklist. Keyword presence cannot establish compliance. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check missing compliance terms"
+  },
+  {
+    "id": "D040",
+    "kind": "compliance",
+    "title": "Checklist comparison / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request renewal review requires Renewal reference. Compare text with the internal training checklist. Keyword presence cannot establish compliance. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check missing compliance terms"
+  },
+  {
+    "id": "D041",
+    "kind": "compliance",
+    "title": "Checklist comparison / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare text with the internal training checklist. Keyword presence cannot establish compliance. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check missing compliance terms"
+  },
+  {
+    "id": "D042",
+    "kind": "compliance",
+    "title": "Checklist comparison / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare text with the internal training checklist. Keyword presence cannot establish compliance. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check missing compliance terms"
+  },
+  {
+    "id": "D043",
+    "kind": "compliance",
+    "title": "Checklist comparison / Practice exercise",
+    "body": "Run \"Check missing compliance terms\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare text with the internal training checklist. Keyword presence cannot establish compliance. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Check missing compliance terms"
+  },
+  {
+    "id": "D044",
+    "kind": "research",
+    "title": "Document comparison / Operating rule",
+    "body": "Compare the current excerpt against the baseline sentence by sentence.  Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Compare contract versions"
+  },
+  {
+    "id": "D045",
+    "kind": "research",
+    "title": "Document comparison / Worked example",
+    "body": "Ask \"Compare contract versions\". Compare the answer against the signed-in sample record. Added: ['Buyer must review within ten days', 'Liability is unlimited', 'Retention is twelve months', 'Vendor shall deliver monthly reports'] Removed: ['Liability is capped', 'Vendor shall deliver quarterly reports'] Compare the current excerpt against the baseline sentence by sentence. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Compare contract versions"
+  },
+  {
+    "id": "D046",
+    "kind": "research",
+    "title": "Document comparison / Input checklist",
+    "body": "Use only fictional values. To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday. Compare the current excerpt against the baseline sentence by sentence. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Compare contract versions"
+  },
+  {
+    "id": "D047",
+    "kind": "research",
+    "title": "Document comparison / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request clause review requires Clause label. Compare the current excerpt against the baseline sentence by sentence. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Compare contract versions"
+  },
+  {
+    "id": "D048",
+    "kind": "research",
+    "title": "Document comparison / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare the current excerpt against the baseline sentence by sentence. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Compare contract versions"
+  },
+  {
+    "id": "D049",
+    "kind": "research",
+    "title": "Document comparison / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare the current excerpt against the baseline sentence by sentence. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Compare contract versions"
+  },
+  {
+    "id": "D050",
+    "kind": "research",
+    "title": "Document comparison / Practice exercise",
+    "body": "Run \"Compare contract versions\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare the current excerpt against the baseline sentence by sentence. Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+    "example": "Compare contract versions"
+  }
+]

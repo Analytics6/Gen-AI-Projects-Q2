@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "forecast",
+    "title": "Demand forecast / Operating rule",
+    "body": "The next daily forecast is the arithmetic mean of the last seven observations.  Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D002",
+    "kind": "forecast",
+    "title": "Demand forecast / Worked example",
+    "body": "Ask \"Forecast daily demand\". Compare the answer against the signed-in sample record. Mean demand 20.00 units per day over the last week. The next daily forecast is the arithmetic mean of the last seven observations. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D003",
+    "kind": "forecast",
+    "title": "Demand forecast / Input checklist",
+    "body": "Use only fictional values. The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units. The next daily forecast is the arithmetic mean of the last seven observations. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D004",
+    "kind": "forecast",
+    "title": "Demand forecast / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Raise purchase request requires Whole units to add to inbound. The next daily forecast is the arithmetic mean of the last seven observations. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D005",
+    "kind": "forecast",
+    "title": "Demand forecast / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The next daily forecast is the arithmetic mean of the last seven observations. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D006",
+    "kind": "forecast",
+    "title": "Demand forecast / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The next daily forecast is the arithmetic mean of the last seven observations. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D007",
+    "kind": "forecast",
+    "title": "Demand forecast / Practice exercise",
+    "body": "Run \"Forecast daily demand\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The next daily forecast is the arithmetic mean of the last seven observations. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D008",
+    "kind": "forecast",
+    "title": "Demand forecast / Cross-team exercise",
+    "body": "Combine this question with \"Calculate reorder quantity\". Verify both routes, both references and one trace. The next daily forecast is the arithmetic mean of the last seven observations. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Forecast daily demand"
+  },
+  {
+    "id": "D009",
+    "kind": "reorder",
+    "title": "Replenishment / Operating rule",
+    "body": "Cover lead time plus review days, add safety stock and subtract on-hand and inbound units.  Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate reorder quantity"
+  },
+  {
+    "id": "D010",
+    "kind": "reorder",
+    "title": "Replenishment / Worked example",
+    "body": "Ask \"Calculate reorder quantity\". Compare the answer against the signed-in sample record. Suggested order for W-21: 90 units including safety stock. Cover lead time plus review days, add safety stock and subtract on-hand and inbound units. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate reorder quantity"
+  },
+  {
+    "id": "D011",
+    "kind": "reorder",
+    "title": "Replenishment / Input checklist",
+    "body": "Use only fictional values. The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units. Cover lead time plus review days, add safety stock and subtract on-hand and inbound units. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate reorder quantity"
+  },
+  {
+    "id": "D012",
+    "kind": "reorder",
+    "title": "Replenishment / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request stock count requires Count location. Cover lead time plus review days, add safety stock and subtract on-hand and inbound units. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate reorder quantity"
+  },
+  {
+    "id": "D013",
+    "kind": "reorder",
+    "title": "Replenishment / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Cover lead time plus review days, add safety stock and subtract on-hand and inbound units. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate reorder quantity"
+  },
+  {
+    "id": "D014",
+    "kind": "reorder",
+    "title": "Replenishment / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Cover lead time plus review days, add safety stock and subtract on-hand and inbound units. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate reorder quantity"
+  },
+  {
+    "id": "D015",
+    "kind": "reorder",
+    "title": "Replenishment / Practice exercise",
+    "body": "Run \"Calculate reorder quantity\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Cover lead time plus review days, add safety stock and subtract on-hand and inbound units. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate reorder quantity"
+  },
+  {
+    "id": "D016",
+    "kind": "stock",
+    "title": "Stock coverage / Operating rule",
+    "body": "Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded.  Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate inventory coverage"
+  },
+  {
+    "id": "D017",
+    "kind": "stock",
+    "title": "Stock coverage / Worked example",
+    "body": "Ask \"Calculate inventory coverage\". Compare the answer against the signed-in sample record. 3.75 days on hand, excluding 25 inbound units. Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate inventory coverage"
+  },
+  {
+    "id": "D018",
+    "kind": "stock",
+    "title": "Stock coverage / Input checklist",
+    "body": "Use only fictional values. The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units. Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate inventory coverage"
+  },
+  {
+    "id": "D019",
+    "kind": "stock",
+    "title": "Stock coverage / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request supplier review requires Supplier name. Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate inventory coverage"
+  },
+  {
+    "id": "D020",
+    "kind": "stock",
+    "title": "Stock coverage / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate inventory coverage"
+  },
+  {
+    "id": "D021",
+    "kind": "stock",
+    "title": "Stock coverage / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate inventory coverage"
+  },
+  {
+    "id": "D022",
+    "kind": "stock",
+    "title": "Stock coverage / Practice exercise",
+    "body": "Run \"Calculate inventory coverage\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate inventory coverage"
+  },
+  {
+    "id": "D023",
+    "kind": "suppliers",
+    "title": "Supplier performance / Operating rule",
+    "body": "Rank vendors by observed on-time share and show the sample size.  Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Compare supplier performance"
+  },
+  {
+    "id": "D024",
+    "kind": "suppliers",
+    "title": "Supplier performance / Worked example",
+    "body": "Ask \"Compare supplier performance\". Compare the answer against the signed-in sample record. On-time ranking: North 94.0% of 50, East 87.5% of 40. Rank vendors by observed on-time share and show the sample size. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Compare supplier performance"
+  },
+  {
+    "id": "D025",
+    "kind": "suppliers",
+    "title": "Supplier performance / Input checklist",
+    "body": "Use only fictional values. The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units. Rank vendors by observed on-time share and show the sample size. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Compare supplier performance"
+  },
+  {
+    "id": "D026",
+    "kind": "suppliers",
+    "title": "Supplier performance / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Raise purchase request requires Whole units to add to inbound. Rank vendors by observed on-time share and show the sample size. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Compare supplier performance"
+  },
+  {
+    "id": "D027",
+    "kind": "suppliers",
+    "title": "Supplier performance / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Rank vendors by observed on-time share and show the sample size. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Compare supplier performance"
+  },
+  {
+    "id": "D028",
+    "kind": "suppliers",
+    "title": "Supplier performance / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Rank vendors by observed on-time share and show the sample size. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Compare supplier performance"
+  },
+  {
+    "id": "D029",
+    "kind": "suppliers",
+    "title": "Supplier performance / Practice exercise",
+    "body": "Run \"Compare supplier performance\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Rank vendors by observed on-time share and show the sample size. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Compare supplier performance"
+  },
+  {
+    "id": "D030",
+    "kind": "logistics",
+    "title": "Shipment exceptions / Operating rule",
+    "body": "Compare scheduled and projected arrival days and escalate positive delays.  Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Check shipment delay"
+  },
+  {
+    "id": "D031",
+    "kind": "logistics",
+    "title": "Shipment exceptions / Worked example",
+    "body": "Ask \"Check shipment delay\". Compare the answer against the signed-in sample record. Projected delay 2 days. Compare scheduled and projected arrival days and escalate positive delays. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Check shipment delay"
+  },
+  {
+    "id": "D032",
+    "kind": "logistics",
+    "title": "Shipment exceptions / Input checklist",
+    "body": "Use only fictional values. The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units. Compare scheduled and projected arrival days and escalate positive delays. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Check shipment delay"
+  },
+  {
+    "id": "D033",
+    "kind": "logistics",
+    "title": "Shipment exceptions / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request stock count requires Count location. Compare scheduled and projected arrival days and escalate positive delays. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Check shipment delay"
+  },
+  {
+    "id": "D034",
+    "kind": "logistics",
+    "title": "Shipment exceptions / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare scheduled and projected arrival days and escalate positive delays. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Check shipment delay"
+  },
+  {
+    "id": "D035",
+    "kind": "logistics",
+    "title": "Shipment exceptions / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare scheduled and projected arrival days and escalate positive delays. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Check shipment delay"
+  },
+  {
+    "id": "D036",
+    "kind": "logistics",
+    "title": "Shipment exceptions / Practice exercise",
+    "body": "Run \"Check shipment delay\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare scheduled and projected arrival days and escalate positive delays. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Check shipment delay"
+  },
+  {
+    "id": "D037",
+    "kind": "quality",
+    "title": "Quality inspection / Operating rule",
+    "body": "Divide rejected units by inspected units and retain the denominator.  Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate defect rate"
+  },
+  {
+    "id": "D038",
+    "kind": "quality",
+    "title": "Quality inspection / Worked example",
+    "body": "Ask \"Calculate defect rate\". Compare the answer against the signed-in sample record. Rejected 4 of 200 units (2.0%). Divide rejected units by inspected units and retain the denominator. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate defect rate"
+  },
+  {
+    "id": "D039",
+    "kind": "quality",
+    "title": "Quality inspection / Input checklist",
+    "body": "Use only fictional values. The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units. Divide rejected units by inspected units and retain the denominator. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate defect rate"
+  },
+  {
+    "id": "D040",
+    "kind": "quality",
+    "title": "Quality inspection / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request supplier review requires Supplier name. Divide rejected units by inspected units and retain the denominator. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate defect rate"
+  },
+  {
+    "id": "D041",
+    "kind": "quality",
+    "title": "Quality inspection / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Divide rejected units by inspected units and retain the denominator. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate defect rate"
+  },
+  {
+    "id": "D042",
+    "kind": "quality",
+    "title": "Quality inspection / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Divide rejected units by inspected units and retain the denominator. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate defect rate"
+  },
+  {
+    "id": "D043",
+    "kind": "quality",
+    "title": "Quality inspection / Practice exercise",
+    "body": "Run \"Calculate defect rate\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Divide rejected units by inspected units and retain the denominator. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Calculate defect rate"
+  },
+  {
+    "id": "D044",
+    "kind": "cost",
+    "title": "Holding cost / Operating rule",
+    "body": "Multiply on-hand units by unit cost and annual carrying fraction.  Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Estimate annual holding cost"
+  },
+  {
+    "id": "D045",
+    "kind": "cost",
+    "title": "Holding cost / Worked example",
+    "body": "Ask \"Estimate annual holding cost\". Compare the answer against the signed-in sample record. Annual holding estimate INR 1,080.00. Multiply on-hand units by unit cost and annual carrying fraction. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Estimate annual holding cost"
+  },
+  {
+    "id": "D046",
+    "kind": "cost",
+    "title": "Holding cost / Input checklist",
+    "body": "Use only fictional values. The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units. Multiply on-hand units by unit cost and annual carrying fraction. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Estimate annual holding cost"
+  },
+  {
+    "id": "D047",
+    "kind": "cost",
+    "title": "Holding cost / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Raise purchase request requires Whole units to add to inbound. Multiply on-hand units by unit cost and annual carrying fraction. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Estimate annual holding cost"
+  },
+  {
+    "id": "D048",
+    "kind": "cost",
+    "title": "Holding cost / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Multiply on-hand units by unit cost and annual carrying fraction. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Estimate annual holding cost"
+  },
+  {
+    "id": "D049",
+    "kind": "cost",
+    "title": "Holding cost / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Multiply on-hand units by unit cost and annual carrying fraction. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Estimate annual holding cost"
+  },
+  {
+    "id": "D050",
+    "kind": "cost",
+    "title": "Holding cost / Practice exercise",
+    "body": "Run \"Estimate annual holding cost\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Multiply on-hand units by unit cost and annual carrying fraction. Planning simulation only. No supplier commitments or physical inventory movements.",
+    "example": "Estimate annual holding cost"
+  }
+]

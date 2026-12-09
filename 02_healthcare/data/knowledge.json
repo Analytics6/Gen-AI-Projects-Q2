@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "appointments",
+    "title": "Visit scheduling / Operating rule",
+    "body": "Choose a preferred clinic and time. A coordinator must confirm availability separately.  Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D002",
+    "kind": "appointments",
+    "title": "Visit scheduling / Worked example",
+    "body": "Ask \"Show my appointment schedule\". Compare the answer against the signed-in sample record. Fictional visit on 2027-04-16 at 10:30, Cedar desk. Use Requests for scheduling changes. Choose a preferred clinic and time. A coordinator must confirm availability separately. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D003",
+    "kind": "appointments",
+    "title": "Visit scheduling / Input checklist",
+    "body": "Use only fictional values. Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician. Choose a preferred clinic and time. A coordinator must confirm availability separately. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D004",
+    "kind": "appointments",
+    "title": "Visit scheduling / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request appointment requires Preferred date and desk. Choose a preferred clinic and time. A coordinator must confirm availability separately. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D005",
+    "kind": "appointments",
+    "title": "Visit scheduling / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Choose a preferred clinic and time. A coordinator must confirm availability separately. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D006",
+    "kind": "appointments",
+    "title": "Visit scheduling / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Choose a preferred clinic and time. A coordinator must confirm availability separately. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D007",
+    "kind": "appointments",
+    "title": "Visit scheduling / Practice exercise",
+    "body": "Run \"Show my appointment schedule\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Choose a preferred clinic and time. A coordinator must confirm availability separately. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D008",
+    "kind": "appointments",
+    "title": "Visit scheduling / Cross-team exercise",
+    "body": "Combine this question with \"Is my lab report available\". Verify both routes, both references and one trace. Choose a preferred clinic and time. A coordinator must confirm availability separately. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my appointment schedule"
+  },
+  {
+    "id": "D009",
+    "kind": "reports",
+    "title": "Report access / Operating rule",
+    "body": "Only release status is shown. Ask a clinician to explain the report.  Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Is my lab report available"
+  },
+  {
+    "id": "D010",
+    "kind": "reports",
+    "title": "Report access / Worked example",
+    "body": "Ask \"Is my lab report available\". Compare the answer against the signed-in sample record. Available for coordinator release. Contact the care team for interpretation. Only release status is shown. Ask a clinician to explain the report. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Is my lab report available"
+  },
+  {
+    "id": "D011",
+    "kind": "reports",
+    "title": "Report access / Input checklist",
+    "body": "Use only fictional values. Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician. Only release status is shown. Ask a clinician to explain the report. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Is my lab report available"
+  },
+  {
+    "id": "D012",
+    "kind": "reports",
+    "title": "Report access / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request report copy requires Fictional report reference. Only release status is shown. Ask a clinician to explain the report. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Is my lab report available"
+  },
+  {
+    "id": "D013",
+    "kind": "reports",
+    "title": "Report access / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Only release status is shown. Ask a clinician to explain the report. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Is my lab report available"
+  },
+  {
+    "id": "D014",
+    "kind": "reports",
+    "title": "Report access / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Only release status is shown. Ask a clinician to explain the report. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Is my lab report available"
+  },
+  {
+    "id": "D015",
+    "kind": "reports",
+    "title": "Report access / Practice exercise",
+    "body": "Run \"Is my lab report available\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Only release status is shown. Ask a clinician to explain the report. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Is my lab report available"
+  },
+  {
+    "id": "D016",
+    "kind": "coverage",
+    "title": "Visit coverage / Operating rule",
+    "body": "The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed.  Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Check my coverage paperwork"
+  },
+  {
+    "id": "D017",
+    "kind": "coverage",
+    "title": "Visit coverage / Worked example",
+    "body": "Ask \"Check my coverage paperwork\". Compare the answer against the signed-in sample record. Authorization paperwork pending. No coverage guarantee. The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Check my coverage paperwork"
+  },
+  {
+    "id": "D018",
+    "kind": "coverage",
+    "title": "Visit coverage / Input checklist",
+    "body": "Use only fictional values. Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician. The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Check my coverage paperwork"
+  },
+  {
+    "id": "D019",
+    "kind": "coverage",
+    "title": "Visit coverage / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request care callback requires Preferred callback window. The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Check my coverage paperwork"
+  },
+  {
+    "id": "D020",
+    "kind": "coverage",
+    "title": "Visit coverage / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Check my coverage paperwork"
+  },
+  {
+    "id": "D021",
+    "kind": "coverage",
+    "title": "Visit coverage / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Check my coverage paperwork"
+  },
+  {
+    "id": "D022",
+    "kind": "coverage",
+    "title": "Visit coverage / Practice exercise",
+    "body": "Run \"Check my coverage paperwork\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Check my coverage paperwork"
+  },
+  {
+    "id": "D023",
+    "kind": "billing",
+    "title": "Billing desk / Operating rule",
+    "body": "Compare posted charges with recorded payments and request an itemized copy if needed.  Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my billing balance"
+  },
+  {
+    "id": "D024",
+    "kind": "billing",
+    "title": "Billing desk / Worked example",
+    "body": "Ask \"Show my billing balance\". Compare the answer against the signed-in sample record. Sample invoice balance INR 600. Compare posted charges with recorded payments and request an itemized copy if needed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my billing balance"
+  },
+  {
+    "id": "D025",
+    "kind": "billing",
+    "title": "Billing desk / Input checklist",
+    "body": "Use only fictional values. Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician. Compare posted charges with recorded payments and request an itemized copy if needed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my billing balance"
+  },
+  {
+    "id": "D026",
+    "kind": "billing",
+    "title": "Billing desk / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request appointment requires Preferred date and desk. Compare posted charges with recorded payments and request an itemized copy if needed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my billing balance"
+  },
+  {
+    "id": "D027",
+    "kind": "billing",
+    "title": "Billing desk / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare posted charges with recorded payments and request an itemized copy if needed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my billing balance"
+  },
+  {
+    "id": "D028",
+    "kind": "billing",
+    "title": "Billing desk / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare posted charges with recorded payments and request an itemized copy if needed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my billing balance"
+  },
+  {
+    "id": "D029",
+    "kind": "billing",
+    "title": "Billing desk / Practice exercise",
+    "body": "Run \"Show my billing balance\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare posted charges with recorded payments and request an itemized copy if needed. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show my billing balance"
+  },
+  {
+    "id": "D030",
+    "kind": "referrals",
+    "title": "Referral tracking / Operating rule",
+    "body": "The receiving desk records when a referral arrives and assigns a coordinator.  Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Track my referral"
+  },
+  {
+    "id": "D031",
+    "kind": "referrals",
+    "title": "Referral tracking / Worked example",
+    "body": "Ask \"Track my referral\". Compare the answer against the signed-in sample record. Received, coordinator assignment pending. The receiving desk records when a referral arrives and assigns a coordinator. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Track my referral"
+  },
+  {
+    "id": "D032",
+    "kind": "referrals",
+    "title": "Referral tracking / Input checklist",
+    "body": "Use only fictional values. Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician. The receiving desk records when a referral arrives and assigns a coordinator. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Track my referral"
+  },
+  {
+    "id": "D033",
+    "kind": "referrals",
+    "title": "Referral tracking / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request report copy requires Fictional report reference. The receiving desk records when a referral arrives and assigns a coordinator. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Track my referral"
+  },
+  {
+    "id": "D034",
+    "kind": "referrals",
+    "title": "Referral tracking / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The receiving desk records when a referral arrives and assigns a coordinator. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Track my referral"
+  },
+  {
+    "id": "D035",
+    "kind": "referrals",
+    "title": "Referral tracking / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The receiving desk records when a referral arrives and assigns a coordinator. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Track my referral"
+  },
+  {
+    "id": "D036",
+    "kind": "referrals",
+    "title": "Referral tracking / Practice exercise",
+    "body": "Run \"Track my referral\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The receiving desk records when a referral arrives and assigns a coordinator. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Track my referral"
+  },
+  {
+    "id": "D037",
+    "kind": "records",
+    "title": "Record requests / Operating rule",
+    "body": "Request a copy through the review queue and describe the document without personal identifiers.  Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Explain record consent"
+  },
+  {
+    "id": "D038",
+    "kind": "records",
+    "title": "Record requests / Worked example",
+    "body": "Ask \"Explain record consent\". Compare the answer against the signed-in sample record. Use Request report copy. A coordinator checks consent separately. Request a copy through the review queue and describe the document without personal identifiers. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Explain record consent"
+  },
+  {
+    "id": "D039",
+    "kind": "records",
+    "title": "Record requests / Input checklist",
+    "body": "Use only fictional values. Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician. Request a copy through the review queue and describe the document without personal identifiers. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Explain record consent"
+  },
+  {
+    "id": "D040",
+    "kind": "records",
+    "title": "Record requests / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request care callback requires Preferred callback window. Request a copy through the review queue and describe the document without personal identifiers. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Explain record consent"
+  },
+  {
+    "id": "D041",
+    "kind": "records",
+    "title": "Record requests / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Request a copy through the review queue and describe the document without personal identifiers. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Explain record consent"
+  },
+  {
+    "id": "D042",
+    "kind": "records",
+    "title": "Record requests / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Request a copy through the review queue and describe the document without personal identifiers. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Explain record consent"
+  },
+  {
+    "id": "D043",
+    "kind": "records",
+    "title": "Record requests / Practice exercise",
+    "body": "Run \"Explain record consent\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Request a copy through the review queue and describe the document without personal identifiers. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Explain record consent"
+  },
+  {
+    "id": "D044",
+    "kind": "navigation",
+    "title": "Clinic navigation / Operating rule",
+    "body": "Visit the welcome desk for directions and accessibility assistance.  Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show clinic location and hours"
+  },
+  {
+    "id": "D045",
+    "kind": "navigation",
+    "title": "Clinic navigation / Worked example",
+    "body": "Ask \"Show clinic location and hours\". Compare the answer against the signed-in sample record. Building B, weekdays 09:00 to 16:00. Visit the welcome desk for directions and accessibility assistance. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show clinic location and hours"
+  },
+  {
+    "id": "D046",
+    "kind": "navigation",
+    "title": "Clinic navigation / Input checklist",
+    "body": "Use only fictional values. Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician. Visit the welcome desk for directions and accessibility assistance. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show clinic location and hours"
+  },
+  {
+    "id": "D047",
+    "kind": "navigation",
+    "title": "Clinic navigation / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request appointment requires Preferred date and desk. Visit the welcome desk for directions and accessibility assistance. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show clinic location and hours"
+  },
+  {
+    "id": "D048",
+    "kind": "navigation",
+    "title": "Clinic navigation / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Visit the welcome desk for directions and accessibility assistance. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show clinic location and hours"
+  },
+  {
+    "id": "D049",
+    "kind": "navigation",
+    "title": "Clinic navigation / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Visit the welcome desk for directions and accessibility assistance. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show clinic location and hours"
+  },
+  {
+    "id": "D050",
+    "kind": "navigation",
+    "title": "Clinic navigation / Practice exercise",
+    "body": "Run \"Show clinic location and hours\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Visit the welcome desk for directions and accessibility assistance. Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+    "example": "Show clinic location and hours"
+  }
+]

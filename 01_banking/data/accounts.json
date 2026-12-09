@@ -1,0 +1,41 @@
+{
+  "maya": {
+    "principal": 300000,
+    "rate": 9,
+    "months": 36,
+    "income": 82000,
+    "spending": 53000,
+    "balance": 42500,
+    "due": "15th of each month",
+    "deposit": 20000,
+    "years": 3,
+    "deposit_rate": 6,
+    "approved_requests": []
+  },
+  "arjun": {
+    "principal": 300000,
+    "rate": 9,
+    "months": 36,
+    "income": 82000,
+    "spending": 53000,
+    "balance": 43700,
+    "due": "15th of each month",
+    "deposit": 20000,
+    "years": 3,
+    "deposit_rate": 6,
+    "approved_requests": []
+  },
+  "ops": {
+    "principal": 300000,
+    "rate": 9,
+    "months": 36,
+    "income": 82000,
+    "spending": 53000,
+    "balance": 44900,
+    "due": "15th of each month",
+    "deposit": 20000,
+    "years": 3,
+    "deposit_rate": 6,
+    "approved_requests": []
+  }
+}

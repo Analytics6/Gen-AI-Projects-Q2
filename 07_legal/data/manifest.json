@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Clause extraction / Operating rule",
+    "kind": "clauses"
+  },
+  {
+    "id": "D002",
+    "title": "Clause extraction / Worked example",
+    "kind": "clauses"
+  },
+  {
+    "id": "D003",
+    "title": "Clause extraction / Input checklist",
+    "kind": "clauses"
+  },
+  {
+    "id": "D004",
+    "title": "Clause extraction / Review procedure",
+    "kind": "clauses"
+  },
+  {
+    "id": "D005",
+    "title": "Clause extraction / Evidence guide",
+    "kind": "clauses"
+  },
+  {
+    "id": "D006",
+    "title": "Clause extraction / Exception handling",
+    "kind": "clauses"
+  },
+  {
+    "id": "D007",
+    "title": "Clause extraction / Practice exercise",
+    "kind": "clauses"
+  },
+  {
+    "id": "D008",
+    "title": "Clause extraction / Cross-team exercise",
+    "kind": "clauses"
+  },
+  {
+    "id": "D009",
+    "title": "Renewal calendar / Operating rule",
+    "kind": "renewal"
+  },
+  {
+    "id": "D010",
+    "title": "Renewal calendar / Worked example",
+    "kind": "renewal"
+  },
+  {
+    "id": "D011",
+    "title": "Renewal calendar / Input checklist",
+    "kind": "renewal"
+  },
+  {
+    "id": "D012",
+    "title": "Renewal calendar / Review procedure",
+    "kind": "renewal"
+  },
+  {
+    "id": "D013",
+    "title": "Renewal calendar / Evidence guide",
+    "kind": "renewal"
+  },
+  {
+    "id": "D014",
+    "title": "Renewal calendar / Exception handling",
+    "kind": "renewal"
+  },
+  {
+    "id": "D015",
+    "title": "Renewal calendar / Practice exercise",
+    "kind": "renewal"
+  },
+  {
+    "id": "D016",
+    "title": "Privacy review / Operating rule",
+    "kind": "privacy"
+  },
+  {
+    "id": "D017",
+    "title": "Privacy review / Worked example",
+    "kind": "privacy"
+  },
+  {
+    "id": "D018",
+    "title": "Privacy review / Input checklist",
+    "kind": "privacy"
+  },
+  {
+    "id": "D019",
+    "title": "Privacy review / Review procedure",
+    "kind": "privacy"
+  },
+  {
+    "id": "D020",
+    "title": "Privacy review / Evidence guide",
+    "kind": "privacy"
+  },
+  {
+    "id": "D021",
+    "title": "Privacy review / Exception handling",
+    "kind": "privacy"
+  },
+  {
+    "id": "D022",
+    "title": "Privacy review / Practice exercise",
+    "kind": "privacy"
+  },
+  {
+    "id": "D023",
+    "title": "Liability review / Operating rule",
+    "kind": "liability"
+  },
+  {
+    "id": "D024",
+    "title": "Liability review / Worked example",
+    "kind": "liability"
+  },
+  {
+    "id": "D025",
+    "title": "Liability review / Input checklist",
+    "kind": "liability"
+  },
+  {
+    "id": "D026",
+    "title": "Liability review / Review procedure",
+    "kind": "liability"
+  },
+  {
+    "id": "D027",
+    "title": "Liability review / Evidence guide",
+    "kind": "liability"
+  },
+  {
+    "id": "D028",
+    "title": "Liability review / Exception handling",
+    "kind": "liability"
+  },
+  {
+    "id": "D029",
+    "title": "Liability review / Practice exercise",
+    "kind": "liability"
+  },
+  {
+    "id": "D030",
+    "title": "Obligation register / Operating rule",
+    "kind": "obligations"
+  },
+  {
+    "id": "D031",
+    "title": "Obligation register / Worked example",
+    "kind": "obligations"
+  },
+  {
+    "id": "D032",
+    "title": "Obligation register / Input checklist",
+    "kind": "obligations"
+  },
+  {
+    "id": "D033",
+    "title": "Obligation register / Review procedure",
+    "kind": "obligations"
+  },
+  {
+    "id": "D034",
+    "title": "Obligation register / Evidence guide",
+    "kind": "obligations"
+  },
+  {
+    "id": "D035",
+    "title": "Obligation register / Exception handling",
+    "kind": "obligations"
+  },
+  {
+    "id": "D036",
+    "title": "Obligation register / Practice exercise",
+    "kind": "obligations"
+  },
+  {
+    "id": "D037",
+    "title": "Checklist comparison / Operating rule",
+    "kind": "compliance"
+  },
+  {
+    "id": "D038",
+    "title": "Checklist comparison / Worked example",
+    "kind": "compliance"
+  },
+  {
+    "id": "D039",
+    "title": "Checklist comparison / Input checklist",
+    "kind": "compliance"
+  },
+  {
+    "id": "D040",
+    "title": "Checklist comparison / Review procedure",
+    "kind": "compliance"
+  },
+  {
+    "id": "D041",
+    "title": "Checklist comparison / Evidence guide",
+    "kind": "compliance"
+  },
+  {
+    "id": "D042",
+    "title": "Checklist comparison / Exception handling",
+    "kind": "compliance"
+  },
+  {
+    "id": "D043",
+    "title": "Checklist comparison / Practice exercise",
+    "kind": "compliance"
+  },
+  {
+    "id": "D044",
+    "title": "Document comparison / Operating rule",
+    "kind": "research"
+  },
+  {
+    "id": "D045",
+    "title": "Document comparison / Worked example",
+    "kind": "research"
+  },
+  {
+    "id": "D046",
+    "title": "Document comparison / Input checklist",
+    "kind": "research"
+  },
+  {
+    "id": "D047",
+    "title": "Document comparison / Review procedure",
+    "kind": "research"
+  },
+  {
+    "id": "D048",
+    "title": "Document comparison / Evidence guide",
+    "kind": "research"
+  },
+  {
+    "id": "D049",
+    "title": "Document comparison / Exception handling",
+    "kind": "research"
+  },
+  {
+    "id": "D050",
+    "title": "Document comparison / Practice exercise",
+    "kind": "research"
+  }
+]

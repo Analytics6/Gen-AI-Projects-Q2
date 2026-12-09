@@ -1,0 +1,1058 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Insurance Claims Processing Multi-Agent Platform</title><style>*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:#183233;font:16px/1.7 system-ui}header{background:#113639;color:#d9f898;padding:16px 4vw;font-weight:700}main{max-width:1380px;margin:auto;display:grid;grid-template-columns:275px minmax(0,1fr);gap:35px;padding:28px}aside{position:sticky;top:10px;height:95vh;overflow:auto;font-size:14px}aside ul{list-style:none;padding-left:7px}aside li{margin:9px 0}article{background:white;padding:4vw;min-width:0;border-radius:16px;overflow-wrap:anywhere}h1{font:44px Georgia;margin-top:0}h2{margin-top:55px;border-top:2px solid #c9ded7;padding-top:24px;line-height:1.25}h3{margin-top:32px;color:#106454}a{color:#09675e}pre{background:#142c35;color:#dcf0ee;padding:18px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;padding:11px;vertical-align:top;border-bottom:1px solid #dae4e2}th{background:#e3efe8}.stages{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.stages span{background:#e1f0e6;padding:9px;border-radius:8px;font-weight:600}button{padding:9px;border:1px solid #aec6bc;border-radius:8px;cursor:pointer;background:white}@media(max-width:800px){main{display:block;padding:10px}aside{position:static;height:auto}h1{font-size:32px}table{display:block;overflow:auto}}@media print{aside,header{display:none}main{display:block;padding:0}article{padding:0}body{font-size:11pt}pre{color:black;background:white}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style><header>Shelter / Engineering handbook</header><main><aside><button onclick="window.print()">Print or save PDF</button><div class="toc">
+<ul>
+<li><a href="#insurance-claims-processing-multi-agent-platform">Insurance Claims Processing Multi-Agent Platform</a><ul>
+<li><a href="#start-here">Start here</a></li>
+<li><a href="#first-exercise">First exercise</a></li>
+<li><a href="#specialists-and-source-files">Specialists and source files</a></li>
+<li><a href="#review-choices">Review choices</a></li>
+<li><a href="#architecture-and-file-map">Architecture and file map</a></li>
+<li><a href="#api-exercise">API exercise</a></li>
+<li><a href="#data-tests-and-reproducibility">Data, tests and reproducibility</a></li>
+<li><a href="#frontend-and-containers">Frontend and containers</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#how-a-request-travels-through-the-application">How a request travels through the application</a></li>
+<li><a href="#review-transactions">Review transactions</a></li>
+<li><a href="#http-reference">HTTP reference</a></li>
+<li><a href="#trace-investigation-lab">Trace investigation lab</a></li>
+<li><a href="#configuration-and-operating-limits">Configuration and operating limits</a></li>
+<li><a href="#reading-recorded-execution">Reading recorded execution</a></li>
+<li><a href="#seven-worked-requests">Seven worked requests</a></li>
+<li><a href="#recorded-request-catalogue">Recorded request catalogue</a></li>
+<li><a href="#evaluation-results">Evaluation results</a></li>
+<li><a href="#source-index">Source index</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</aside><article><h1 id="insurance-claims-processing-multi-agent-platform">Insurance Claims Processing Multi-Agent Platform</h1>
+<p>Shelter is an independent, local teaching application. Illustrative claim estimates only. No coverage decisions or payments.</p>
+<h2 id="start-here">Start here</h2>
+<p>Open <strong>learning/explorer.html</strong> directly for animated execution, or <strong>learning/guide.html</strong> for the illustrated handbook. Both work offline. The application requires Python 3.12 and package installation on first use. The compiled Next.js portal is included.</p>
+<p>On Windows extract the entire folder and double-click <strong>Start-Project.cmd</strong>. Keep the console open. The launcher opens the portal and explorer. Stop with Ctrl+C. For a manual start from this directory use a fresh virtual environment.</p>
+<pre><code class="language-powershell">py -3.12 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m uvicorn main:app --host 127.0.0.1 --port 8103
+</code></pre>
+<p>Open <a href="http://127.0.0.1:8103/">the portal</a>, <a href="http://127.0.0.1:8103/docs">API schemas</a> or <a href="http://127.0.0.1:8103/api/health">readiness</a>. Readiness should report 50 documents. The accounts <strong>maya</strong> and <strong>arjun</strong> have separate records. <strong>ops</strong> reviews requests. All use the local demonstration password <strong>fieldday123</strong>.</p>
+<h2 id="first-exercise">First exercise</h2>
+<ol>
+<li>Sign in as Maya and ask <strong>Track my claim</strong>.</li>
+<li>On a fresh database expect “CL-410 is Evidence pending.” with a reference and a trace. Inspect the PDF and compare the calculation with Records.</li>
+<li>Ask “Show my coverage limit” and then combine the two questions. Inspect both specialist calls in the trace.</li>
+<li>In Requests choose <strong>File claim notice</strong>, enter <strong>Demo luggage damage</strong> and confirm. Inspect the pending case.</li>
+<li>Sign out, enter as ops and approve the demonstration. Inspect Operations. Return to Maya and compare Requests and Records.</li>
+<li>Use Arjun to verify isolation. Rate an answer and inspect the local aggregate as ops.</li>
+</ol>
+<p>Use the incident reference in the request and describe only fictional evidence.</p>
+<h2 id="specialists-and-source-files">Specialists and source files</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Example</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>agents/claims.py</td>
+<td>Track my claim</td>
+<td>Record the incident reference and a short description. A reviewer checks the notice before investigation.</td>
+</tr>
+<tr>
+<td>agents/coverage.py</td>
+<td>Show my coverage limit</td>
+<td>Use the fictional schedule to identify the limit. Exclusions still require review.</td>
+</tr>
+<tr>
+<td>agents/estimate.py</td>
+<td>Estimate my settlement after deductible</td>
+<td>Subtract the deductible from the reported loss, floor at zero and cap at the sample limit.</td>
+</tr>
+<tr>
+<td>agents/evidence.py</td>
+<td>What evidence is missing</td>
+<td>Check the incident description, estimate and supporting evidence for gaps.</td>
+</tr>
+<tr>
+<td>agents/review.py</td>
+<td>Check duplicate flags</td>
+<td>Repeated references trigger manual comparison. A flag alone proves nothing.</td>
+</tr>
+<tr>
+<td>agents/payment.py</td>
+<td>Track payment status</td>
+<td>A recorded amount is a ledger simulation. No money moves.</td>
+</tr>
+<tr>
+<td>agents/appeals.py</td>
+<td>How do I submit an appeal</td>
+<td>Quote the original case reference and describe what needs reconsideration.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="review-choices">Review choices</h2>
+<ul>
+<li><strong>File claim notice</strong> requires incident summary.</li>
+<li><strong>Request evidence review</strong> requires evidence label.</li>
+<li><strong>Request claim appeal</strong> requires reason for appeal.</li>
+</ul>
+<h2 id="architecture-and-file-map">Architecture and file map</h2>
+<p>The portal calls the same-origin FastAPI gateway. The gateway resolves identity, screens questions and invokes a LangGraph supervisor. Seven separate specialists read private records through MCP and retrieve supporting PDF pages through LangChain and Chroma. Business rules validate evidence before the response is saved. Confirmed actions follow a separate review transaction. Evaluation and trace records stay local by default.</p>
+<table>
+<thead>
+<tr>
+<th>Files</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>portal/app, portal/out</td>
+<td>Editable Next.js UI and prebuilt export</td>
+</tr>
+<tr>
+<td>main.py, guardrails.py</td>
+<td>Gateway, authentication, input checks and HTTP endpoints</td>
+</tr>
+<tr>
+<td>graph.py, agents/shared.py</td>
+<td>Conditional routing, shared state and evidence assembly</td>
+</tr>
+<tr>
+<td>mcp_tools.py, domain_api.py</td>
+<td>In-process MCP protocol and scoped domain API</td>
+</tr>
+<tr>
+<td>rag.py, make_pdfs.py</td>
+<td>PDF extraction, embeddings, ranking and document generation</td>
+</tr>
+<tr>
+<td>db.py, postgres.py, business_rules.py</td>
+<td>Persistence, optional database adapter and reviewed mutations</td>
+</tr>
+<tr>
+<td>telemetry.py, evaluation.py</td>
+<td>Spans, metrics, feedback and optional remote exports</td>
+</tr>
+<tr>
+<td>seed.py, scenarios.py</td>
+<td>Fixture generation and calculation replay</td>
+</tr>
+<tr>
+<td>record_lab.py, evaluate.py, build_learning.py</td>
+<td>Capture, score and render walkthroughs</td>
+</tr>
+<tr>
+<td>test_app.py, test_architecture.py, test_workflows.py</td>
+<td>HTTP, domain and workflow regression tests</td>
+</tr>
+</tbody>
+</table>
+<h2 id="api-exercise">API exercise</h2>
+<p>Run this with the server active. Use only the included synthetic identities.</p>
+<pre><code class="language-python">import httpx
+with httpx.Client(base_url=&quot;http://127.0.0.1:8103&quot;, timeout=60) as client:
+    client.post(&quot;/api/login&quot;, json=dict(name=&quot;maya&quot;, password=&quot;fieldday123&quot;)).raise_for_status()
+    response = client.post(&quot;/api/chat&quot;, json={&quot;question&quot;: 'Track my claim'})
+    response.raise_for_status()
+    answer = response.json()
+    print(answer[&quot;routes&quot;], answer[&quot;answer&quot;], answer[&quot;sources&quot;], answer[&quot;trace&quot;])
+    client.post(&quot;/api/feedback&quot;, json=dict(trace=answer[&quot;trace&quot;], helpful=True)).raise_for_status()
+    client.post(&quot;/api/logout&quot;)
+</code></pre>
+<h2 id="data-tests-and-reproducibility">Data, tests and reproducibility</h2>
+<p>The editable domain definition is data/domain.json. The three login fixtures are in data/accounts.json. The manifest maps 50 generated reference pages to source specialists. These are variations of seven teaching topics. The separate data/scenarios.jsonl contains 100 synthetic snapshots and expected calculation outputs. They are replay fixtures, outside the live account database. Their expected values come from the same implementation and help detect changes. The explicit reference calculation test provides an additional independent check.</p>
+<p>Activate the virtual environment and run the following commands from the project root. Regeneration replaces generated teaching files. Keep custom editions separately.</p>
+<pre><code class="language-shell">python -m pip install -r requirements-learning.txt
+python seed.py
+python make_pdfs.py
+python scenarios.py --generate
+python scenarios.py
+python record_lab.py
+python evaluate.py
+python build_learning.py
+python -m pytest -q
+</code></pre>
+<p>The recorder uses disposable SQLite data and disables remote tracking. Evaluation reads the latest recordings and checks seven canonical questions for route inclusion, reference category, expected text and local validation. This small regression set does not measure general accuracy. Add paraphrases, ambiguous inputs and independent human judgments before using results for model selection.</p>
+<h2 id="frontend-and-containers">Frontend and containers</h2>
+<p>For development install Node.js 24, enter portal and run npm ci. Set API_PORT to 8103 and run npm run dev with the backend active. Use npm run build to replace portal/out. The same UI source reads domain-specific labels from the gateway. Keep the two services on the same browser origin via the supplied proxy.</p>
+<p>Run docker compose up --build from the project root for SQLite. For an isolated PostgreSQL demo use docker compose -f compose.yaml -f compose.postgres.yaml up --build. The Compose credentials are illustrative. Docker, live PostgreSQL and external model or tracking services require separate environment verification.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<ul>
+<li>If the port is occupied, stop the earlier instance or select another Uvicorn port and use that address.</li>
+<li>If the portal is missing, rebuild portal/out. A blank guide generally means a missing generated file. Run the learning commands in order.</li>
+<li>If an answer uses stale data, distinguish the seeded account from the current runtime database. Restart after regenerating PDFs. Use a fresh FIELD_DATA directory to exercise initial balances.</li>
+<li>If no route matches, use one of the examples and inspect data/domain.json before extending the keyword list.</li>
+<li>If remote metrics are absent, first inspect local Operations. Verify credentials, experiment ID, endpoint reachability and export logs separately.</li>
+</ul>
+<p>See <strong>learning/Engineering-Guide.md</strong> for detailed HTTP behavior, database transactions, deployment boundaries, trace investigation and recorded source paths.</p>
+<p><div style="max-width:680px;margin:auto"><svg viewBox="0 0 620 800" aria-label="Seven-agent architecture" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#66767a"></path></marker></defs><path d="M310 71 V90" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"></path><path d="M310 154 V173" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"></path><path d="M310 237 V256" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"></path><path d="M310 320 V340" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"></path><path d="M310 535 V553" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"></path><path d="M310 616 V637" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"></path><path d="M310 701 V722" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"></path><rect x="10" y="342" width="600" height="193" rx="15" fill="#f5f8ff" stroke="#4387ec" stroke-width="2" stroke-dasharray="7 5"></rect><text x="310" y="365" text-anchor="middle" font-weight="700" font-size="18">Specialized Domain Agents</text><g data-node="portal" role="button" tabindex="0" aria-label="Shelter Support Portal"><rect x="63" y="9" width="494" height="62" rx="10" fill="#edf0f3" stroke="#68788a" stroke-width="1.7"></rect><text x="310" y="34" text-anchor="middle" font-weight="700" font-size="20">Shelter Support Portal</text><text x="310" y="57" text-anchor="middle" font-size="15">Next.js  ·  Member login  ·  Chatbot</text></g><g data-node="gateway" role="button" tabindex="0" aria-label="FastAPI Gateway"><rect x="63" y="92" width="494" height="62" rx="10" fill="#edf0f3" stroke="#68788a" stroke-width="1.7"></rect><text x="310" y="117" text-anchor="middle" font-weight="700" font-size="20">FastAPI Gateway</text><text x="310" y="140" text-anchor="middle" font-size="15">Authentication  ·  Authorization  ·  Session</text></g><g data-node="guard" role="button" tabindex="0" aria-label="Input Guardrails"><rect x="63" y="175" width="494" height="62" rx="10" fill="#edf0f3" stroke="#68788a" stroke-width="1.7"></rect><text x="310" y="200" text-anchor="middle" font-weight="700" font-size="20">Input Guardrails</text><text x="310" y="223" text-anchor="middle" font-size="15">PII protection  ·  Security  ·  Validation</text></g><g data-node="supervisor" role="button" tabindex="0" aria-label="LangGraph Supervisor Agent"><rect x="63" y="258" width="494" height="62" rx="10" fill="#edf0f3" stroke="#68788a" stroke-width="1.7"></rect><text x="310" y="283" text-anchor="middle" font-weight="700" font-size="20">LangGraph Supervisor Agent</text><text x="310" y="306" text-anchor="middle" font-size="15">Intent classification  ·  Routing  ·  State</text></g><g data-node="agent_claims" role="button" tabindex="0" aria-label="Claim intake"><rect x="24" y="375" width="184" height="43" rx="10" fill="#e0ebff" stroke="#4488eb" stroke-width="1.7"></rect><text x="116" y="403" text-anchor="middle" font-weight="550" font-size="17">Claim intake</text></g><g data-node="agent_coverage" role="button" tabindex="0" aria-label="Policy coverage"><rect x="218" y="375" width="184" height="43" rx="10" fill="#e0ebff" stroke="#4488eb" stroke-width="1.7"></rect><text x="310" y="403" text-anchor="middle" font-weight="550" font-size="17">Policy coverage</text></g><g data-node="agent_estimate" role="button" tabindex="0" aria-label="Estimate agent"><rect x="412" y="375" width="184" height="43" rx="10" fill="#e0ebff" stroke="#4488eb" stroke-width="1.7"></rect><text x="504" y="403" text-anchor="middle" font-weight="550" font-size="17">Estimate agent</text></g><g data-node="agent_evidence" role="button" tabindex="0" aria-label="Evidence checklist"><rect x="24" y="426" width="184" height="43" rx="10" fill="#e0ebff" stroke="#4488eb" stroke-width="1.7"></rect><text x="116" y="454" text-anchor="middle" font-weight="550" font-size="17">Evidence checklist</text></g><g data-node="agent_review" role="button" tabindex="0" aria-label="Review flags"><rect x="218" y="426" width="184" height="43" rx="10" fill="#e0ebff" stroke="#4488eb" stroke-width="1.7"></rect><text x="310" y="454" text-anchor="middle" font-weight="550" font-size="17">Review flags</text></g><g data-node="agent_payment" role="button" tabindex="0" aria-label="Payment agent"><rect x="412" y="426" width="184" height="43" rx="10" fill="#e0ebff" stroke="#4488eb" stroke-width="1.7"></rect><text x="504" y="454" text-anchor="middle" font-weight="550" font-size="17">Payment agent</text></g><g data-node="agent_appeals" role="button" tabindex="0" aria-label="Appeal support"><rect x="218" y="477" width="184" height="43" rx="10" fill="#e0ebff" stroke="#4488eb" stroke-width="1.7"></rect><text x="310" y="505" text-anchor="middle" font-weight="550" font-size="17">Appeal support</text></g><g data-node="mcp" role="button" tabindex="0" aria-label="MCP Tools"><rect x="10" y="555" width="194" height="61" rx="10" fill="#e4f2f0" stroke="#158b81" stroke-width="1.7"></rect><text x="107" y="580" text-anchor="middle" font-weight="700" font-size="17">MCP Tools</text><text x="107" y="603" text-anchor="middle" font-size="15">Domain APIs</text></g><g data-node="rag" role="button" tabindex="0" aria-label="RAG"><rect x="213" y="555" width="194" height="61" rx="10" fill="#e4f2f0" stroke="#158b81" stroke-width="1.7"></rect><text x="310" y="580" text-anchor="middle" font-weight="700" font-size="17">RAG</text><text x="310" y="603" text-anchor="middle" font-size="15">ChromaDB / PDFs</text></g><g data-node="db" role="button" tabindex="0" aria-label="Database"><rect x="416" y="555" width="194" height="61" rx="10" fill="#e4f2f0" stroke="#158b81" stroke-width="1.7"></rect><text x="513" y="580" text-anchor="middle" font-weight="700" font-size="17">Database</text><text x="513" y="603" text-anchor="middle" font-size="15">SQLite / PostgreSQL</text></g><g data-node="rules" role="button" tabindex="0" aria-label="Business Rules &amp; Response Validation"><rect x="63" y="639" width="494" height="62" rx="10" fill="#fbefe0" stroke="#d68110" stroke-width="1.7"></rect><text x="310" y="664" text-anchor="middle" font-weight="700" font-size="20">Business Rules &amp; Response Validation</text><text x="310" y="687" text-anchor="middle" font-size="15">Policy checks  ·  Human approval when required</text></g><g data-node="final" role="button" tabindex="0" aria-label="Final Response"><rect x="63" y="724" width="494" height="62" rx="10" fill="#e0f2e7" stroke="#249859" stroke-width="1.7"></rect><text x="310" y="749" text-anchor="middle" font-weight="700" font-size="20">Final Response</text><text x="310" y="772" text-anchor="middle" font-size="15">Feedback  ·  LangSmith  ·  MLflow  ·  Evaluation</text></g></svg></div></p>
+<h2 id="how-a-request-travels-through-the-application">How a request travels through the application</h2>
+<p>Follow the opening example in the explorer. The left pane highlights the current architectural component. The right pane shows the packaged source file, function and relevant lines. Use the arrows for individual groups, Play for one chapter and Full tour for the entire sequence. Read aloud depends on browser speech support. Project files lets you inspect complete authored modules. Generated bundles, lockfiles, binary PDFs and large recording datasets are outside that source browser.</p>
+<h3 id="portal-and-gateway">Portal and gateway</h3>
+<p>The Next.js App Router renders the workspace in portal/app/page.jsx. Its API helper sends same-origin JSON. On initial load the page requests public project configuration and checks for a session. A successful sign-in refreshes the member snapshot. Selecting a specialist fills the composer so that you can edit the question before sending it. A successful chat refreshes persisted history, with the newest answer first. Expand a trace to see the measured operations. Use Library to open a cited page or either learning document.</p>
+<p>FastAPI middleware assigns a random request identifier. The login route verifies a salted PBKDF2 digest and issues an opaque, HTTP-only, SameSite cookie. The database stores a hash of the token and an eight-hour expiry. Each protected route resolves the owner from this session. Logging out removes the server-side token. Staff-only operations use a separate dependency. Cookies have project-specific names because browsers share cookies across localhost ports.</p>
+<h3 id="guardrails-and-state">Guardrails and state</h3>
+<p>Pydantic checks field shapes and size limits. The input filter normalizes Unicode, rejects selected instruction overrides and credential patterns, and masks recognized contact strings. These patterns are incomplete and may reject harmless values. Use invented text throughout. A question that matches no specialist returns a clarification and a false validation flag. The original route list remains available after execution while pending shrinks after each specialist. Facts and source metadata accumulate in order.</p>
+<p>The supervisor uses configured keyword matching. Multiple matches run sequentially in configuration order. Each specialist returns control to the conditional routing function. The only normal exit follows the validation node. A recursion limit bounds the graph. Every turn starts with fresh graph state. Conversation history persists for display, and follow-up questions should repeat relevant details.</p>
+<h3 id="tools-and-evidence">Tools and evidence</h3>
+<p>The MCP client opens a request-local session against a FastMCP server. Its snapshot tool accepts no owner parameter. The captured principal determines which account the internal FastAPI service reads. HTTPX ASGI transport keeps the call in process. Tools read data. Confirmed changes follow the gateway request and review endpoints.</p>
+<p>At startup the PDF reader checks each manifest title against extracted page text. Each short page forms one chunk. A normalized 768-dimensional vector hashes words and character trigrams. Chroma stores the vectors in memory. A LangChain retriever filters by specialty, combines cosine similarity with inverse-frequency lexical overlap and title matches, and returns one page. The score is a ranking signal without probability calibration. A restart rebuilds the index. Larger collections would need persisted indexing, chunk overlap, document versioning and measured retrieval thresholds.</p>
+<p>The specialist calculates from the current fictional account or supplied inputs. The cited handbook explains the method. Private account facts can change independently of the PDF. The worked examples describe the original Maya fixture. After an approved change, verify values against Records. Output screening checks source identifiers, selected unsafe patterns and length. It cannot prove factual correctness. Optional model ranking changes the order of complete facts only.</p>
+<h2 id="review-transactions">Review transactions</h2>
+<p>A member selects a request type, supplies the indicated detail and confirms submission. The portal supplies a nonce. Repeating the same owner, nonce and payload returns the existing reference. Reusing that nonce with different content produces HTTP 409. A fresh click generates a fresh nonce, so check the queue before resubmitting after a connection failure.</p>
+<p>Submission validates a private copy and saves a pending case. A separate staff account approves or declines it. Approval reads current state under a write lock and reruns the rule. If eligibility has changed, the transaction rolls back. Declining leaves the member snapshot unchanged. The decision and reviewer appear in the request history. Approved actions also appear in the member record. All effects stay inside the training database. No real communications, benefit decisions, payments, permissions or bookings occur.</p>
+<h3 id="storage-model">Storage model</h3>
+<table>
+<thead>
+<tr>
+<th>Table</th>
+<th>Purpose</th>
+<th>Useful lookup</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>accounts</td>
+<td>User, role, salted credential digest and domain JSON</td>
+<td>name</td>
+</tr>
+<tr>
+<td>sessions</td>
+<td>Hashed browser token, owner and expiry</td>
+<td>token</td>
+</tr>
+<tr>
+<td>cases</td>
+<td>Action index, detail, decision, outcome and retry key</td>
+<td>id or owner with nonce</td>
+</tr>
+<tr>
+<td>conversations</td>
+<td>Screened question, answer, references and graph run ID</td>
+<td>owner and trace</td>
+</tr>
+<tr>
+<td>evaluations</td>
+<td>Citation coverage, validation flag and latest rating</td>
+<td>trace</td>
+</tr>
+<tr>
+<td>spans</td>
+<td>Operation, parent, timing, status and selected metadata</td>
+<td>trace</td>
+</tr>
+</tbody>
+</table>
+<p>SQLite uses a dedicated file under runtime. PostgreSQL uses the optional adapter, positional parameter translation and a transaction-scoped advisory lock for serialized writes. The coarse lock is appropriate for small demonstrations. Separate databases are required for separate projects. Set FIELD_DATA to a fresh directory before starting to reset SQLite without losing earlier work. Editing the seed file does not overwrite existing accounts.</p>
+<h2 id="http-reference">HTTP reference</h2>
+<table>
+<thead>
+<tr>
+<th>Method and route</th>
+<th>Access</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET /api/config</td>
+<td>Public</td>
+<td>Project labels, example questions and reference index</td>
+</tr>
+<tr>
+<td>GET /api/health</td>
+<td>Public</td>
+<td>Database probe and indexed document count</td>
+</tr>
+<tr>
+<td>POST /api/login</td>
+<td>Public</td>
+<td>Session cookie</td>
+</tr>
+<tr>
+<td>POST /api/logout</td>
+<td>Session cookie</td>
+<td>Revoke the session</td>
+</tr>
+<tr>
+<td>GET /api/me</td>
+<td>Member or staff</td>
+<td>Account, recent history and scoped requests</td>
+</tr>
+<tr>
+<td>POST /api/chat</td>
+<td>Member or staff</td>
+<td>Answer, routes, evidence and trace</td>
+</tr>
+<tr>
+<td>POST /api/feedback</td>
+<td>Answer owner</td>
+<td>Latest helpfulness vote</td>
+</tr>
+<tr>
+<td>POST /api/requests</td>
+<td>Member</td>
+<td>Pending case reference or matching retry</td>
+</tr>
+<tr>
+<td>POST /api/review</td>
+<td>Staff</td>
+<td>Decision outcome</td>
+</tr>
+<tr>
+<td>GET /api/ops</td>
+<td>Staff</td>
+<td>Recent spans, request totals and rating aggregates</td>
+</tr>
+<tr>
+<td>GET /api/pdf/{ref}</td>
+<td>Member or staff</td>
+<td>One allowlisted PDF</td>
+</tr>
+<tr>
+<td>GET /learn/explorer or /learn/guide</td>
+<td>Public</td>
+<td>Synthetic learning materials including source</td>
+</tr>
+</tbody>
+</table>
+<p>Use /docs for interactive schemas. HTTP 401 indicates missing or expired authentication. HTTP 403 indicates a role or cross-site restriction. HTTP 404 can also conceal another user's answer. HTTP 409 indicates conflicting state or invalid business inputs. HTTP 422 indicates schema or screening failure. An HTTP 200 clarification can still have valid set to false.</p>
+<h2 id="trace-investigation-lab">Trace investigation lab</h2>
+<ol>
+<li>Ask the opening question. Copy the trace from the answer.</li>
+<li>Sign in as ops and open Operations. Locate the same trace in recent spans. Compare the graph span, individual specialist, MCP and retrieval times. Nested durations overlap, so adding every duration double-counts time.</li>
+<li>Rate the response as the original member. Feedback has its own request trace and references the original answer. Refresh Operations to see aggregate changes.</li>
+<li>Compare a blocked request with a successful one. A rejection before graph invocation has no specialist span. An export failure can coexist with a successful customer response.</li>
+<li>Inspect the local database with the queries below. Substitute a synthetic trace using a bound parameter in your SQL client.</li>
+</ol>
+<pre><code class="language-sql">SELECT trace, span, parent, name, ms, status
+FROM spans WHERE trace = ? ORDER BY at;
+
+SELECT count(*) AS answers, avg(coverage) AS citation_coverage,
+       count(rating) AS rated, avg(rating) AS helpful_share
+FROM evaluations;
+</code></pre>
+<p>The dashboard shows recent spans and process-independent aggregates from the database. Its request count includes asset and session requests. The initial anonymous session probe can produce an expected 401. Citation coverage measures whether returned source IDs appear in the answer. The validation flag records local checks. Neither metric proves correctness. The latest vote replaces the previous local vote. External exports are best-effort and have no durable retry queue.</p>
+<h2 id="configuration-and-operating-limits">Configuration and operating limits</h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FIELD_DATA</td>
+<td>SQLite working directory</td>
+</tr>
+<tr>
+<td>FIELD_POSTGRES</td>
+<td>Dedicated PostgreSQL connection string</td>
+</tr>
+<tr>
+<td>FIELD_HTTPS</td>
+<td>Set to 1 only when serving over HTTPS</td>
+</tr>
+<tr>
+<td>FIELD_LLM, FIELD_MODEL, OPENAI_API_KEY</td>
+<td>Set mode to openai for optional multi-fact ordering</td>
+</tr>
+<tr>
+<td>LANGSMITH_TRACING, LANGSMITH_PROJECT, LANGSMITH_API_KEY</td>
+<td>Enable graph traces and feedback export</td>
+</tr>
+<tr>
+<td>MLFLOW_TRACKING_URI, MLFLOW_EXPERIMENT_ID</td>
+<td>Reachable tracking server and existing experiment</td>
+</tr>
+<tr>
+<td>API_PORT</td>
+<td>Next.js development proxy target</td>
+</tr>
+</tbody>
+</table>
+<p>Set environment variables in the launching process. A dotenv loader is not included. Leave external integrations disabled for local exercises. Enabling tracing or external ranking can transmit questions and account details. Never use real confidential data. Before deployment replace shared demo passwords, remove public source materials, enforce robust CSRF and rate limits, introduce managed identities and retention controls, review domain policies and validate integrations in an isolated environment.</p>
+<h2 id="reading-recorded-execution">Reading recorded execution</h2>
+<p>The explorer combines two guided chapters with recorded HTTP requests. Guided steps select representative source regions. Recorded steps group observed application line events by function and file. A line event occurs before execution. The selected state shows the latest captured values in that group. Repeated lines, low-level helpers and third-party internals are omitted. Stacks are thread-local. Database snapshots show counts, decisions and ratings. Durations include recording overhead. No live customer data is loaded by the HTML.</p>
+<p>To extend a specialist, update the domain definition, calculation and test expectations. Regenerate PDFs, restart the application with a fresh test directory, rerun tests, record new examples and rebuild both guides. Check changes to source line numbers and example results before sharing the explorer.</p>
+<h2 id="seven-worked-requests">Seven worked requests</h2>
+<h3 id="claim-intake">Claim intake</h3>
+<p>Record the incident reference and a short description. A reviewer checks the notice before investigation.</p>
+<p>Open <code>agents/claims.py</code> and compare the calculation with this recorded response.</p>
+<pre><code class="language-json">{
+  &quot;question&quot;: &quot;Track my claim&quot;,
+  &quot;trace&quot;: &quot;aafdb2f48e0c66dde555013f13b1bd4d&quot;,
+  &quot;routes&quot;: [
+    &quot;claims&quot;
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;D002&quot;,
+      &quot;title&quot;: &quot;Claim intake / Worked example&quot;,
+      &quot;page&quot;: 1,
+      &quot;score&quot;: 6.54
+    }
+  ],
+  &quot;answer&quot;: &quot;CL-410 is Evidence pending. [D002]\n\nIllustrative claim estimates only. No coverage decisions or payments.&quot;,
+  &quot;valid&quot;: true,
+  &quot;mode&quot;: &quot;local&quot;
+}
+</code></pre>
+<p>The recorded call sequence includes the following application frames. Repeated entries show control returning to a function.</p>
+<ul>
+<li><code>main.py</code> · observe · lines 33, 34, 35, 36, 38, 39, 42</li>
+<li><code>main.py</code> · user · lines 59, 60, 61, 62, 63, 64, 66, 68</li>
+<li><code>main.py</code> · chat · lines 178, 179</li>
+<li><code>guardrails.py</code> · clean · lines 19, 20, 22, 26, 31</li>
+<li><code>main.py</code> · chat · lines 178, 180, 181, 182, 193, 194, 195, 196, 197</li>
+<li><code>graph.py</code> · supervisor · lines 22, 23, 26, 24, 27, 29, 25, 32, 33</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>agents/claims.py</code> · run · lines 9</li>
+<li><code>agents/shared.py</code> · answer · lines 25, 26</li>
+<li><code>mcp_tools.py</code> · call · lines 33, 34</li>
+<li><code>mcp_tools.py</code> · server · lines 12</li>
+<li><code>domain_api.py</code> · domain_api · lines 9, 11, 12, 20</li>
+<li><code>mcp_tools.py</code> · server · lines 14, 22, 24, 25, 29</li>
+<li><code>mcp_tools.py</code> · call · lines 35</li>
+<li><code>mcp_tools.py</code> · snapshot · lines 27</li>
+<li><code>mcp_tools.py</code> · get · lines 15, 16, 17, 18</li>
+<li><code>domain_api.py</code> · snapshot · lines 13, 14, 15, 16, 17</li>
+<li><code>mcp_tools.py</code> · get · lines 19, 20, 15</li>
+<li><code>mcp_tools.py</code> · call · lines 36, 38, 34, 33</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 28</li>
+<li><code>rag.py</code> · _get_relevant_documents · lines 84, 85, 86, 87, 88, 89, 91, 92, 93, 95, 107, 115, 108, 109, 110, 111, 112</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 29, 30</li>
+<li><code>agents/claims.py</code> · calculate · lines 5</li>
+<li><code>agents/shared.py</code> · answer · lines 33, 34, 35, 36, 25</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>business_rules.py</code> · finish · lines 11, 12, 19, 20</li>
+<li><code>guardrails.py</code> · validate · lines 35, 36, 39, 41, 43</li>
+<li><code>business_rules.py</code> · finish · lines 29, 30, 57, 11</li>
+<li><code>main.py</code> · chat · lines 193, 200, 201, 202, 203, 205</li>
+<li><code>evaluation.py</code> · measure · lines 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li><code>main.py</code> · chat · lines 206, 207, 208, 209, 211, 212, 213, 215, 216</li>
+<li><code>main.py</code> · observe · lines 43, 44, 45, 46, 47, 49, 36, 51</li>
+<li><code>evaluation.py</code> · export · lines 63, 69</li>
+</ul>
+<h3 id="policy-coverage">Policy coverage</h3>
+<p>Use the fictional schedule to identify the limit. Exclusions still require review.</p>
+<p>Open <code>agents/coverage.py</code> and compare the calculation with this recorded response.</p>
+<pre><code class="language-json">{
+  &quot;question&quot;: &quot;Show my coverage limit&quot;,
+  &quot;trace&quot;: &quot;83ee23a239ef33cfd2d93f0a6b30b432&quot;,
+  &quot;routes&quot;: [
+    &quot;coverage&quot;
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;D010&quot;,
+      &quot;title&quot;: &quot;Policy coverage / Worked example&quot;,
+      &quot;page&quot;: 1,
+      &quot;score&quot;: 6.662
+    }
+  ],
+  &quot;answer&quot;: &quot;Fictional schedule limit INR 60,000 before review. [D010]\n\nIllustrative claim estimates only. No coverage decisions or payments.&quot;,
+  &quot;valid&quot;: true,
+  &quot;mode&quot;: &quot;local&quot;
+}
+</code></pre>
+<p>The recorded call sequence includes the following application frames. Repeated entries show control returning to a function.</p>
+<ul>
+<li><code>main.py</code> · observe · lines 33, 34, 35, 36, 38, 39, 42</li>
+<li><code>main.py</code> · user · lines 59, 60, 61, 62, 63, 64, 66, 68</li>
+<li><code>main.py</code> · chat · lines 178, 179</li>
+<li><code>guardrails.py</code> · clean · lines 19, 20, 22, 26, 31</li>
+<li><code>main.py</code> · chat · lines 178, 180, 181, 182, 193, 194, 195, 196, 197</li>
+<li><code>graph.py</code> · supervisor · lines 22, 23, 26, 24, 27, 29, 25, 32, 33</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>agents/coverage.py</code> · run · lines 9</li>
+<li><code>agents/shared.py</code> · answer · lines 25, 26</li>
+<li><code>mcp_tools.py</code> · call · lines 33, 34</li>
+<li><code>mcp_tools.py</code> · server · lines 12</li>
+<li><code>domain_api.py</code> · domain_api · lines 9, 11, 12, 20</li>
+<li><code>mcp_tools.py</code> · server · lines 14, 22, 24, 25, 29</li>
+<li><code>mcp_tools.py</code> · call · lines 35</li>
+<li><code>mcp_tools.py</code> · snapshot · lines 27</li>
+<li><code>mcp_tools.py</code> · get · lines 15, 16, 17, 18</li>
+<li><code>domain_api.py</code> · snapshot · lines 13, 14, 15, 16, 17</li>
+<li><code>mcp_tools.py</code> · get · lines 19, 20, 15</li>
+<li><code>mcp_tools.py</code> · call · lines 36, 38, 34, 33</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 28</li>
+<li><code>rag.py</code> · _get_relevant_documents · lines 84, 85, 86, 87, 88, 89, 91, 92, 93, 95, 107, 115, 108, 109, 110, 111, 112</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 29, 30</li>
+<li><code>agents/coverage.py</code> · calculate · lines 5</li>
+<li><code>agents/shared.py</code> · answer · lines 33, 34, 35, 36, 25</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>business_rules.py</code> · finish · lines 11, 12, 19, 20</li>
+<li><code>guardrails.py</code> · validate · lines 35, 36, 39, 41, 43</li>
+<li><code>business_rules.py</code> · finish · lines 29, 30, 57, 11</li>
+<li><code>main.py</code> · chat · lines 193, 200, 201, 202, 203, 205</li>
+<li><code>evaluation.py</code> · measure · lines 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li><code>main.py</code> · chat · lines 206, 207, 208, 209, 211, 212, 213, 215, 216</li>
+<li><code>main.py</code> · observe · lines 43, 44, 45, 46, 47, 49, 36, 51</li>
+<li><code>evaluation.py</code> · export · lines 63, 69</li>
+</ul>
+<h3 id="settlement-estimate">Settlement estimate</h3>
+<p>Subtract the deductible from the reported loss, floor at zero and cap at the sample limit.</p>
+<p>Open <code>agents/estimate.py</code> and compare the calculation with this recorded response.</p>
+<pre><code class="language-json">{
+  &quot;question&quot;: &quot;Estimate my settlement after deductible&quot;,
+  &quot;trace&quot;: &quot;61a6aaf91363e6805fd1f9ada890b200&quot;,
+  &quot;routes&quot;: [
+    &quot;estimate&quot;
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;D022&quot;,
+      &quot;title&quot;: &quot;Settlement estimate / Practice exercise&quot;,
+      &quot;page&quot;: 1,
+      &quot;score&quot;: 12.756
+    }
+  ],
+  &quot;answer&quot;: &quot;Illustrative amount INR 60,000. Reported loss 78000, deductible 5000, limit 60000. No entitlement established. [D022]\n\nIllustrative claim estimates only. No coverage decisions or payments.&quot;,
+  &quot;valid&quot;: true,
+  &quot;mode&quot;: &quot;local&quot;
+}
+</code></pre>
+<p>The recorded call sequence includes the following application frames. Repeated entries show control returning to a function.</p>
+<ul>
+<li><code>main.py</code> · observe · lines 33, 34, 35, 36, 38, 39, 42</li>
+<li><code>main.py</code> · user · lines 59, 60, 61, 62, 63, 64, 66, 68</li>
+<li><code>main.py</code> · chat · lines 178, 179</li>
+<li><code>guardrails.py</code> · clean · lines 19, 20, 22, 26, 31</li>
+<li><code>main.py</code> · chat · lines 178, 180, 181, 182, 193, 194, 195, 196, 197</li>
+<li><code>graph.py</code> · supervisor · lines 22, 23, 26, 24, 27, 29, 25, 32, 33</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>agents/estimate.py</code> · run · lines 9</li>
+<li><code>agents/shared.py</code> · answer · lines 25, 26</li>
+<li><code>mcp_tools.py</code> · call · lines 33, 34</li>
+<li><code>mcp_tools.py</code> · server · lines 12</li>
+<li><code>domain_api.py</code> · domain_api · lines 9, 11, 12, 20</li>
+<li><code>mcp_tools.py</code> · server · lines 14, 22, 24, 25, 29</li>
+<li><code>mcp_tools.py</code> · call · lines 35</li>
+<li><code>mcp_tools.py</code> · snapshot · lines 27</li>
+<li><code>mcp_tools.py</code> · get · lines 15, 16, 17, 18</li>
+<li><code>domain_api.py</code> · snapshot · lines 13, 14, 15, 16, 17</li>
+<li><code>mcp_tools.py</code> · get · lines 19, 20, 15</li>
+<li><code>mcp_tools.py</code> · call · lines 36, 38, 34, 33</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 28</li>
+<li><code>rag.py</code> · _get_relevant_documents · lines 84, 85, 86, 87, 88, 89, 91, 92, 93, 95, 107, 115, 108, 109, 110, 111, 112</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 29, 30</li>
+<li><code>agents/estimate.py</code> · calculate · lines 5</li>
+<li><code>agents/shared.py</code> · answer · lines 33, 34, 35, 36, 25</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>business_rules.py</code> · finish · lines 11, 12, 19, 20</li>
+<li><code>guardrails.py</code> · validate · lines 35, 36, 39, 41, 43</li>
+<li><code>business_rules.py</code> · finish · lines 29, 30, 57, 11</li>
+<li><code>main.py</code> · chat · lines 193, 200, 201, 202, 203, 205</li>
+<li><code>evaluation.py</code> · measure · lines 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li><code>main.py</code> · chat · lines 206, 207, 208, 209, 211, 212, 213, 215, 216</li>
+<li><code>main.py</code> · observe · lines 43, 44, 45, 46, 47, 49, 36, 51</li>
+<li><code>evaluation.py</code> · export · lines 63, 69</li>
+</ul>
+<h3 id="evidence-checklist">Evidence checklist</h3>
+<p>Check the incident description, estimate and supporting evidence for gaps.</p>
+<p>Open <code>agents/evidence.py</code> and compare the calculation with this recorded response.</p>
+<pre><code class="language-json">{
+  &quot;question&quot;: &quot;What evidence is missing&quot;,
+  &quot;trace&quot;: &quot;4455956853f2a867f747f856be0c9ae0&quot;,
+  &quot;routes&quot;: [
+    &quot;evidence&quot;
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;D029&quot;,
+      &quot;title&quot;: &quot;Evidence checklist / Practice exercise&quot;,
+      &quot;page&quot;: 1,
+      &quot;score&quot;: 6.62
+    }
+  ],
+  &quot;answer&quot;: &quot;Outstanding: estimate, photos. [D029]\n\nIllustrative claim estimates only. No coverage decisions or payments.&quot;,
+  &quot;valid&quot;: true,
+  &quot;mode&quot;: &quot;local&quot;
+}
+</code></pre>
+<p>The recorded call sequence includes the following application frames. Repeated entries show control returning to a function.</p>
+<ul>
+<li><code>main.py</code> · observe · lines 33, 34, 35, 36, 38, 39, 42</li>
+<li><code>main.py</code> · user · lines 59, 60, 61, 62, 63, 64, 66, 68</li>
+<li><code>main.py</code> · chat · lines 178, 179</li>
+<li><code>guardrails.py</code> · clean · lines 19, 20, 22, 26, 31</li>
+<li><code>main.py</code> · chat · lines 178, 180, 181, 182, 193, 194, 195, 196, 197</li>
+<li><code>graph.py</code> · supervisor · lines 22, 23, 26, 24, 27, 29, 25, 32, 33</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>agents/evidence.py</code> · run · lines 13</li>
+<li><code>agents/shared.py</code> · answer · lines 25, 26</li>
+<li><code>mcp_tools.py</code> · call · lines 33, 34</li>
+<li><code>mcp_tools.py</code> · server · lines 12</li>
+<li><code>domain_api.py</code> · domain_api · lines 9, 11, 12, 20</li>
+<li><code>mcp_tools.py</code> · server · lines 14, 22, 24, 25, 29</li>
+<li><code>mcp_tools.py</code> · call · lines 35</li>
+<li><code>mcp_tools.py</code> · snapshot · lines 27</li>
+<li><code>mcp_tools.py</code> · get · lines 15, 16, 17, 18</li>
+<li><code>domain_api.py</code> · snapshot · lines 13, 14, 15, 16, 17</li>
+<li><code>mcp_tools.py</code> · get · lines 19, 20, 15</li>
+<li><code>mcp_tools.py</code> · call · lines 36, 38, 34, 33</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 28</li>
+<li><code>rag.py</code> · _get_relevant_documents · lines 84, 85, 86, 87, 88, 89, 91, 92, 93, 95, 107, 115, 108, 109, 110, 111, 112</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 29, 30</li>
+<li><code>agents/evidence.py</code> · calculate · lines 6, 7, 8, 5</li>
+<li><code>agents/shared.py</code> · answer · lines 33, 34, 35, 36, 25</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>business_rules.py</code> · finish · lines 11, 12, 19, 20</li>
+<li><code>guardrails.py</code> · validate · lines 35, 36, 39, 41, 43</li>
+<li><code>business_rules.py</code> · finish · lines 29, 30, 57, 11</li>
+<li><code>main.py</code> · chat · lines 193, 200, 201, 202, 203, 205</li>
+<li><code>evaluation.py</code> · measure · lines 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li><code>main.py</code> · chat · lines 206, 207, 208, 209, 211, 212, 213, 215, 216</li>
+<li><code>main.py</code> · observe · lines 43, 44, 45, 46, 47, 49, 36, 51</li>
+<li><code>evaluation.py</code> · export · lines 63, 69</li>
+</ul>
+<h3 id="review-flags">Review flags</h3>
+<p>Repeated references trigger manual comparison. A flag alone proves nothing.</p>
+<p>Open <code>agents/review.py</code> and compare the calculation with this recorded response.</p>
+<pre><code class="language-json">{
+  &quot;question&quot;: &quot;Check duplicate flags&quot;,
+  &quot;trace&quot;: &quot;e4165844640b218adc93a7b023502a29&quot;,
+  &quot;routes&quot;: [
+    &quot;review&quot;
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;D036&quot;,
+      &quot;title&quot;: &quot;Review flags / Practice exercise&quot;,
+      &quot;page&quot;: 1,
+      &quot;score&quot;: 7.51
+    }
+  ],
+  &quot;answer&quot;: &quot;Repeated references for manual comparison: CL-410. [D036]\n\nIllustrative claim estimates only. No coverage decisions or payments.&quot;,
+  &quot;valid&quot;: true,
+  &quot;mode&quot;: &quot;local&quot;
+}
+</code></pre>
+<p>The recorded call sequence includes the following application frames. Repeated entries show control returning to a function.</p>
+<ul>
+<li><code>main.py</code> · observe · lines 33, 34, 35, 36, 38, 39, 42</li>
+<li><code>main.py</code> · user · lines 59, 60, 61, 62, 63, 64, 66, 68</li>
+<li><code>main.py</code> · chat · lines 178, 179</li>
+<li><code>guardrails.py</code> · clean · lines 19, 20, 22, 26, 31</li>
+<li><code>main.py</code> · chat · lines 178, 180, 181, 182, 193, 194, 195, 196, 197</li>
+<li><code>graph.py</code> · supervisor · lines 22, 23, 26, 24, 27, 29, 25, 32, 33</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>agents/review.py</code> · run · lines 18</li>
+<li><code>agents/shared.py</code> · answer · lines 25, 26</li>
+<li><code>mcp_tools.py</code> · call · lines 33, 34</li>
+<li><code>mcp_tools.py</code> · server · lines 12</li>
+<li><code>domain_api.py</code> · domain_api · lines 9, 11, 12, 20</li>
+<li><code>mcp_tools.py</code> · server · lines 14, 22, 24, 25, 29</li>
+<li><code>mcp_tools.py</code> · call · lines 35</li>
+<li><code>mcp_tools.py</code> · snapshot · lines 27</li>
+<li><code>mcp_tools.py</code> · get · lines 15, 16, 17, 18</li>
+<li><code>domain_api.py</code> · snapshot · lines 13, 14, 15, 16, 17</li>
+<li><code>mcp_tools.py</code> · get · lines 19, 20, 15</li>
+<li><code>mcp_tools.py</code> · call · lines 36, 38, 34, 33</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 28</li>
+<li><code>rag.py</code> · _get_relevant_documents · lines 84, 85, 86, 87, 88, 89, 91, 92, 93, 95, 107, 115, 108, 109, 110, 111, 112</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 29, 30</li>
+<li><code>agents/review.py</code> · calculate · lines 6, 8, 9, 13, 5</li>
+<li><code>agents/shared.py</code> · answer · lines 33, 34, 35, 36, 25</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>business_rules.py</code> · finish · lines 11, 12, 19, 20</li>
+<li><code>guardrails.py</code> · validate · lines 35, 36, 39, 41, 43</li>
+<li><code>business_rules.py</code> · finish · lines 29, 30, 57, 11</li>
+<li><code>main.py</code> · chat · lines 193, 200, 201, 202, 203, 205</li>
+<li><code>evaluation.py</code> · measure · lines 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li><code>main.py</code> · chat · lines 206, 207, 208, 209, 211, 212, 213, 215, 216</li>
+<li><code>main.py</code> · observe · lines 43, 44, 45, 46, 47, 49, 36, 51</li>
+<li><code>evaluation.py</code> · export · lines 63, 69</li>
+</ul>
+<h3 id="disbursement-status">Disbursement status</h3>
+<p>A recorded amount is a ledger simulation. No money moves.</p>
+<p>Open <code>agents/payment.py</code> and compare the calculation with this recorded response.</p>
+<pre><code class="language-json">{
+  &quot;question&quot;: &quot;Track payment status&quot;,
+  &quot;trace&quot;: &quot;87709fd93ca78c56b392e08ff723bf85&quot;,
+  &quot;routes&quot;: [
+    &quot;payment&quot;
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;D043&quot;,
+      &quot;title&quot;: &quot;Disbursement status / Practice exercise&quot;,
+      &quot;page&quot;: 1,
+      &quot;score&quot;: 7.664
+    }
+  ],
+  &quot;answer&quot;: &quot;Recorded demo payments INR 0. [D043]\n\nIllustrative claim estimates only. No coverage decisions or payments.&quot;,
+  &quot;valid&quot;: true,
+  &quot;mode&quot;: &quot;local&quot;
+}
+</code></pre>
+<p>The recorded call sequence includes the following application frames. Repeated entries show control returning to a function.</p>
+<ul>
+<li><code>main.py</code> · observe · lines 33, 34, 35, 36, 38, 39, 42</li>
+<li><code>main.py</code> · user · lines 59, 60, 61, 62, 63, 64, 66, 68</li>
+<li><code>main.py</code> · chat · lines 178, 179</li>
+<li><code>guardrails.py</code> · clean · lines 19, 20, 22, 26, 31</li>
+<li><code>main.py</code> · chat · lines 178, 180, 181, 182, 193, 194, 195, 196, 197</li>
+<li><code>graph.py</code> · supervisor · lines 22, 23, 26, 24, 27, 29, 25, 32, 33</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>agents/payment.py</code> · run · lines 9</li>
+<li><code>agents/shared.py</code> · answer · lines 25, 26</li>
+<li><code>mcp_tools.py</code> · call · lines 33, 34</li>
+<li><code>mcp_tools.py</code> · server · lines 12</li>
+<li><code>domain_api.py</code> · domain_api · lines 9, 11, 12, 20</li>
+<li><code>mcp_tools.py</code> · server · lines 14, 22, 24, 25, 29</li>
+<li><code>mcp_tools.py</code> · call · lines 35</li>
+<li><code>mcp_tools.py</code> · snapshot · lines 27</li>
+<li><code>mcp_tools.py</code> · get · lines 15, 16, 17, 18</li>
+<li><code>domain_api.py</code> · snapshot · lines 13, 14, 15, 16, 17</li>
+<li><code>mcp_tools.py</code> · get · lines 19, 20, 15</li>
+<li><code>mcp_tools.py</code> · call · lines 36, 38, 34, 33</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 28</li>
+<li><code>rag.py</code> · _get_relevant_documents · lines 84, 85, 86, 87, 88, 89, 91, 92, 93, 95, 107, 115, 108, 109, 110, 111, 112</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 29, 30</li>
+<li><code>agents/payment.py</code> · calculate · lines 5</li>
+<li><code>agents/shared.py</code> · answer · lines 33, 34, 35, 36, 25</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>business_rules.py</code> · finish · lines 11, 12, 19, 20</li>
+<li><code>guardrails.py</code> · validate · lines 35, 36, 39, 41, 43</li>
+<li><code>business_rules.py</code> · finish · lines 29, 30, 57, 11</li>
+<li><code>main.py</code> · chat · lines 193, 200, 201, 202, 203, 205</li>
+<li><code>evaluation.py</code> · measure · lines 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li><code>main.py</code> · chat · lines 206, 207, 208, 209, 211, 212, 213, 215, 216</li>
+<li><code>main.py</code> · observe · lines 43, 44, 45, 46, 47, 49, 36, 51</li>
+<li><code>evaluation.py</code> · export · lines 63, 69</li>
+</ul>
+<h3 id="appeal-support">Appeal support</h3>
+<p>Quote the original case reference and describe what needs reconsideration.</p>
+<p>Open <code>agents/appeals.py</code> and compare the calculation with this recorded response.</p>
+<pre><code class="language-json">{
+  &quot;question&quot;: &quot;How do I submit an appeal&quot;,
+  &quot;trace&quot;: &quot;701b04fa67094214521a7f03bb02b614&quot;,
+  &quot;routes&quot;: [
+    &quot;appeals&quot;
+  ],
+  &quot;sources&quot;: [
+    {
+      &quot;id&quot;: &quot;D045&quot;,
+      &quot;title&quot;: &quot;Appeal support / Worked example&quot;,
+      &quot;page&quot;: 1,
+      &quot;score&quot;: 6.538
+    }
+  ],
+  &quot;answer&quot;: &quot;Request claim appeal and quote CL-410 with the reason for reconsideration. [D045]\n\nIllustrative claim estimates only. No coverage decisions or payments.&quot;,
+  &quot;valid&quot;: true,
+  &quot;mode&quot;: &quot;local&quot;
+}
+</code></pre>
+<p>The recorded call sequence includes the following application frames. Repeated entries show control returning to a function.</p>
+<ul>
+<li><code>main.py</code> · observe · lines 33, 34, 35, 36, 38, 39, 42</li>
+<li><code>main.py</code> · user · lines 59, 60, 61, 62, 63, 64, 66, 68</li>
+<li><code>main.py</code> · chat · lines 178, 179</li>
+<li><code>guardrails.py</code> · clean · lines 19, 20, 22, 26, 31</li>
+<li><code>main.py</code> · chat · lines 178, 180, 181, 182, 193, 194, 195, 196, 197</li>
+<li><code>graph.py</code> · supervisor · lines 22, 23, 26, 24, 27, 29, 25, 32, 33</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>agents/appeals.py</code> · run · lines 13</li>
+<li><code>agents/shared.py</code> · answer · lines 25, 26</li>
+<li><code>mcp_tools.py</code> · call · lines 33, 34</li>
+<li><code>mcp_tools.py</code> · server · lines 12</li>
+<li><code>domain_api.py</code> · domain_api · lines 9, 11, 12, 20</li>
+<li><code>mcp_tools.py</code> · server · lines 14, 22, 24, 25, 29</li>
+<li><code>mcp_tools.py</code> · call · lines 35</li>
+<li><code>mcp_tools.py</code> · snapshot · lines 27</li>
+<li><code>mcp_tools.py</code> · get · lines 15, 16, 17, 18</li>
+<li><code>domain_api.py</code> · snapshot · lines 13, 14, 15, 16, 17</li>
+<li><code>mcp_tools.py</code> · get · lines 19, 20, 15</li>
+<li><code>mcp_tools.py</code> · call · lines 36, 38, 34, 33</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 28</li>
+<li><code>rag.py</code> · _get_relevant_documents · lines 84, 85, 86, 87, 88, 89, 91, 92, 93, 95, 107, 115, 108, 109, 110, 111, 112</li>
+<li><code>agents/shared.py</code> · answer · lines 27, 29, 30</li>
+<li><code>agents/appeals.py</code> · calculate · lines 6, 7, 8, 5</li>
+<li><code>agents/shared.py</code> · answer · lines 33, 34, 35, 36, 25</li>
+<li><code>graph.py</code> · next_node · lines 37</li>
+<li><code>business_rules.py</code> · finish · lines 11, 12, 19, 20</li>
+<li><code>guardrails.py</code> · validate · lines 35, 36, 39, 41, 43</li>
+<li><code>business_rules.py</code> · finish · lines 29, 30, 57, 11</li>
+<li><code>main.py</code> · chat · lines 193, 200, 201, 202, 203, 205</li>
+<li><code>evaluation.py</code> · measure · lines 13, 14, 15, 16, 17, 18, 19, 20</li>
+<li><code>main.py</code> · chat · lines 206, 207, 208, 209, 211, 212, 213, 215, 216</li>
+<li><code>main.py</code> · observe · lines 43, 44, 45, 46, 47, 49, 36, 51</li>
+<li><code>evaluation.py</code> · export · lines 63, 69</li>
+</ul>
+<h2 id="recorded-request-catalogue">Recorded request catalogue</h2>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Endpoint</th>
+<th style="text-align: right;">HTTP</th>
+<th style="text-align: right;">Observed groups</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sign in as maya</td>
+<td>/api/login</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Claim intake</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Policy coverage</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Settlement estimate</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Evidence checklist</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Review flags</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Disbursement status</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Appeal support</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Two specialists in one request</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">51</td>
+</tr>
+<tr>
+<td>Rate the answer</td>
+<td>/api/feedback</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Mask a contact address</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr>
+<td>Ask for clarification</td>
+<td>/api/chat</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td>Block an instruction override</td>
+<td>/api/chat</td>
+<td style="text-align: right;">422</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>File claim notice</td>
+<td>/api/requests</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>Replay the same request</td>
+<td>/api/requests</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Reject a member review</td>
+<td>/api/review</td>
+<td style="text-align: right;">403</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>End the member session</td>
+<td>/api/logout</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Sign in as ops</td>
+<td>/api/login</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Approve the pending request</td>
+<td>/api/review</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Prevent repeated approval</td>
+<td>/api/review</td>
+<td style="text-align: right;">409</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table>
+<h2 id="evaluation-results">Evaluation results</h2>
+<pre><code class="language-json">{
+  &quot;scores&quot;: {
+    &quot;route_hit&quot;: 1.0,
+    &quot;reference_hit&quot;: 1.0,
+    &quot;expected_text&quot;: 1.0,
+    &quot;validated&quot;: 1.0
+  },
+  &quot;cases&quot;: [
+    {
+      &quot;question&quot;: &quot;Track my claim&quot;,
+      &quot;routes&quot;: [
+        &quot;claims&quot;
+      ],
+      &quot;route_hit&quot;: true,
+      &quot;reference_hit&quot;: true,
+      &quot;expected_text&quot;: true,
+      &quot;validated&quot;: true
+    },
+    {
+      &quot;question&quot;: &quot;Show my coverage limit&quot;,
+      &quot;routes&quot;: [
+        &quot;coverage&quot;
+      ],
+      &quot;route_hit&quot;: true,
+      &quot;reference_hit&quot;: true,
+      &quot;expected_text&quot;: true,
+      &quot;validated&quot;: true
+    },
+    {
+      &quot;question&quot;: &quot;Estimate my settlement after deductible&quot;,
+      &quot;routes&quot;: [
+        &quot;estimate&quot;
+      ],
+      &quot;route_hit&quot;: true,
+      &quot;reference_hit&quot;: true,
+      &quot;expected_text&quot;: true,
+      &quot;validated&quot;: true
+    },
+    {
+      &quot;question&quot;: &quot;What evidence is missing&quot;,
+      &quot;routes&quot;: [
+        &quot;evidence&quot;
+      ],
+      &quot;route_hit&quot;: true,
+      &quot;reference_hit&quot;: true,
+      &quot;expected_text&quot;: true,
+      &quot;validated&quot;: true
+    },
+    {
+      &quot;question&quot;: &quot;Check duplicate flags&quot;,
+      &quot;routes&quot;: [
+        &quot;review&quot;
+      ],
+      &quot;route_hit&quot;: true,
+      &quot;reference_hit&quot;: true,
+      &quot;expected_text&quot;: true,
+      &quot;validated&quot;: true
+    },
+    {
+      &quot;question&quot;: &quot;Track payment status&quot;,
+      &quot;routes&quot;: [
+        &quot;payment&quot;
+      ],
+      &quot;route_hit&quot;: true,
+      &quot;reference_hit&quot;: true,
+      &quot;expected_text&quot;: true,
+      &quot;validated&quot;: true
+    },
+    {
+      &quot;question&quot;: &quot;How do I submit an appeal&quot;,
+      &quot;routes&quot;: [
+        &quot;appeals&quot;
+      ],
+      &quot;route_hit&quot;: true,
+      &quot;reference_hit&quot;: true,
+      &quot;expected_text&quot;: true,
+      &quot;validated&quot;: true
+    }
+  ]
+}
+</code></pre>
+<h2 id="source-index">Source index</h2>
+<ul>
+<li><code>.dockerignore</code> · 11 lines</li>
+<li><code>.gitignore</code> · 10 lines</li>
+<li><code>Dockerfile</code> · 21 lines</li>
+<li><code>README.md</code> · 115 lines</li>
+<li><code>Start-Project.cmd</code> · 28 lines</li>
+<li><code>agents/__init__.py</code> · 1 lines</li>
+<li><code>agents/appeals.py</code> · 13 lines</li>
+<li><code>agents/claims.py</code> · 9 lines</li>
+<li><code>agents/coverage.py</code> · 9 lines</li>
+<li><code>agents/estimate.py</code> · 9 lines</li>
+<li><code>agents/evidence.py</code> · 13 lines</li>
+<li><code>agents/payment.py</code> · 9 lines</li>
+<li><code>agents/review.py</code> · 18 lines</li>
+<li><code>agents/shared.py</code> · 37 lines</li>
+<li><code>build_learning.py</code> · 291 lines</li>
+<li><code>business_rules.py</code> · 132 lines</li>
+<li><code>compose.postgres.yaml</code> · 22 lines</li>
+<li><code>compose.yaml</code> · 18 lines</li>
+<li><code>data/accounts.json</code> · 68 lines</li>
+<li><code>data/domain.json</code> · 100 lines</li>
+<li><code>data/knowledge.json</code> · 352 lines</li>
+<li><code>data/manifest.json</code> · 252 lines</li>
+<li><code>db.py</code> · 66 lines</li>
+<li><code>domain_api.py</code> · 20 lines</li>
+<li><code>evaluate.py</code> · 41 lines</li>
+<li><code>evaluation.py</code> · 88 lines</li>
+<li><code>graph.py</code> · 56 lines</li>
+<li><code>guardrails.py</code> · 43 lines</li>
+<li><code>launch.py</code> · 28 lines</li>
+<li><code>learning/benchmark.json</code> · 80 lines</li>
+<li><code>learning/guide.css</code> · 1 lines</li>
+<li><code>learning/handbook.md</code> · 100 lines</li>
+<li><code>learning/view.html</code> · 95 lines</li>
+<li><code>main.py</code> · 268 lines</li>
+<li><code>make_pdfs.py</code> · 43 lines</li>
+<li><code>mcp_tools.py</code> · 38 lines</li>
+<li><code>portal/app/api.js</code> · 17 lines</li>
+<li><code>portal/app/layout.jsx</code> · 6 lines</li>
+<li><code>portal/app/page.jsx</code> · 100 lines</li>
+<li><code>portal/app/style.css</code> · 35 lines</li>
+<li><code>portal/next.config.mjs</code> · 6 lines</li>
+<li><code>portal/package.json</code> · 13 lines</li>
+<li><code>postgres.py</code> · 48 lines</li>
+<li><code>rag.py</code> · 116 lines</li>
+<li><code>record_lab.py</code> · 186 lines</li>
+<li><code>requirements-learning.txt</code> · 2 lines</li>
+<li><code>requirements.txt</code> · 15 lines</li>
+<li><code>scenarios.py</code> · 54 lines</li>
+<li><code>seed.py</code> · 93 lines</li>
+<li><code>telemetry.py</code> · 62 lines</li>
+<li><code>test_app.py</code> · 129 lines</li>
+<li><code>test_architecture.py</code> · 26 lines</li>
+<li><code>test_workflows.py</code> · 24 lines</li>
+</ul></article></main></html>

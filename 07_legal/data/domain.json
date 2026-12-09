@@ -1,0 +1,92 @@
+{
+  "key": "legal",
+  "title": "Legal Document Analysis and Compliance Assistant",
+  "brand": "Folio",
+  "color": "#624c91",
+  "notice": "Fictional contract review for training. No legal advice, compliance certification or binding decisions.",
+  "number": 7,
+  "port": 8107,
+  "actions": [
+    "Request clause review",
+    "Request compliance review",
+    "Request renewal review"
+  ],
+  "inputs": [
+    "Clause label",
+    "Checklist gap",
+    "Renewal reference"
+  ],
+  "example_detail": "Liability",
+  "hint": "To analyze your own fictional excerpt, type a question followed by two colons. Example: Extract clauses :: Vendor must deliver on Monday.",
+  "sample": {
+    "text": "Vendor shall deliver monthly reports. Buyer must review within ten days. Liability is unlimited. Retention is twelve months.",
+    "baseline": "Vendor shall deliver quarterly reports. Liability is capped.",
+    "expiry": "2027-06-30",
+    "notice": 45,
+    "checklist": [
+      "retention",
+      "deletion",
+      "audit",
+      "liability",
+      "notice"
+    ]
+  },
+  "agents": [
+    {
+      "id": "clauses",
+      "title": "Clause extraction",
+      "keywords": "clause extract contract agreement",
+      "rule": "Split the supplied fictional excerpt into sentences and identify obligations expressed with shall or must.",
+      "example": "Extract contract clauses",
+      "expected": "Candidate clauses: Vendor shall deliver monthly reports |  Buyer must review within ten days."
+    },
+    {
+      "id": "renewal",
+      "title": "Renewal calendar",
+      "keywords": "renewal notice expiry deadline",
+      "rule": "Subtract the contractual notice period from the sample expiry date and verify calendar assumptions manually.",
+      "example": "Calculate renewal notice deadline",
+      "expected": "Review by 2027-05-16, assuming 45 calendar days before expiry."
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy review",
+      "keywords": "privacy retention deletion data",
+      "rule": "Check whether the excerpt mentions retention and deletion. Missing terms require review of the full agreement.",
+      "example": "Check privacy retention terms",
+      "expected": "Terms present in excerpt: retention. Verify context."
+    },
+    {
+      "id": "liability",
+      "title": "Liability review",
+      "keywords": "liability indemnity cap",
+      "rule": "Flag unlimited wording and locate references to liability limits for counsel.",
+      "example": "Review liability cap",
+      "expected": "Counsel review needed. Unlimited wording detected."
+    },
+    {
+      "id": "obligations",
+      "title": "Obligation register",
+      "keywords": "obligation duty deliverable",
+      "rule": "Record the responsible party, deliverable and due date separately.",
+      "example": "List contract obligations",
+      "expected": "Potential duties: Vendor shall deliver monthly reports | Buyer must review within ten days."
+    },
+    {
+      "id": "compliance",
+      "title": "Checklist comparison",
+      "keywords": "compliance audit missing checklist",
+      "rule": "Compare text with the internal training checklist. Keyword presence cannot establish compliance.",
+      "example": "Check missing compliance terms",
+      "expected": "Checklist terms absent from this excerpt: deletion, audit, notice. Review the full agreement."
+    },
+    {
+      "id": "research",
+      "title": "Document comparison",
+      "keywords": "compare version difference help",
+      "rule": "Compare the current excerpt against the baseline sentence by sentence.",
+      "example": "Compare contract versions",
+      "expected": "Added: ['Buyer must review within ten days', 'Liability is unlimited', 'Retention is twelve months', 'Vendor shall deliver monthly reports'] Removed: ['Liability is capped', 'Vendor shall deliver quarterly reports']"
+    }
+  ]
+}

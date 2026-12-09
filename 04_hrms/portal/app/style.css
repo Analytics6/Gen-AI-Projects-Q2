@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f1;color:#172c32;font:16px/1.55 system-ui}
+main{max-width:1120px;margin:auto;padding:32px}
+header{display:flex;align-items:center;gap:20px;padding:12px 5%;background:var(--ink);color:white}
+header span{margin-left:auto}
+header button{border:1px solid white}
+.brand{font:bold 29px Georgia}
+.login,.grid{display:grid;grid-template-columns:1.7fr 1fr;gap:32px;align-items:start}
+.login{padding-top:14vh;align-items:center}
+.login section{color:white;background:var(--ink);padding:42px;border-radius:16px}
+.login small{margin-top:60px}
+h1{font:normal clamp(32px,4vw,54px)/1.1 Georgia;margin:12px 0}
+h2{font-size:21px}
+small{display:block;letter-spacing:.07em;text-transform:uppercase;font-weight:650}
+form,article,aside{padding:24px;background:white;border:1px solid #d6dfdc;border-radius:14px;margin-bottom:18px}
+button,input,textarea,select{font:inherit;padding:10px 16px;border:1px solid #bccac8;border-radius:8px}
+input,textarea,select{display:block;width:100%;margin:6px 0 18px}
+textarea{min-height:115px}
+button{cursor:pointer;background:var(--ink);color:white;margin:3px}
+button:disabled{opacity:.55}
+button:hover{filter:brightness(.91)}
+nav{margin-bottom:28px}
+.minor,.prompt,nav button[aria-pressed=false]{background:white;color:var(--ink)}
+.prompt{width:100%;text-align:left;margin:5px 0}
+a,summary{display:block;color:var(--ink);padding:7px 0;cursor:pointer}
+pre,code,.answer{white-space:pre-wrap;overflow-wrap:anywhere}
+section,aside{min-width:0}
+[role=status]{color:#914621;font-weight:bold}
+@media(max-width:720px){.login,.grid{display:block}
+.login,main{padding:18px}
+.login section{padding:24px;margin-bottom:18px}
+header{flex-wrap:wrap;gap:6px}
+.brand{font-size:22px}
+}
+

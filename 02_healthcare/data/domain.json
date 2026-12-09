@@ -1,0 +1,88 @@
+{
+  "key": "healthcare",
+  "title": "Healthcare Knowledge and Patient Support Assistant",
+  "brand": "Meadow",
+  "color": "#156f77",
+  "notice": "Fictional administrative support only. No diagnosis, treatment or medical interpretation. For an emergency contact local emergency services.",
+  "number": 2,
+  "port": 8102,
+  "actions": [
+    "Request appointment",
+    "Request report copy",
+    "Request care callback"
+  ],
+  "inputs": [
+    "Preferred date and desk",
+    "Fictional report reference",
+    "Preferred callback window"
+  ],
+  "example_detail": "2027-05-04 Cedar",
+  "hint": "Use fictional scheduling information only. For symptoms or medical decisions contact a qualified clinician.",
+  "sample": {
+    "visit": "2027-04-16 10:30, Cedar desk",
+    "report": "Available for coordinator release",
+    "coverage": "Authorization paperwork pending",
+    "charges": 1800,
+    "paid": 1200,
+    "referral": "Received, coordinator assignment pending",
+    "desk": "Building B, weekdays 09:00 to 16:00"
+  },
+  "agents": [
+    {
+      "id": "appointments",
+      "title": "Visit scheduling",
+      "keywords": "appointment visit schedule booking",
+      "rule": "Choose a preferred clinic and time. A coordinator must confirm availability separately.",
+      "example": "Show my appointment schedule",
+      "expected": "Fictional visit on 2027-04-16 at 10:30, Cedar desk. Use Requests for scheduling changes."
+    },
+    {
+      "id": "reports",
+      "title": "Report access",
+      "keywords": "report lab result copy",
+      "rule": "Only release status is shown. Ask a clinician to explain the report.",
+      "example": "Is my lab report available",
+      "expected": "Available for coordinator release. Contact the care team for interpretation."
+    },
+    {
+      "id": "coverage",
+      "title": "Visit coverage",
+      "keywords": "coverage insurance authorization",
+      "rule": "The sample desk checks administrative paperwork. Coverage remains unconfirmed until reviewed.",
+      "example": "Check my coverage paperwork",
+      "expected": "Authorization paperwork pending. No coverage guarantee."
+    },
+    {
+      "id": "billing",
+      "title": "Billing desk",
+      "keywords": "bill invoice charge balance billing",
+      "rule": "Compare posted charges with recorded payments and request an itemized copy if needed.",
+      "example": "Show my billing balance",
+      "expected": "Sample invoice balance INR 600."
+    },
+    {
+      "id": "referrals",
+      "title": "Referral tracking",
+      "keywords": "referral specialist",
+      "rule": "The receiving desk records when a referral arrives and assigns a coordinator.",
+      "example": "Track my referral",
+      "expected": "Received, coordinator assignment pending."
+    },
+    {
+      "id": "records",
+      "title": "Record requests",
+      "keywords": "record consent privacy",
+      "rule": "Request a copy through the review queue and describe the document without personal identifiers.",
+      "example": "Explain record consent",
+      "expected": "Use Request report copy. A coordinator checks consent separately."
+    },
+    {
+      "id": "navigation",
+      "title": "Clinic navigation",
+      "keywords": "clinic location hours help",
+      "rule": "Visit the welcome desk for directions and accessibility assistance.",
+      "example": "Show clinic location and hours",
+      "expected": "Building B, weekdays 09:00 to 16:00."
+    }
+  ]
+}

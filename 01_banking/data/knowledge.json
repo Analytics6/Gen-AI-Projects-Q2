@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "loans",
+    "title": "Loan instalments / Operating rule",
+    "body": "Compare monthly instalments using principal, annual rate and term. Fees are excluded.  Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D002",
+    "kind": "loans",
+    "title": "Loan instalments / Worked example",
+    "body": "Ask \"Calculate loan EMI for 300000 at 9 percent over 36 months\". Compare the answer against the signed-in sample record. Monthly EMI INR 9,539.92 on 300000 at 9% for 36 months, excluding fees. Compare monthly instalments using principal, annual rate and term. Fees are excluded. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D003",
+    "kind": "loans",
+    "title": "Loan instalments / Input checklist",
+    "body": "Use only fictional values. Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example. Compare monthly instalments using principal, annual rate and term. Fees are excluded. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D004",
+    "kind": "loans",
+    "title": "Loan instalments / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Submit loan enquiry requires Principal in whole INR. Compare monthly instalments using principal, annual rate and term. Fees are excluded. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D005",
+    "kind": "loans",
+    "title": "Loan instalments / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare monthly instalments using principal, annual rate and term. Fees are excluded. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D006",
+    "kind": "loans",
+    "title": "Loan instalments / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare monthly instalments using principal, annual rate and term. Fees are excluded. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D007",
+    "kind": "loans",
+    "title": "Loan instalments / Practice exercise",
+    "body": "Run \"Calculate loan EMI for 300000 at 9 percent over 36 months\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare monthly instalments using principal, annual rate and term. Fees are excluded. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D008",
+    "kind": "loans",
+    "title": "Loan instalments / Cross-team exercise",
+    "body": "Combine this question with \"Show my monthly budget surplus\". Verify both routes, both references and one trace. Compare monthly instalments using principal, annual rate and term. Fees are excluded. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Calculate loan EMI for 300000 at 9 percent over 36 months"
+  },
+  {
+    "id": "D009",
+    "kind": "budget",
+    "title": "Budget planning / Operating rule",
+    "body": "Subtract monthly spending from income before comparing savings scenarios.  Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my monthly budget surplus"
+  },
+  {
+    "id": "D010",
+    "kind": "budget",
+    "title": "Budget planning / Worked example",
+    "body": "Ask \"Show my monthly budget surplus\". Compare the answer against the signed-in sample record. Monthly surplus INR 29,000 before unrecorded costs. Subtract monthly spending from income before comparing savings scenarios. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my monthly budget surplus"
+  },
+  {
+    "id": "D011",
+    "kind": "budget",
+    "title": "Budget planning / Input checklist",
+    "body": "Use only fictional values. Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example. Subtract monthly spending from income before comparing savings scenarios. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my monthly budget surplus"
+  },
+  {
+    "id": "D012",
+    "kind": "budget",
+    "title": "Budget planning / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request statement requires Statement period. Subtract monthly spending from income before comparing savings scenarios. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my monthly budget surplus"
+  },
+  {
+    "id": "D013",
+    "kind": "budget",
+    "title": "Budget planning / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Subtract monthly spending from income before comparing savings scenarios. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my monthly budget surplus"
+  },
+  {
+    "id": "D014",
+    "kind": "budget",
+    "title": "Budget planning / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Subtract monthly spending from income before comparing savings scenarios. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my monthly budget surplus"
+  },
+  {
+    "id": "D015",
+    "kind": "budget",
+    "title": "Budget planning / Practice exercise",
+    "body": "Run \"Show my monthly budget surplus\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Subtract monthly spending from income before comparing savings scenarios. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my monthly budget surplus"
+  },
+  {
+    "id": "D016",
+    "kind": "accounts",
+    "title": "Account summary / Operating rule",
+    "body": "The available demo balance excludes pending entries.  Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my account balance"
+  },
+  {
+    "id": "D017",
+    "kind": "accounts",
+    "title": "Account summary / Worked example",
+    "body": "Ask \"Show my account balance\". Compare the answer against the signed-in sample record. Available sample balance INR 42,500. The available demo balance excludes pending entries. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my account balance"
+  },
+  {
+    "id": "D018",
+    "kind": "accounts",
+    "title": "Account summary / Input checklist",
+    "body": "Use only fictional values. Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example. The available demo balance excludes pending entries. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my account balance"
+  },
+  {
+    "id": "D019",
+    "kind": "accounts",
+    "title": "Account summary / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request repayment review requires Reason for review. The available demo balance excludes pending entries. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my account balance"
+  },
+  {
+    "id": "D020",
+    "kind": "accounts",
+    "title": "Account summary / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The available demo balance excludes pending entries. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my account balance"
+  },
+  {
+    "id": "D021",
+    "kind": "accounts",
+    "title": "Account summary / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The available demo balance excludes pending entries. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my account balance"
+  },
+  {
+    "id": "D022",
+    "kind": "accounts",
+    "title": "Account summary / Practice exercise",
+    "body": "Run \"Show my account balance\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The available demo balance excludes pending entries. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Show my account balance"
+  },
+  {
+    "id": "D023",
+    "kind": "payments",
+    "title": "Repayments / Operating rule",
+    "body": "Review the next scheduled instalment before requesting a change.  Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "When is my next repayment due"
+  },
+  {
+    "id": "D024",
+    "kind": "payments",
+    "title": "Repayments / Worked example",
+    "body": "Ask \"When is my next repayment due\". Compare the answer against the signed-in sample record. Scheduled on the 15th of each month. Review the next scheduled instalment before requesting a change. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "When is my next repayment due"
+  },
+  {
+    "id": "D025",
+    "kind": "payments",
+    "title": "Repayments / Input checklist",
+    "body": "Use only fictional values. Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example. Review the next scheduled instalment before requesting a change. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "When is my next repayment due"
+  },
+  {
+    "id": "D026",
+    "kind": "payments",
+    "title": "Repayments / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Submit loan enquiry requires Principal in whole INR. Review the next scheduled instalment before requesting a change. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "When is my next repayment due"
+  },
+  {
+    "id": "D027",
+    "kind": "payments",
+    "title": "Repayments / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Review the next scheduled instalment before requesting a change. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "When is my next repayment due"
+  },
+  {
+    "id": "D028",
+    "kind": "payments",
+    "title": "Repayments / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Review the next scheduled instalment before requesting a change. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "When is my next repayment due"
+  },
+  {
+    "id": "D029",
+    "kind": "payments",
+    "title": "Repayments / Practice exercise",
+    "body": "Run \"When is my next repayment due\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Review the next scheduled instalment before requesting a change. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "When is my next repayment due"
+  },
+  {
+    "id": "D030",
+    "kind": "documents",
+    "title": "Application documents / Operating rule",
+    "body": "Use placeholders for income evidence and identity checks. Never upload actual identifiers.  Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "List application documents"
+  },
+  {
+    "id": "D031",
+    "kind": "documents",
+    "title": "Application documents / Worked example",
+    "body": "Ask \"List application documents\". Compare the answer against the signed-in sample record. Checklist: fictional income summary, demo identity reference and requested term. Use placeholders for income evidence and identity checks. Never upload actual identifiers. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "List application documents"
+  },
+  {
+    "id": "D032",
+    "kind": "documents",
+    "title": "Application documents / Input checklist",
+    "body": "Use only fictional values. Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example. Use placeholders for income evidence and identity checks. Never upload actual identifiers. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "List application documents"
+  },
+  {
+    "id": "D033",
+    "kind": "documents",
+    "title": "Application documents / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request statement requires Statement period. Use placeholders for income evidence and identity checks. Never upload actual identifiers. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "List application documents"
+  },
+  {
+    "id": "D034",
+    "kind": "documents",
+    "title": "Application documents / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Use placeholders for income evidence and identity checks. Never upload actual identifiers. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "List application documents"
+  },
+  {
+    "id": "D035",
+    "kind": "documents",
+    "title": "Application documents / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Use placeholders for income evidence and identity checks. Never upload actual identifiers. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "List application documents"
+  },
+  {
+    "id": "D036",
+    "kind": "documents",
+    "title": "Application documents / Practice exercise",
+    "body": "Run \"List application documents\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Use placeholders for income evidence and identity checks. Never upload actual identifiers. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "List application documents"
+  },
+  {
+    "id": "D037",
+    "kind": "deposits",
+    "title": "Deposit projections / Operating rule",
+    "body": "Annual compounding assumes unchanged rates and no withdrawals.  Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Estimate deposit maturity"
+  },
+  {
+    "id": "D038",
+    "kind": "deposits",
+    "title": "Deposit projections / Worked example",
+    "body": "Ask \"Estimate deposit maturity\". Compare the answer against the signed-in sample record. INR 23,820.32 after 3 years at 6%. Annual compounding assumes unchanged rates and no withdrawals. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Estimate deposit maturity"
+  },
+  {
+    "id": "D039",
+    "kind": "deposits",
+    "title": "Deposit projections / Input checklist",
+    "body": "Use only fictional values. Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example. Annual compounding assumes unchanged rates and no withdrawals. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Estimate deposit maturity"
+  },
+  {
+    "id": "D040",
+    "kind": "deposits",
+    "title": "Deposit projections / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request repayment review requires Reason for review. Annual compounding assumes unchanged rates and no withdrawals. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Estimate deposit maturity"
+  },
+  {
+    "id": "D041",
+    "kind": "deposits",
+    "title": "Deposit projections / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Annual compounding assumes unchanged rates and no withdrawals. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Estimate deposit maturity"
+  },
+  {
+    "id": "D042",
+    "kind": "deposits",
+    "title": "Deposit projections / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Annual compounding assumes unchanged rates and no withdrawals. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Estimate deposit maturity"
+  },
+  {
+    "id": "D043",
+    "kind": "deposits",
+    "title": "Deposit projections / Practice exercise",
+    "body": "Run \"Estimate deposit maturity\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Annual compounding assumes unchanged rates and no withdrawals. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "Estimate deposit maturity"
+  },
+  {
+    "id": "D044",
+    "kind": "support",
+    "title": "Service requests / Operating rule",
+    "body": "A reviewer handles statement and discrepancy requests in the case queue.  Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "How can I request a statement"
+  },
+  {
+    "id": "D045",
+    "kind": "support",
+    "title": "Service requests / Worked example",
+    "body": "Ask \"How can I request a statement\". Compare the answer against the signed-in sample record. Use Requests to ask for a statement or repayment review. A reviewer handles statement and discrepancy requests in the case queue. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "How can I request a statement"
+  },
+  {
+    "id": "D046",
+    "kind": "support",
+    "title": "Service requests / Input checklist",
+    "body": "Use only fictional values. Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example. A reviewer handles statement and discrepancy requests in the case queue. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "How can I request a statement"
+  },
+  {
+    "id": "D047",
+    "kind": "support",
+    "title": "Service requests / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Submit loan enquiry requires Principal in whole INR. A reviewer handles statement and discrepancy requests in the case queue. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "How can I request a statement"
+  },
+  {
+    "id": "D048",
+    "kind": "support",
+    "title": "Service requests / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. A reviewer handles statement and discrepancy requests in the case queue. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "How can I request a statement"
+  },
+  {
+    "id": "D049",
+    "kind": "support",
+    "title": "Service requests / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. A reviewer handles statement and discrepancy requests in the case queue. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "How can I request a statement"
+  },
+  {
+    "id": "D050",
+    "kind": "support",
+    "title": "Service requests / Practice exercise",
+    "body": "Run \"How can I request a statement\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. A reviewer handles statement and discrepancy requests in the case queue. Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+    "example": "How can I request a statement"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Demand forecast / Operating rule",
+    "kind": "forecast"
+  },
+  {
+    "id": "D002",
+    "title": "Demand forecast / Worked example",
+    "kind": "forecast"
+  },
+  {
+    "id": "D003",
+    "title": "Demand forecast / Input checklist",
+    "kind": "forecast"
+  },
+  {
+    "id": "D004",
+    "title": "Demand forecast / Review procedure",
+    "kind": "forecast"
+  },
+  {
+    "id": "D005",
+    "title": "Demand forecast / Evidence guide",
+    "kind": "forecast"
+  },
+  {
+    "id": "D006",
+    "title": "Demand forecast / Exception handling",
+    "kind": "forecast"
+  },
+  {
+    "id": "D007",
+    "title": "Demand forecast / Practice exercise",
+    "kind": "forecast"
+  },
+  {
+    "id": "D008",
+    "title": "Demand forecast / Cross-team exercise",
+    "kind": "forecast"
+  },
+  {
+    "id": "D009",
+    "title": "Replenishment / Operating rule",
+    "kind": "reorder"
+  },
+  {
+    "id": "D010",
+    "title": "Replenishment / Worked example",
+    "kind": "reorder"
+  },
+  {
+    "id": "D011",
+    "title": "Replenishment / Input checklist",
+    "kind": "reorder"
+  },
+  {
+    "id": "D012",
+    "title": "Replenishment / Review procedure",
+    "kind": "reorder"
+  },
+  {
+    "id": "D013",
+    "title": "Replenishment / Evidence guide",
+    "kind": "reorder"
+  },
+  {
+    "id": "D014",
+    "title": "Replenishment / Exception handling",
+    "kind": "reorder"
+  },
+  {
+    "id": "D015",
+    "title": "Replenishment / Practice exercise",
+    "kind": "reorder"
+  },
+  {
+    "id": "D016",
+    "title": "Stock coverage / Operating rule",
+    "kind": "stock"
+  },
+  {
+    "id": "D017",
+    "title": "Stock coverage / Worked example",
+    "kind": "stock"
+  },
+  {
+    "id": "D018",
+    "title": "Stock coverage / Input checklist",
+    "kind": "stock"
+  },
+  {
+    "id": "D019",
+    "title": "Stock coverage / Review procedure",
+    "kind": "stock"
+  },
+  {
+    "id": "D020",
+    "title": "Stock coverage / Evidence guide",
+    "kind": "stock"
+  },
+  {
+    "id": "D021",
+    "title": "Stock coverage / Exception handling",
+    "kind": "stock"
+  },
+  {
+    "id": "D022",
+    "title": "Stock coverage / Practice exercise",
+    "kind": "stock"
+  },
+  {
+    "id": "D023",
+    "title": "Supplier performance / Operating rule",
+    "kind": "suppliers"
+  },
+  {
+    "id": "D024",
+    "title": "Supplier performance / Worked example",
+    "kind": "suppliers"
+  },
+  {
+    "id": "D025",
+    "title": "Supplier performance / Input checklist",
+    "kind": "suppliers"
+  },
+  {
+    "id": "D026",
+    "title": "Supplier performance / Review procedure",
+    "kind": "suppliers"
+  },
+  {
+    "id": "D027",
+    "title": "Supplier performance / Evidence guide",
+    "kind": "suppliers"
+  },
+  {
+    "id": "D028",
+    "title": "Supplier performance / Exception handling",
+    "kind": "suppliers"
+  },
+  {
+    "id": "D029",
+    "title": "Supplier performance / Practice exercise",
+    "kind": "suppliers"
+  },
+  {
+    "id": "D030",
+    "title": "Shipment exceptions / Operating rule",
+    "kind": "logistics"
+  },
+  {
+    "id": "D031",
+    "title": "Shipment exceptions / Worked example",
+    "kind": "logistics"
+  },
+  {
+    "id": "D032",
+    "title": "Shipment exceptions / Input checklist",
+    "kind": "logistics"
+  },
+  {
+    "id": "D033",
+    "title": "Shipment exceptions / Review procedure",
+    "kind": "logistics"
+  },
+  {
+    "id": "D034",
+    "title": "Shipment exceptions / Evidence guide",
+    "kind": "logistics"
+  },
+  {
+    "id": "D035",
+    "title": "Shipment exceptions / Exception handling",
+    "kind": "logistics"
+  },
+  {
+    "id": "D036",
+    "title": "Shipment exceptions / Practice exercise",
+    "kind": "logistics"
+  },
+  {
+    "id": "D037",
+    "title": "Quality inspection / Operating rule",
+    "kind": "quality"
+  },
+  {
+    "id": "D038",
+    "title": "Quality inspection / Worked example",
+    "kind": "quality"
+  },
+  {
+    "id": "D039",
+    "title": "Quality inspection / Input checklist",
+    "kind": "quality"
+  },
+  {
+    "id": "D040",
+    "title": "Quality inspection / Review procedure",
+    "kind": "quality"
+  },
+  {
+    "id": "D041",
+    "title": "Quality inspection / Evidence guide",
+    "kind": "quality"
+  },
+  {
+    "id": "D042",
+    "title": "Quality inspection / Exception handling",
+    "kind": "quality"
+  },
+  {
+    "id": "D043",
+    "title": "Quality inspection / Practice exercise",
+    "kind": "quality"
+  },
+  {
+    "id": "D044",
+    "title": "Holding cost / Operating rule",
+    "kind": "cost"
+  },
+  {
+    "id": "D045",
+    "title": "Holding cost / Worked example",
+    "kind": "cost"
+  },
+  {
+    "id": "D046",
+    "title": "Holding cost / Input checklist",
+    "kind": "cost"
+  },
+  {
+    "id": "D047",
+    "title": "Holding cost / Review procedure",
+    "kind": "cost"
+  },
+  {
+    "id": "D048",
+    "title": "Holding cost / Evidence guide",
+    "kind": "cost"
+  },
+  {
+    "id": "D049",
+    "title": "Holding cost / Exception handling",
+    "kind": "cost"
+  },
+  {
+    "id": "D050",
+    "title": "Holding cost / Practice exercise",
+    "kind": "cost"
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "scores": {
+    "route_hit": 1.0,
+    "reference_hit": 1.0,
+    "expected_text": 1.0,
+    "validated": 1.0
+  },
+  "cases": [
+    {
+      "question": "Calculate revenue growth",
+      "routes": [
+        "revenue"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Calculate gross margin",
+      "routes": [
+        "margin"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Rank regional segments",
+      "routes": [
+        "segments"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Forecast sales with 8 percent growth",
+      "routes": [
+        "revenue",
+        "forecast"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Check revenue anomaly",
+      "routes": [
+        "revenue",
+        "anomaly"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Show research methodology",
+      "routes": [
+        "research"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    },
+    {
+      "question": "Prepare an executive brief",
+      "routes": [
+        "brief"
+      ],
+      "route_hit": true,
+      "reference_hit": true,
+      "expected_text": true,
+      "validated": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "maya": {
+    "visit": "2027-04-16 10:30, Cedar desk",
+    "report": "Available for coordinator release",
+    "coverage": "Authorization paperwork pending",
+    "charges": 1800,
+    "paid": 1200,
+    "referral": "Received, coordinator assignment pending",
+    "desk": "Building B, weekdays 09:00 to 16:00",
+    "approved_requests": []
+  },
+  "arjun": {
+    "visit": "2027-04-17 10:30, Cedar desk",
+    "report": "Available for coordinator release",
+    "coverage": "Authorization paperwork pending",
+    "charges": 1800,
+    "paid": 1200,
+    "referral": "Received, coordinator assignment pending",
+    "desk": "Building B, weekdays 09:00 to 16:00",
+    "approved_requests": []
+  },
+  "ops": {
+    "visit": "2027-04-18 10:30, Cedar desk",
+    "report": "Available for coordinator release",
+    "coverage": "Authorization paperwork pending",
+    "charges": 1800,
+    "paid": 1200,
+    "referral": "Received, coordinator assignment pending",
+    "desk": "Building B, weekdays 09:00 to 16:00",
+    "approved_requests": []
+  }
+}

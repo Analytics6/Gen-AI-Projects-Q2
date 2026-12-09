@@ -1,0 +1,112 @@
+{
+  "key": "supply_chain",
+  "title": "Supply Chain and Inventory Optimization Agentic Platform",
+  "brand": "Relay",
+  "color": "#236386",
+  "notice": "Planning simulation only. No supplier commitments or physical inventory movements.",
+  "number": 6,
+  "port": 8106,
+  "actions": [
+    "Raise purchase request",
+    "Request stock count",
+    "Request supplier review"
+  ],
+  "inputs": [
+    "Whole units to add to inbound",
+    "Count location",
+    "Supplier name"
+  ],
+  "example_detail": "90",
+  "hint": "The sample warehouse uses daily units, calendar days and INR. Review the recommendation before requesting units.",
+  "sample": {
+    "sku": "W-21",
+    "daily": [
+      18,
+      22,
+      20,
+      23,
+      17,
+      21,
+      19
+    ],
+    "lead": 5,
+    "review": 3,
+    "safety": 30,
+    "stock": 75,
+    "inbound": 25,
+    "vendors": {
+      "North": [
+        47,
+        50
+      ],
+      "East": [
+        35,
+        40
+      ]
+    },
+    "scheduled": 7,
+    "projected": 9,
+    "rejected": 4,
+    "inspected": 200,
+    "cost": 80,
+    "carrying": 0.18
+  },
+  "agents": [
+    {
+      "id": "forecast",
+      "title": "Demand forecast",
+      "keywords": "forecast demand trend",
+      "rule": "The next daily forecast is the arithmetic mean of the last seven observations.",
+      "example": "Forecast daily demand",
+      "expected": "Mean demand 20.00 units per day over the last week."
+    },
+    {
+      "id": "reorder",
+      "title": "Replenishment",
+      "keywords": "reorder replenish purchase safety",
+      "rule": "Cover lead time plus review days, add safety stock and subtract on-hand and inbound units.",
+      "example": "Calculate reorder quantity",
+      "expected": "Suggested order for W-21: 90 units including safety stock."
+    },
+    {
+      "id": "stock",
+      "title": "Stock coverage",
+      "keywords": "stock inventory coverage warehouse",
+      "rule": "Days of cover divide on-hand quantity by mean daily demand. Inbound stock is excluded.",
+      "example": "Calculate inventory coverage",
+      "expected": "3.75 days on hand, excluding 25 inbound units."
+    },
+    {
+      "id": "suppliers",
+      "title": "Supplier performance",
+      "keywords": "supplier vendor performance",
+      "rule": "Rank vendors by observed on-time share and show the sample size.",
+      "example": "Compare supplier performance",
+      "expected": "On-time ranking: North 94.0% of 50, East 87.5% of 40."
+    },
+    {
+      "id": "logistics",
+      "title": "Shipment exceptions",
+      "keywords": "shipment logistics delay freight",
+      "rule": "Compare scheduled and projected arrival days and escalate positive delays.",
+      "example": "Check shipment delay",
+      "expected": "Projected delay 2 days."
+    },
+    {
+      "id": "quality",
+      "title": "Quality inspection",
+      "keywords": "quality defect inspection",
+      "rule": "Divide rejected units by inspected units and retain the denominator.",
+      "example": "Calculate defect rate",
+      "expected": "Rejected 4 of 200 units (2.0%)."
+    },
+    {
+      "id": "cost",
+      "title": "Holding cost",
+      "keywords": "cost carrying value",
+      "rule": "Multiply on-hand units by unit cost and annual carrying fraction.",
+      "example": "Estimate annual holding cost",
+      "expected": "Annual holding estimate INR 1,080.00."
+    }
+  ]
+}

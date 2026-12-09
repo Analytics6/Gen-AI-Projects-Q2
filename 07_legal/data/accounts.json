@@ -1,0 +1,44 @@
+{
+  "maya": {
+    "text": "Vendor shall deliver monthly reports. Buyer must review within ten days. Liability is unlimited. Retention is twelve months.",
+    "baseline": "Vendor shall deliver quarterly reports. Liability is capped.",
+    "expiry": "2027-06-30",
+    "notice": 45,
+    "checklist": [
+      "retention",
+      "deletion",
+      "audit",
+      "liability",
+      "notice"
+    ],
+    "approved_requests": []
+  },
+  "arjun": {
+    "text": "Vendor shall deliver monthly reports. Buyer must review within ten days. Liability is unlimited. Retention is twelve months.",
+    "baseline": "Vendor shall deliver quarterly reports. Liability is capped.",
+    "expiry": "2027-06-30",
+    "notice": 50,
+    "checklist": [
+      "retention",
+      "deletion",
+      "audit",
+      "liability",
+      "notice"
+    ],
+    "approved_requests": []
+  },
+  "ops": {
+    "text": "Vendor shall deliver monthly reports. Buyer must review within ten days. Liability is unlimited. Retention is twelve months.",
+    "baseline": "Vendor shall deliver quarterly reports. Liability is capped.",
+    "expiry": "2027-06-30",
+    "notice": 55,
+    "checklist": [
+      "retention",
+      "deletion",
+      "audit",
+      "liability",
+      "notice"
+    ],
+    "approved_requests": []
+  }
+}

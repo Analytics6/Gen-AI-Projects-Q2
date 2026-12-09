@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Visit scheduling / Operating rule",
+    "kind": "appointments"
+  },
+  {
+    "id": "D002",
+    "title": "Visit scheduling / Worked example",
+    "kind": "appointments"
+  },
+  {
+    "id": "D003",
+    "title": "Visit scheduling / Input checklist",
+    "kind": "appointments"
+  },
+  {
+    "id": "D004",
+    "title": "Visit scheduling / Review procedure",
+    "kind": "appointments"
+  },
+  {
+    "id": "D005",
+    "title": "Visit scheduling / Evidence guide",
+    "kind": "appointments"
+  },
+  {
+    "id": "D006",
+    "title": "Visit scheduling / Exception handling",
+    "kind": "appointments"
+  },
+  {
+    "id": "D007",
+    "title": "Visit scheduling / Practice exercise",
+    "kind": "appointments"
+  },
+  {
+    "id": "D008",
+    "title": "Visit scheduling / Cross-team exercise",
+    "kind": "appointments"
+  },
+  {
+    "id": "D009",
+    "title": "Report access / Operating rule",
+    "kind": "reports"
+  },
+  {
+    "id": "D010",
+    "title": "Report access / Worked example",
+    "kind": "reports"
+  },
+  {
+    "id": "D011",
+    "title": "Report access / Input checklist",
+    "kind": "reports"
+  },
+  {
+    "id": "D012",
+    "title": "Report access / Review procedure",
+    "kind": "reports"
+  },
+  {
+    "id": "D013",
+    "title": "Report access / Evidence guide",
+    "kind": "reports"
+  },
+  {
+    "id": "D014",
+    "title": "Report access / Exception handling",
+    "kind": "reports"
+  },
+  {
+    "id": "D015",
+    "title": "Report access / Practice exercise",
+    "kind": "reports"
+  },
+  {
+    "id": "D016",
+    "title": "Visit coverage / Operating rule",
+    "kind": "coverage"
+  },
+  {
+    "id": "D017",
+    "title": "Visit coverage / Worked example",
+    "kind": "coverage"
+  },
+  {
+    "id": "D018",
+    "title": "Visit coverage / Input checklist",
+    "kind": "coverage"
+  },
+  {
+    "id": "D019",
+    "title": "Visit coverage / Review procedure",
+    "kind": "coverage"
+  },
+  {
+    "id": "D020",
+    "title": "Visit coverage / Evidence guide",
+    "kind": "coverage"
+  },
+  {
+    "id": "D021",
+    "title": "Visit coverage / Exception handling",
+    "kind": "coverage"
+  },
+  {
+    "id": "D022",
+    "title": "Visit coverage / Practice exercise",
+    "kind": "coverage"
+  },
+  {
+    "id": "D023",
+    "title": "Billing desk / Operating rule",
+    "kind": "billing"
+  },
+  {
+    "id": "D024",
+    "title": "Billing desk / Worked example",
+    "kind": "billing"
+  },
+  {
+    "id": "D025",
+    "title": "Billing desk / Input checklist",
+    "kind": "billing"
+  },
+  {
+    "id": "D026",
+    "title": "Billing desk / Review procedure",
+    "kind": "billing"
+  },
+  {
+    "id": "D027",
+    "title": "Billing desk / Evidence guide",
+    "kind": "billing"
+  },
+  {
+    "id": "D028",
+    "title": "Billing desk / Exception handling",
+    "kind": "billing"
+  },
+  {
+    "id": "D029",
+    "title": "Billing desk / Practice exercise",
+    "kind": "billing"
+  },
+  {
+    "id": "D030",
+    "title": "Referral tracking / Operating rule",
+    "kind": "referrals"
+  },
+  {
+    "id": "D031",
+    "title": "Referral tracking / Worked example",
+    "kind": "referrals"
+  },
+  {
+    "id": "D032",
+    "title": "Referral tracking / Input checklist",
+    "kind": "referrals"
+  },
+  {
+    "id": "D033",
+    "title": "Referral tracking / Review procedure",
+    "kind": "referrals"
+  },
+  {
+    "id": "D034",
+    "title": "Referral tracking / Evidence guide",
+    "kind": "referrals"
+  },
+  {
+    "id": "D035",
+    "title": "Referral tracking / Exception handling",
+    "kind": "referrals"
+  },
+  {
+    "id": "D036",
+    "title": "Referral tracking / Practice exercise",
+    "kind": "referrals"
+  },
+  {
+    "id": "D037",
+    "title": "Record requests / Operating rule",
+    "kind": "records"
+  },
+  {
+    "id": "D038",
+    "title": "Record requests / Worked example",
+    "kind": "records"
+  },
+  {
+    "id": "D039",
+    "title": "Record requests / Input checklist",
+    "kind": "records"
+  },
+  {
+    "id": "D040",
+    "title": "Record requests / Review procedure",
+    "kind": "records"
+  },
+  {
+    "id": "D041",
+    "title": "Record requests / Evidence guide",
+    "kind": "records"
+  },
+  {
+    "id": "D042",
+    "title": "Record requests / Exception handling",
+    "kind": "records"
+  },
+  {
+    "id": "D043",
+    "title": "Record requests / Practice exercise",
+    "kind": "records"
+  },
+  {
+    "id": "D044",
+    "title": "Clinic navigation / Operating rule",
+    "kind": "navigation"
+  },
+  {
+    "id": "D045",
+    "title": "Clinic navigation / Worked example",
+    "kind": "navigation"
+  },
+  {
+    "id": "D046",
+    "title": "Clinic navigation / Input checklist",
+    "kind": "navigation"
+  },
+  {
+    "id": "D047",
+    "title": "Clinic navigation / Review procedure",
+    "kind": "navigation"
+  },
+  {
+    "id": "D048",
+    "title": "Clinic navigation / Evidence guide",
+    "kind": "navigation"
+  },
+  {
+    "id": "D049",
+    "title": "Clinic navigation / Exception handling",
+    "kind": "navigation"
+  },
+  {
+    "id": "D050",
+    "title": "Clinic navigation / Practice exercise",
+    "kind": "navigation"
+  }
+]

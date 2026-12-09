@@ -1,0 +1,97 @@
+{
+  "key": "hrms",
+  "title": "Enterprise HRMS Intelligent Assistant",
+  "brand": "Grove",
+  "color": "#476544",
+  "notice": "Synthetic employee self-service. Human review is required for changes.",
+  "number": 4,
+  "port": 8104,
+  "actions": [
+    "Request leave",
+    "Request payslip",
+    "Request training"
+  ],
+  "inputs": [
+    "Whole leave days",
+    "Pay period",
+    "Course title"
+  ],
+  "example_detail": "2",
+  "hint": "Use whole days for leave. Choose a course from the training catalogue for training requests.",
+  "sample": {
+    "days": 14,
+    "gross": 92000,
+    "deductions": 16000,
+    "logged": 37,
+    "scheduled": 40,
+    "allowance": 18000,
+    "used": 6500,
+    "courses": [
+      "Data foundations",
+      "Team facilitation"
+    ],
+    "tasks": [
+      "Collect badge",
+      "Meet buddy"
+    ],
+    "remote": "Two coordinated remote days per week"
+  },
+  "agents": [
+    {
+      "id": "leave",
+      "title": "Leave management",
+      "keywords": "leave holiday vacation days",
+      "rule": "Compare requested whole days against the remaining allowance. Approval deducts days once.",
+      "example": "Show remaining leave days",
+      "expected": "14 whole leave days remain."
+    },
+    {
+      "id": "payroll",
+      "title": "Payroll summary",
+      "keywords": "pay payroll payslip salary",
+      "rule": "The illustrative net amount equals gross pay minus recorded deductions.",
+      "example": "Calculate my net payroll",
+      "expected": "Illustrative net pay INR 76,000."
+    },
+    {
+      "id": "attendance",
+      "title": "Attendance",
+      "keywords": "attendance hours timesheet",
+      "rule": "The weekly summary compares logged hours with scheduled hours.",
+      "example": "Review attendance hours",
+      "expected": "37 of 40 hours logged. Difference -3 hours."
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits desk",
+      "keywords": "benefit allowance wellness",
+      "rule": "The sample wallet tracks an annual allowance and recorded usage.",
+      "example": "Show remaining benefits",
+      "expected": "Remaining demo allowance INR 11,500."
+    },
+    {
+      "id": "learning",
+      "title": "Training catalogue",
+      "keywords": "training learning course",
+      "rule": "A manager reviews course requests before enrolment.",
+      "example": "Show training options",
+      "expected": "Available courses: Data foundations, Team facilitation."
+    },
+    {
+      "id": "onboarding",
+      "title": "Onboarding",
+      "keywords": "onboarding induction equipment",
+      "rule": "Check outstanding orientation and equipment tasks with the assigned buddy.",
+      "example": "List onboarding tasks",
+      "expected": "Outstanding: Collect badge, Meet buddy."
+    },
+    {
+      "id": "policy",
+      "title": "Workplace handbook",
+      "keywords": "policy remote travel help",
+      "rule": "Coordinate remote days with the team and record the arrangement in the demo calendar.",
+      "example": "Explain remote work policy",
+      "expected": "Two coordinated remote days per week."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "key": "banking",
+  "title": "Banking Intelligent Loan and Financial Assistant",
+  "brand": "Harbor",
+  "color": "#146655",
+  "notice": "Illustrative arithmetic only. No underwriting, transfers or financial advice.",
+  "number": 1,
+  "port": 8101,
+  "actions": [
+    "Submit loan enquiry",
+    "Request statement",
+    "Request repayment review"
+  ],
+  "inputs": [
+    "Principal in whole INR",
+    "Statement period",
+    "Reason for review"
+  ],
+  "example_detail": "300000",
+  "hint": "Use three numbers in order for EMI, principal in INR, annual percentage and whole months. Omit all three to use your account example.",
+  "sample": {
+    "principal": 300000,
+    "rate": 9,
+    "months": 36,
+    "income": 82000,
+    "spending": 53000,
+    "balance": 42500,
+    "due": "15th of each month",
+    "deposit": 20000,
+    "years": 3,
+    "deposit_rate": 6
+  },
+  "agents": [
+    {
+      "id": "loans",
+      "title": "Loan instalments",
+      "keywords": "loan emi interest instalment amortization",
+      "rule": "Compare monthly instalments using principal, annual rate and term. Fees are excluded.",
+      "example": "Calculate loan EMI for 300000 at 9 percent over 36 months",
+      "expected": "Monthly EMI INR 9,539.92 on 300000 at 9% for 36 months, excluding fees."
+    },
+    {
+      "id": "budget",
+      "title": "Budget planning",
+      "keywords": "budget income expense saving surplus",
+      "rule": "Subtract monthly spending from income before comparing savings scenarios.",
+      "example": "Show my monthly budget surplus",
+      "expected": "Monthly surplus INR 29,000 before unrecorded costs."
+    },
+    {
+      "id": "accounts",
+      "title": "Account summary",
+      "keywords": "account balance ledger",
+      "rule": "The available demo balance excludes pending entries.",
+      "example": "Show my account balance",
+      "expected": "Available sample balance INR 42,500."
+    },
+    {
+      "id": "payments",
+      "title": "Repayments",
+      "keywords": "repayment due payment schedule",
+      "rule": "Review the next scheduled instalment before requesting a change.",
+      "example": "When is my next repayment due",
+      "expected": "Scheduled on the 15th of each month."
+    },
+    {
+      "id": "documents",
+      "title": "Application documents",
+      "keywords": "document identity checklist application",
+      "rule": "Use placeholders for income evidence and identity checks. Never upload actual identifiers.",
+      "example": "List application documents",
+      "expected": "Checklist: fictional income summary, demo identity reference and requested term."
+    },
+    {
+      "id": "deposits",
+      "title": "Deposit projections",
+      "keywords": "deposit compound maturity",
+      "rule": "Annual compounding assumes unchanged rates and no withdrawals.",
+      "example": "Estimate deposit maturity",
+      "expected": "INR 23,820.32 after 3 years at 6%."
+    },
+    {
+      "id": "support",
+      "title": "Service requests",
+      "keywords": "support statement dispute help",
+      "rule": "A reviewer handles statement and discrepancy requests in the case queue.",
+      "example": "How can I request a statement",
+      "expected": "Use Requests to ask for a statement or repayment review."
+    }
+  ]
+}

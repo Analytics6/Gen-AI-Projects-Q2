@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Incident triage / Operating rule",
+    "kind": "incidents"
+  },
+  {
+    "id": "D002",
+    "title": "Incident triage / Worked example",
+    "kind": "incidents"
+  },
+  {
+    "id": "D003",
+    "title": "Incident triage / Input checklist",
+    "kind": "incidents"
+  },
+  {
+    "id": "D004",
+    "title": "Incident triage / Review procedure",
+    "kind": "incidents"
+  },
+  {
+    "id": "D005",
+    "title": "Incident triage / Evidence guide",
+    "kind": "incidents"
+  },
+  {
+    "id": "D006",
+    "title": "Incident triage / Exception handling",
+    "kind": "incidents"
+  },
+  {
+    "id": "D007",
+    "title": "Incident triage / Practice exercise",
+    "kind": "incidents"
+  },
+  {
+    "id": "D008",
+    "title": "Incident triage / Cross-team exercise",
+    "kind": "incidents"
+  },
+  {
+    "id": "D009",
+    "title": "Access requests / Operating rule",
+    "kind": "access"
+  },
+  {
+    "id": "D010",
+    "title": "Access requests / Worked example",
+    "kind": "access"
+  },
+  {
+    "id": "D011",
+    "title": "Access requests / Input checklist",
+    "kind": "access"
+  },
+  {
+    "id": "D012",
+    "title": "Access requests / Review procedure",
+    "kind": "access"
+  },
+  {
+    "id": "D013",
+    "title": "Access requests / Evidence guide",
+    "kind": "access"
+  },
+  {
+    "id": "D014",
+    "title": "Access requests / Exception handling",
+    "kind": "access"
+  },
+  {
+    "id": "D015",
+    "title": "Access requests / Practice exercise",
+    "kind": "access"
+  },
+  {
+    "id": "D016",
+    "title": "SLA monitoring / Operating rule",
+    "kind": "sla"
+  },
+  {
+    "id": "D017",
+    "title": "SLA monitoring / Worked example",
+    "kind": "sla"
+  },
+  {
+    "id": "D018",
+    "title": "SLA monitoring / Input checklist",
+    "kind": "sla"
+  },
+  {
+    "id": "D019",
+    "title": "SLA monitoring / Review procedure",
+    "kind": "sla"
+  },
+  {
+    "id": "D020",
+    "title": "SLA monitoring / Evidence guide",
+    "kind": "sla"
+  },
+  {
+    "id": "D021",
+    "title": "SLA monitoring / Exception handling",
+    "kind": "sla"
+  },
+  {
+    "id": "D022",
+    "title": "SLA monitoring / Practice exercise",
+    "kind": "sla"
+  },
+  {
+    "id": "D023",
+    "title": "Asset register / Operating rule",
+    "kind": "assets"
+  },
+  {
+    "id": "D024",
+    "title": "Asset register / Worked example",
+    "kind": "assets"
+  },
+  {
+    "id": "D025",
+    "title": "Asset register / Input checklist",
+    "kind": "assets"
+  },
+  {
+    "id": "D026",
+    "title": "Asset register / Review procedure",
+    "kind": "assets"
+  },
+  {
+    "id": "D027",
+    "title": "Asset register / Evidence guide",
+    "kind": "assets"
+  },
+  {
+    "id": "D028",
+    "title": "Asset register / Exception handling",
+    "kind": "assets"
+  },
+  {
+    "id": "D029",
+    "title": "Asset register / Practice exercise",
+    "kind": "assets"
+  },
+  {
+    "id": "D030",
+    "title": "Knowledge desk / Operating rule",
+    "kind": "knowledge"
+  },
+  {
+    "id": "D031",
+    "title": "Knowledge desk / Worked example",
+    "kind": "knowledge"
+  },
+  {
+    "id": "D032",
+    "title": "Knowledge desk / Input checklist",
+    "kind": "knowledge"
+  },
+  {
+    "id": "D033",
+    "title": "Knowledge desk / Review procedure",
+    "kind": "knowledge"
+  },
+  {
+    "id": "D034",
+    "title": "Knowledge desk / Evidence guide",
+    "kind": "knowledge"
+  },
+  {
+    "id": "D035",
+    "title": "Knowledge desk / Exception handling",
+    "kind": "knowledge"
+  },
+  {
+    "id": "D036",
+    "title": "Knowledge desk / Practice exercise",
+    "kind": "knowledge"
+  },
+  {
+    "id": "D037",
+    "title": "Change calendar / Operating rule",
+    "kind": "changes"
+  },
+  {
+    "id": "D038",
+    "title": "Change calendar / Worked example",
+    "kind": "changes"
+  },
+  {
+    "id": "D039",
+    "title": "Change calendar / Input checklist",
+    "kind": "changes"
+  },
+  {
+    "id": "D040",
+    "title": "Change calendar / Review procedure",
+    "kind": "changes"
+  },
+  {
+    "id": "D041",
+    "title": "Change calendar / Evidence guide",
+    "kind": "changes"
+  },
+  {
+    "id": "D042",
+    "title": "Change calendar / Exception handling",
+    "kind": "changes"
+  },
+  {
+    "id": "D043",
+    "title": "Change calendar / Practice exercise",
+    "kind": "changes"
+  },
+  {
+    "id": "D044",
+    "title": "Recurring problems / Operating rule",
+    "kind": "problems"
+  },
+  {
+    "id": "D045",
+    "title": "Recurring problems / Worked example",
+    "kind": "problems"
+  },
+  {
+    "id": "D046",
+    "title": "Recurring problems / Input checklist",
+    "kind": "problems"
+  },
+  {
+    "id": "D047",
+    "title": "Recurring problems / Review procedure",
+    "kind": "problems"
+  },
+  {
+    "id": "D048",
+    "title": "Recurring problems / Evidence guide",
+    "kind": "problems"
+  },
+  {
+    "id": "D049",
+    "title": "Recurring problems / Exception handling",
+    "kind": "problems"
+  },
+  {
+    "id": "D050",
+    "title": "Recurring problems / Practice exercise",
+    "kind": "problems"
+  }
+]

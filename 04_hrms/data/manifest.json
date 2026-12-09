@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Leave management / Operating rule",
+    "kind": "leave"
+  },
+  {
+    "id": "D002",
+    "title": "Leave management / Worked example",
+    "kind": "leave"
+  },
+  {
+    "id": "D003",
+    "title": "Leave management / Input checklist",
+    "kind": "leave"
+  },
+  {
+    "id": "D004",
+    "title": "Leave management / Review procedure",
+    "kind": "leave"
+  },
+  {
+    "id": "D005",
+    "title": "Leave management / Evidence guide",
+    "kind": "leave"
+  },
+  {
+    "id": "D006",
+    "title": "Leave management / Exception handling",
+    "kind": "leave"
+  },
+  {
+    "id": "D007",
+    "title": "Leave management / Practice exercise",
+    "kind": "leave"
+  },
+  {
+    "id": "D008",
+    "title": "Leave management / Cross-team exercise",
+    "kind": "leave"
+  },
+  {
+    "id": "D009",
+    "title": "Payroll summary / Operating rule",
+    "kind": "payroll"
+  },
+  {
+    "id": "D010",
+    "title": "Payroll summary / Worked example",
+    "kind": "payroll"
+  },
+  {
+    "id": "D011",
+    "title": "Payroll summary / Input checklist",
+    "kind": "payroll"
+  },
+  {
+    "id": "D012",
+    "title": "Payroll summary / Review procedure",
+    "kind": "payroll"
+  },
+  {
+    "id": "D013",
+    "title": "Payroll summary / Evidence guide",
+    "kind": "payroll"
+  },
+  {
+    "id": "D014",
+    "title": "Payroll summary / Exception handling",
+    "kind": "payroll"
+  },
+  {
+    "id": "D015",
+    "title": "Payroll summary / Practice exercise",
+    "kind": "payroll"
+  },
+  {
+    "id": "D016",
+    "title": "Attendance / Operating rule",
+    "kind": "attendance"
+  },
+  {
+    "id": "D017",
+    "title": "Attendance / Worked example",
+    "kind": "attendance"
+  },
+  {
+    "id": "D018",
+    "title": "Attendance / Input checklist",
+    "kind": "attendance"
+  },
+  {
+    "id": "D019",
+    "title": "Attendance / Review procedure",
+    "kind": "attendance"
+  },
+  {
+    "id": "D020",
+    "title": "Attendance / Evidence guide",
+    "kind": "attendance"
+  },
+  {
+    "id": "D021",
+    "title": "Attendance / Exception handling",
+    "kind": "attendance"
+  },
+  {
+    "id": "D022",
+    "title": "Attendance / Practice exercise",
+    "kind": "attendance"
+  },
+  {
+    "id": "D023",
+    "title": "Benefits desk / Operating rule",
+    "kind": "benefits"
+  },
+  {
+    "id": "D024",
+    "title": "Benefits desk / Worked example",
+    "kind": "benefits"
+  },
+  {
+    "id": "D025",
+    "title": "Benefits desk / Input checklist",
+    "kind": "benefits"
+  },
+  {
+    "id": "D026",
+    "title": "Benefits desk / Review procedure",
+    "kind": "benefits"
+  },
+  {
+    "id": "D027",
+    "title": "Benefits desk / Evidence guide",
+    "kind": "benefits"
+  },
+  {
+    "id": "D028",
+    "title": "Benefits desk / Exception handling",
+    "kind": "benefits"
+  },
+  {
+    "id": "D029",
+    "title": "Benefits desk / Practice exercise",
+    "kind": "benefits"
+  },
+  {
+    "id": "D030",
+    "title": "Training catalogue / Operating rule",
+    "kind": "learning"
+  },
+  {
+    "id": "D031",
+    "title": "Training catalogue / Worked example",
+    "kind": "learning"
+  },
+  {
+    "id": "D032",
+    "title": "Training catalogue / Input checklist",
+    "kind": "learning"
+  },
+  {
+    "id": "D033",
+    "title": "Training catalogue / Review procedure",
+    "kind": "learning"
+  },
+  {
+    "id": "D034",
+    "title": "Training catalogue / Evidence guide",
+    "kind": "learning"
+  },
+  {
+    "id": "D035",
+    "title": "Training catalogue / Exception handling",
+    "kind": "learning"
+  },
+  {
+    "id": "D036",
+    "title": "Training catalogue / Practice exercise",
+    "kind": "learning"
+  },
+  {
+    "id": "D037",
+    "title": "Onboarding / Operating rule",
+    "kind": "onboarding"
+  },
+  {
+    "id": "D038",
+    "title": "Onboarding / Worked example",
+    "kind": "onboarding"
+  },
+  {
+    "id": "D039",
+    "title": "Onboarding / Input checklist",
+    "kind": "onboarding"
+  },
+  {
+    "id": "D040",
+    "title": "Onboarding / Review procedure",
+    "kind": "onboarding"
+  },
+  {
+    "id": "D041",
+    "title": "Onboarding / Evidence guide",
+    "kind": "onboarding"
+  },
+  {
+    "id": "D042",
+    "title": "Onboarding / Exception handling",
+    "kind": "onboarding"
+  },
+  {
+    "id": "D043",
+    "title": "Onboarding / Practice exercise",
+    "kind": "onboarding"
+  },
+  {
+    "id": "D044",
+    "title": "Workplace handbook / Operating rule",
+    "kind": "policy"
+  },
+  {
+    "id": "D045",
+    "title": "Workplace handbook / Worked example",
+    "kind": "policy"
+  },
+  {
+    "id": "D046",
+    "title": "Workplace handbook / Input checklist",
+    "kind": "policy"
+  },
+  {
+    "id": "D047",
+    "title": "Workplace handbook / Review procedure",
+    "kind": "policy"
+  },
+  {
+    "id": "D048",
+    "title": "Workplace handbook / Evidence guide",
+    "kind": "policy"
+  },
+  {
+    "id": "D049",
+    "title": "Workplace handbook / Exception handling",
+    "kind": "policy"
+  },
+  {
+    "id": "D050",
+    "title": "Workplace handbook / Practice exercise",
+    "kind": "policy"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "maya": {
+    "days": 14,
+    "gross": 92000,
+    "deductions": 16000,
+    "logged": 37,
+    "scheduled": 40,
+    "allowance": 18000,
+    "used": 6500,
+    "courses": [
+      "Data foundations",
+      "Team facilitation"
+    ],
+    "tasks": [
+      "Collect badge",
+      "Meet buddy"
+    ],
+    "remote": "Two coordinated remote days per week",
+    "approved_requests": []
+  },
+  "arjun": {
+    "days": 13,
+    "gross": 92000,
+    "deductions": 16000,
+    "logged": 37,
+    "scheduled": 40,
+    "allowance": 18000,
+    "used": 6500,
+    "courses": [
+      "Data foundations",
+      "Team facilitation"
+    ],
+    "tasks": [
+      "Collect badge",
+      "Meet buddy"
+    ],
+    "remote": "Two coordinated remote days per week",
+    "approved_requests": []
+  },
+  "ops": {
+    "days": 12,
+    "gross": 92000,
+    "deductions": 16000,
+    "logged": 37,
+    "scheduled": 40,
+    "allowance": 18000,
+    "used": 6500,
+    "courses": [
+      "Data foundations",
+      "Team facilitation"
+    ],
+    "tasks": [
+      "Collect badge",
+      "Meet buddy"
+    ],
+    "remote": "Two coordinated remote days per week",
+    "approved_requests": []
+  }
+}

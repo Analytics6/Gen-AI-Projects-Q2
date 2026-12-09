@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shelter · Seven-agent request explorer</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f7;color:#132c3a;font:15px/1.45 system-ui,sans-serif}header{background:#102e3a;color:white;padding:16px 3vw;display:flex;align-items:center;gap:14px}header b{font:700 25px Georgia;color:#c5f8a8}header small{margin-left:auto;color:#d5e8ec}main{max-width:1650px;margin:auto;padding:16px 2.5vw}button,select,input{font:inherit}button,select{padding:8px 12px;background:white;color:#193745;border:1px solid #bccbd3;border-radius:8px;cursor:pointer;max-width:100%}button:hover{border-color:#008273}button:disabled{opacity:.4}button.primary{background:#046e64;color:white;font-weight:700}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:9px 0}h1,h2,p{margin:0 0 10px}h1{font-size:27px;letter-spacing:-.7px}h2{font-size:19px}small{color:#486272}.fill{flex:1;min-width:110px}#chapter{max-width:min(100%,480px);font-weight:650}#jump{max-width:280px}input{accent-color:#078273}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:stretch}.panel{border:1px solid #d2dce2;background:white;border-radius:14px;overflow:hidden;min-width:0}.head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 16px;border-bottom:1px solid #d9e2e8;font-size:12px;font-weight:650;flex-wrap:wrap}.map{height:clamp(510px,65vh,720px);background:#fcfdfd;padding:4px}.map svg{width:100%;height:100%}svg text{font-family:system-ui;pointer-events:none}g[data-node]{cursor:pointer}g[data-node]:hover rect,g[data-node]:focus rect{stroke-width:4}.active rect{filter:drop-shadow(0 0 4px #fdb555)}.dark{background:#112532;color:#e4eef4;display:flex;flex-direction:column;contain:size;border:0}.dark .head{border-color:#334b58;color:#b9f49f;font:600 14px Consolas,monospace;overflow-wrap:anywhere}.dark button{background:#1c3847;color:white;padding:5px 9px;border-color:#526674}.desc{padding:16px 19px;background:#193746}.desc small{color:#a9d8dd}.desc p{font-size:14px}.sample{color:#bdf4ba;font:13px/1.45 Consolas,monospace;overflow-wrap:anywhere;max-height:76px;overflow:auto}.code{flex:1;min-height:0;overflow:auto;position:relative;padding:12px 0}.line{display:flex;border-left:3px solid transparent;font:14px/1.6 Consolas,monospace}.line i{font-style:normal;color:#8aa2b1;min-width:48px;text-align:right;padding-right:12px;user-select:none}.line span{white-space:pre-wrap;overflow-wrap:anywhere;padding-right:8px}.line.hit{background:#294844;border-color:#bcf790}.line.hit i{color:#bcf790}.line b{font-weight:400;color:#8bd3ff}.line em{font-style:normal;color:#c3edab}.line strong{font-weight:400;color:#efb2ff}.foot{font-size:12px;padding:10px 16px;color:#b6ccda}.card{padding:18px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eef4f6;padding:12px;font-size:13px;max-height:320px;overflow:auto}.list{max-height:65vh;overflow:auto;padding:15px}.list button{display:block;width:100%;text-align:left;margin:5px 0;font:14px Consolas,monospace}.chosen{background:#d5f1e8}details{margin:10px 0}summary{cursor:pointer;font-weight:600}.bar{background:#e3eded;height:8px}.bar i{display:block;background:#168477;height:100%;min-width:2px}#evidence{margin-top:14px}#progress{height:4px;background:#dce7eb;margin:10px 0}#progress div{height:100%;background:#008477;transition:width .25s}#files{display:none}#status{font-size:13px;color:#43606c}.tag{background:#e1f1eb;color:#145d51;border-radius:18px;padding:4px 10px;font-size:12px}#question{max-width:750px}#path{overflow-wrap:anywhere}button:focus-visible,select:focus-visible{outline:3px solid #e79c4a}@media(max-width:920px){.split{grid-template-columns:1fr}.dark{height:640px}.map{height:auto;aspect-ratio:620/705}header small{display:none}.row{gap:5px}#jump{max-width:100%}}@media(max-width:520px){main{padding:10px}.map{height:510px;aspect-ratio:auto;overflow:auto}.map svg{min-width:440px}header{font-size:12px}.line{font-size:12px}.head{padding:10px}.dark{height:590px}button{padding:7px 9px}}
+</style></head><body><header><b>✳ Shelter</b> Insurance Claims Processing Multi-Agent Platform <small>Architecture and source walkthrough</small></header><main>
+<div class="row"><h1 class="fill">Follow a member request</h1><button id="flow">Architecture</button><button id="tree">Project files</button></div>
+<div id="controls"><div class="row"><select id="chapter" aria-label="Chapter"></select><span class="tag" id="kind"></span><span id="question"></span></div>
+<div class="row"><button id="tour">Full tour</button><button id="reset" title="Restart">↺</button><button id="prev" aria-label="Previous">←</button><button class="primary" id="play">▶ Play</button><button id="next" aria-label="Next">→</button><span id="count"></span><input class="fill" type="range" id="seek" min="0" aria-label="Step"><select id="speed" aria-label="Speed"><option value="9000">0.5×</option><option value="4500" selected>1×</option><option value="2250">2×</option><option value="1125">4×</option></select><select id="jump" aria-label="Jump to call"></select><label><input type="checkbox" id="voice"> Read aloud</label></div><div id="progress"><div></div></div></div>
+<div class="split"><section class="panel"><div class="head"><span id="leftTitle">REQUEST ARCHITECTURE</span><span id="status">Orange outline marks the current call</span></div><div class="map" id="map"></div><div id="files" class="list"></div></section>
+<section class="panel dark"><div class="head"><span id="path"></span><div><button id="minus">A−</button> <button id="plus">A+</button> <button id="copy">Copy</button></div></div><div class="desc"><small id="fn"></small><h2 id="title"></h2><p id="why"></p><div class="sample" id="sample"></div></div><div id="code" class="code" tabindex="0"></div><div class="foot" id="foot"></div></section></div>
+<div class="split" id="evidence"></div><p><small>Choose a box to follow its next appearance or open a related example. Use ← and → to step. Space plays or pauses. Guided paths explain selected calls. Recorded paths show grouped Python line events from synthetic requests. The animation runs offline.</small></p></main>
+<script>
+const {files,chapters,descriptions}=/*DATA*/;
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),pretty=x=>'<pre>'+esc(JSON.stringify(x,null,2))+'</pre>';
+const blocks=[
+ ['portal',63,9,494,62,'Shelter Support Portal','Next.js  ·  Member login  ·  Chatbot',0],
+ ['gateway',63,92,494,62,'FastAPI Gateway','Authentication  ·  Authorization  ·  Session',0],
+ ['guard',63,175,494,62,'Input Guardrails','PII protection  ·  Security  ·  Validation',0],
+ ['supervisor',63,258,494,62,'LangGraph Supervisor Agent','Intent classification  ·  Routing  ·  State',0],
+ ['agent_claims',24,375,184,43,'Claim intake','',1],['agent_coverage',218,375,184,43,'Policy coverage','',1],['agent_estimate',412,375,184,43,'Estimate agent','',1],
+ ['agent_evidence',24,426,184,43,'Evidence checklist','',1],['agent_review',218,426,184,43,'Review flags','',1],['agent_payment',412,426,184,43,'Payment agent','',1],
+ ['agent_appeals',218,477,184,43,'Appeal support','',1],
+ ['mcp',10,555,194,61,'MCP Tools','Domain APIs',2],['rag',213,555,194,61,'RAG','ChromaDB / PDFs',2],['db',416,555,194,61,'Database','SQLite / PostgreSQL',2],
+ ['rules',63,639,494,62,'Business Rules & Response Validation','Policy checks  ·  Human approval when required',3],
+ ['final',63,724,494,62,'Final Response','Feedback  ·  LangSmith  ·  MLflow  ·  Evaluation',4]];
+const colors=[['#edf0f3','#68788a'],['#e0ebff','#4488eb'],['#e4f2f0','#158b81'],['#fbefe0','#d68110'],['#e0f2e7','#249859']];
+let ci=0,i=0,timer,playing=false,tour=false,view=false,current='',size=14;
+const chapter=()=>chapters[ci],step=()=>chapter().steps[i];
+function draw(){
+ let s=step(),visited=new Set(chapter().steps.slice(0,i).map(x=>x.node));
+ let svg='<svg viewBox="0 0 620 800" aria-label="Seven-agent architecture"><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#66767a"/></marker></defs>';
+ for(const [a,b] of [[71,90],[154,173],[237,256],[320,340],[535,553],[616,637],[701,722]])svg+='<path d="M310 '+a+' V'+b+'" stroke="#66767a" stroke-width="2" marker-end="url(#arr)"/>';
+ svg+='<rect x="10" y="342" width="600" height="193" rx="15" fill="#f5f8ff" stroke="#4387ec" stroke-width="2" stroke-dasharray="7 5"/><text x="310" y="365" text-anchor="middle" font-weight="700" font-size="18">Specialized Domain Agents</text>';
+ for(const [id,x,y,w,h,title,sub,c] of blocks){
+  const active=id===s.node,mid=x+w/2;
+  svg+='<g data-node="'+id+'" role="button" tabindex="0" aria-label="'+esc(title)+'" class="'+(active?'active':'')+'"><rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="10" fill="'+colors[c][0]+'" stroke="'+(active?'#ed651b':colors[c][1])+'" stroke-width="'+(active?4:1.7)+'"/><text x="'+mid+'" y="'+(y+(sub?25:28))+'" text-anchor="middle" font-weight="'+(sub?700:550)+'" font-size="'+(w>300?20:17)+'">'+esc(title)+'</text>'+(sub?'<text x="'+mid+'" y="'+(y+48)+'" text-anchor="middle" font-size="15">'+esc(sub)+'</text>':'')+(visited.has(id)?'<circle cx="'+(x+11)+'" cy="'+(y+10)+'" r="4" fill="#118164"/>':'')+'</g>'
+ }
+ const target=blocks.find(b=>b[0]===s.node),from=blocks.find(b=>b[0]===chapter().steps[Math.max(0,i-1)].node);
+ const point=b=>[b[1]+b[3]/2,b[2]+b[4]-4];
+ let [x,y]=point(from),[u,v]=point(target);
+ const path=x===u&&y===v?'M'+(u-25)+' '+v+' H'+u:'M'+x+' '+y+' C'+x+' '+((y+v)/2)+' '+u+' '+((y+v)/2)+' '+u+' '+v;
+ svg+='<circle fill="#e65e15" stroke="white" stroke-width="2" r="7"><animateMotion path="'+path+'" dur=".85s" fill="freeze"/></circle>';
+ $('map').innerHTML=svg+'</svg>'
+}
+function highlight(l){
+ return l.split(/(#[^\n]*|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\b(?:async|await|def|return|function|if|else|elif|for|in|from|import|with|as|try|except|raise|class|const|let|export|default|True|False|None)\b|\b\w+(?=\())/g).map((x,n)=>{if(n%2===0)return esc(x);let t=/^["'#]/.test(x)?'em':/^(async|await|def|return|function|if|else|elif|for|in|from|import|with|as|try|except|raise|class|const|let|export|default|True|False|None)$/.test(x)?'strong':'b';return '<'+t+'>'+esc(x)+'</'+t+'>'}).join('')
+}
+function source(f,lines=[]){
+ const box=$('code');$('path').textContent=f;$('copy').textContent='Copy';
+ if(current!==f){box.innerHTML=files[f].split('\n').map((l,n)=>'<div class="line"><i>'+(n+1)+'</i><span>'+highlight(l)+'</span></div>').join('');current=f}
+ for(let n=0;n<box.children.length;n++){const row=box.children[n];row.style.fontSize=size+'px';row.classList.toggle('hit',lines.includes(n+1))}
+ box.scrollTop=lines.length?Math.max(0,box.children[lines[0]-1].offsetTop-box.clientHeight*.2):0;
+ $('foot').textContent=lines.length?'Green marks the relevant source. Copy takes the highlighted lines.':'Complete source file'
+}
+function evidence(){
+ const c=chapter(),s=step(),r=c.record;
+ let left='<article class="panel card"><h2>Execution context</h2><p>'+esc(c.why)+'</p><p>Previous · '+esc(c.steps[i-1]?.title||'Start')+'</p><p>Next · '+esc(c.steps[i+1]?.title||'End')+'</p>';
+ if(r)left+='<small>Application frames on this thread</small>'+pretty(s.stack)+'<small>Selected state at the last observed line</small>'+pretty(s.state);
+ left+='<details><summary>All calls in this chapter</summary>'+c.steps.map((x,j)=>'<p><button data-jump="'+j+'">'+(j+1)+' · '+esc(x.title)+' · '+esc(x.f)+'</button></p>').join('')+'</details></article>';
+ let right='<article class="panel card">';
+ if(r){
+  right+='<h2>HTTP '+r.status+' · '+esc(r.path)+'</h2><small>Completed request · '+esc(r.trace)+'</small><details open><summary>Request</summary>'+pretty(r.request)+'</details><details open><summary>Response or selected fields</summary>'+pretty(r.answer)+'</details><details><summary>Changed business rows</summary>'+pretty(r.delta)+'</details>';
+  let start=Math.min(...r.spans.map(x=>x.at*1000-x.ms)),total=Math.max(1,...r.spans.map(x=>x.at*1000-start));
+  right+='<h2>Measured spans</h2>'+r.spans.map(x=>'<details><summary>'+esc(x.name)+' · '+x.ms+' ms · '+x.status+'</summary>'+pretty({span:x.span,parent:x.parent,detail:JSON.parse(x.detail)})+'</details><div class="bar"><i style="margin-left:'+100*(x.at*1000-x.ms-start)/total+'%;width:'+100*x.ms/total+'%"></i></div>').join('')
+ }else right+='<h2>Explore this layer</h2><p>'+esc(descriptions[s.node])+'</p><small>Related recorded requests</small>'+chapters.map((x,j)=>x.record&&x.steps.some(y=>y.node===s.node)?'<p><button data-case="'+j+'">'+esc(x.name)+'</button></p>':'').filter(Boolean).slice(0,6).join('');
+ $('evidence').innerHTML=left+right+'</article>'
+}
+function render(){
+ const c=chapter(),s=step();$('chapter').value=ci;$('kind').textContent=c.record?'Recorded API':'Guided flow';$('question').textContent=c.q;
+ $('count').textContent=(i+1)+' / '+c.steps.length;$('seek').max=c.steps.length-1;$('seek').value=i;$('jump').value=i;
+ $('progress').firstElementChild.style.width=100*(i+1)/c.steps.length+'%';$('prev').disabled=i===0;$('next').disabled=i===c.steps.length-1;
+ $('play').textContent=playing?'Ⅱ Pause':i===c.steps.length-1?'↻ Replay':'▶ Play';
+ $('title').textContent=s.title;$('why').textContent=s.why;$('sample').textContent=s.value;
+ $('fn').textContent=s.fn+' · '+(c.record?'Observed lines '+s.lines.join(', '):'Lines '+s.lines[0]+'–'+s.lines.at(-1));
+ draw();source(s.f,s.lines);evidence()
+}
+function stop(){clearTimeout(timer);playing=false;window.speechSynthesis?.cancel()}
+function choose(n){ci=n;i=0;$('jump').innerHTML=chapter().steps.map((s,j)=>'<option value="'+j+'">'+(j+1)+' · '+esc(s.title)+'</option>').join('');render()}
+function go(n){stop();i=Math.max(0,Math.min(chapter().steps.length-1,n));render()}
+function schedule(){
+ clearTimeout(timer);if(!playing)return;let delay=+$('speed').value;
+ if($('voice').checked&&window.speechSynthesis){speechSynthesis.cancel();let msg=new SpeechSynthesisUtterance(step().title+'. '+step().why);speechSynthesis.speak(msg);delay=Math.max(delay,msg.text.split(/\s+/).length*450)}
+ timer=setTimeout(()=>{if(i<chapter().steps.length-1)i++;else if(tour&&ci<chapters.length-1)choose(ci+1);else stop();render();schedule()},delay)
+}
+function toggle(){if(playing)stop();else{if(i===chapter().steps.length-1)i=0;playing=true}render();schedule()}
+function file(f){$('fn').textContent='Full source';$('title').textContent=f;$('why').textContent='Path relative to the project root.';$('sample').textContent='';source(f);document.querySelectorAll('[data-file]').forEach(b=>b.classList.toggle('chosen',b.dataset.file===f))}
+function mode(v){stop();view=v;for(const k of ['controls','map','evidence'])$(k).style.display=v?'none':'';$('files').style.display=v?'block':'none';$('leftTitle').textContent=v?'PROJECT FILES':'REQUEST ARCHITECTURE';$('status').textContent=v?'Generated output and dependencies excluded':'Orange · current     Green dot · visited';if(v)file(current);else render()}
+$('chapter').innerHTML=chapters.map((c,n)=>'<option value="'+n+'">'+(n+1)+' · '+(c.record?'HTTP '+c.record.status+' · ':'')+esc(c.name)+'</option>').join('');
+$('tree').textContent='Project files · '+Object.keys(files).length;$('files').innerHTML=Object.keys(files).sort().map(f=>'<button data-file="'+esc(f)+'">'+esc(f)+'</button>').join('');
+$('chapter').onchange=e=>{stop();tour=false;choose(+e.target.value)};$('tree').onclick=()=>mode(true);$('flow').onclick=()=>mode(false);
+$('tour').onclick=()=>{stop();tour=true;choose(0);toggle()};$('play').onclick=toggle;$('reset').onclick=()=>go(0);$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);$('seek').oninput=e=>go(+e.target.value);$('jump').onchange=e=>go(+e.target.value);$('speed').onchange=schedule;$('voice').onchange=()=>{window.speechSynthesis?.cancel();schedule()};
+for(let [id,d] of [['minus',-1],['plus',1]])$(id).onclick=()=>{size=Math.max(11,Math.min(23,size+d));if(view)file(current);else go(i)};
+$('copy').onclick=async()=>{const text=view?files[current]:files[current].split('\n').filter((_,n)=>step().lines.includes(n+1)).join('\n');try{await navigator.clipboard.writeText(text);$('copy').textContent='Copied'}catch{$('copy').textContent='Select manually'}};
+document.onclick=e=>{let b=e.target.closest('[data-case],[data-node],[data-file],[data-jump]');if(!b)return;const d=b.dataset;stop();if(d.file)file(d.file);else if(d.case!==undefined)choose(+d.case);else if(d.jump!==undefined)go(+d.jump);else{let j=chapter().steps.findIndex((x,k)=>x.node===d.node&&k>i);if(j<0)j=chapter().steps.findIndex(x=>x.node===d.node);if(j<0){choose(chapters.findIndex(x=>x.steps.some(y=>y.node===d.node)));j=chapter().steps.findIndex(x=>x.node===d.node)}go(j)}};
+document.onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.node){e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));return}if(view||/INPUT|SELECT|BUTTON/.test(e.target.tagName))return;if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);else if(e.key===' ')toggle();else return;e.preventDefault()};
+choose(0)
+</script></body></html>

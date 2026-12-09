@@ -1,0 +1,50 @@
+{
+  "maya": {
+    "sales": [
+      98000,
+      102000,
+      110000,
+      135000
+    ],
+    "cost": 81000,
+    "regions": {
+      "North": 62000,
+      "South": 48000,
+      "West": 25000
+    },
+    "period": "2026 Q4",
+    "approved_requests": []
+  },
+  "arjun": {
+    "sales": [
+      98000,
+      102000,
+      110000,
+      135000
+    ],
+    "cost": 83000,
+    "regions": {
+      "North": 62000,
+      "South": 48000,
+      "West": 25000
+    },
+    "period": "2026 Q4",
+    "approved_requests": []
+  },
+  "ops": {
+    "sales": [
+      98000,
+      102000,
+      110000,
+      135000
+    ],
+    "cost": 85000,
+    "regions": {
+      "North": 62000,
+      "South": 48000,
+      "West": 25000
+    },
+    "period": "2026 Q4",
+    "approved_requests": []
+  }
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Claim intake / Operating rule",
+    "kind": "claims"
+  },
+  {
+    "id": "D002",
+    "title": "Claim intake / Worked example",
+    "kind": "claims"
+  },
+  {
+    "id": "D003",
+    "title": "Claim intake / Input checklist",
+    "kind": "claims"
+  },
+  {
+    "id": "D004",
+    "title": "Claim intake / Review procedure",
+    "kind": "claims"
+  },
+  {
+    "id": "D005",
+    "title": "Claim intake / Evidence guide",
+    "kind": "claims"
+  },
+  {
+    "id": "D006",
+    "title": "Claim intake / Exception handling",
+    "kind": "claims"
+  },
+  {
+    "id": "D007",
+    "title": "Claim intake / Practice exercise",
+    "kind": "claims"
+  },
+  {
+    "id": "D008",
+    "title": "Claim intake / Cross-team exercise",
+    "kind": "claims"
+  },
+  {
+    "id": "D009",
+    "title": "Policy coverage / Operating rule",
+    "kind": "coverage"
+  },
+  {
+    "id": "D010",
+    "title": "Policy coverage / Worked example",
+    "kind": "coverage"
+  },
+  {
+    "id": "D011",
+    "title": "Policy coverage / Input checklist",
+    "kind": "coverage"
+  },
+  {
+    "id": "D012",
+    "title": "Policy coverage / Review procedure",
+    "kind": "coverage"
+  },
+  {
+    "id": "D013",
+    "title": "Policy coverage / Evidence guide",
+    "kind": "coverage"
+  },
+  {
+    "id": "D014",
+    "title": "Policy coverage / Exception handling",
+    "kind": "coverage"
+  },
+  {
+    "id": "D015",
+    "title": "Policy coverage / Practice exercise",
+    "kind": "coverage"
+  },
+  {
+    "id": "D016",
+    "title": "Settlement estimate / Operating rule",
+    "kind": "estimate"
+  },
+  {
+    "id": "D017",
+    "title": "Settlement estimate / Worked example",
+    "kind": "estimate"
+  },
+  {
+    "id": "D018",
+    "title": "Settlement estimate / Input checklist",
+    "kind": "estimate"
+  },
+  {
+    "id": "D019",
+    "title": "Settlement estimate / Review procedure",
+    "kind": "estimate"
+  },
+  {
+    "id": "D020",
+    "title": "Settlement estimate / Evidence guide",
+    "kind": "estimate"
+  },
+  {
+    "id": "D021",
+    "title": "Settlement estimate / Exception handling",
+    "kind": "estimate"
+  },
+  {
+    "id": "D022",
+    "title": "Settlement estimate / Practice exercise",
+    "kind": "estimate"
+  },
+  {
+    "id": "D023",
+    "title": "Evidence checklist / Operating rule",
+    "kind": "evidence"
+  },
+  {
+    "id": "D024",
+    "title": "Evidence checklist / Worked example",
+    "kind": "evidence"
+  },
+  {
+    "id": "D025",
+    "title": "Evidence checklist / Input checklist",
+    "kind": "evidence"
+  },
+  {
+    "id": "D026",
+    "title": "Evidence checklist / Review procedure",
+    "kind": "evidence"
+  },
+  {
+    "id": "D027",
+    "title": "Evidence checklist / Evidence guide",
+    "kind": "evidence"
+  },
+  {
+    "id": "D028",
+    "title": "Evidence checklist / Exception handling",
+    "kind": "evidence"
+  },
+  {
+    "id": "D029",
+    "title": "Evidence checklist / Practice exercise",
+    "kind": "evidence"
+  },
+  {
+    "id": "D030",
+    "title": "Review flags / Operating rule",
+    "kind": "review"
+  },
+  {
+    "id": "D031",
+    "title": "Review flags / Worked example",
+    "kind": "review"
+  },
+  {
+    "id": "D032",
+    "title": "Review flags / Input checklist",
+    "kind": "review"
+  },
+  {
+    "id": "D033",
+    "title": "Review flags / Review procedure",
+    "kind": "review"
+  },
+  {
+    "id": "D034",
+    "title": "Review flags / Evidence guide",
+    "kind": "review"
+  },
+  {
+    "id": "D035",
+    "title": "Review flags / Exception handling",
+    "kind": "review"
+  },
+  {
+    "id": "D036",
+    "title": "Review flags / Practice exercise",
+    "kind": "review"
+  },
+  {
+    "id": "D037",
+    "title": "Disbursement status / Operating rule",
+    "kind": "payment"
+  },
+  {
+    "id": "D038",
+    "title": "Disbursement status / Worked example",
+    "kind": "payment"
+  },
+  {
+    "id": "D039",
+    "title": "Disbursement status / Input checklist",
+    "kind": "payment"
+  },
+  {
+    "id": "D040",
+    "title": "Disbursement status / Review procedure",
+    "kind": "payment"
+  },
+  {
+    "id": "D041",
+    "title": "Disbursement status / Evidence guide",
+    "kind": "payment"
+  },
+  {
+    "id": "D042",
+    "title": "Disbursement status / Exception handling",
+    "kind": "payment"
+  },
+  {
+    "id": "D043",
+    "title": "Disbursement status / Practice exercise",
+    "kind": "payment"
+  },
+  {
+    "id": "D044",
+    "title": "Appeal support / Operating rule",
+    "kind": "appeals"
+  },
+  {
+    "id": "D045",
+    "title": "Appeal support / Worked example",
+    "kind": "appeals"
+  },
+  {
+    "id": "D046",
+    "title": "Appeal support / Input checklist",
+    "kind": "appeals"
+  },
+  {
+    "id": "D047",
+    "title": "Appeal support / Review procedure",
+    "kind": "appeals"
+  },
+  {
+    "id": "D048",
+    "title": "Appeal support / Evidence guide",
+    "kind": "appeals"
+  },
+  {
+    "id": "D049",
+    "title": "Appeal support / Exception handling",
+    "kind": "appeals"
+  },
+  {
+    "id": "D050",
+    "title": "Appeal support / Practice exercise",
+    "kind": "appeals"
+  }
+]

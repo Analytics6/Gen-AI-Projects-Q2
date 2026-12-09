@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Loan instalments / Operating rule",
+    "kind": "loans"
+  },
+  {
+    "id": "D002",
+    "title": "Loan instalments / Worked example",
+    "kind": "loans"
+  },
+  {
+    "id": "D003",
+    "title": "Loan instalments / Input checklist",
+    "kind": "loans"
+  },
+  {
+    "id": "D004",
+    "title": "Loan instalments / Review procedure",
+    "kind": "loans"
+  },
+  {
+    "id": "D005",
+    "title": "Loan instalments / Evidence guide",
+    "kind": "loans"
+  },
+  {
+    "id": "D006",
+    "title": "Loan instalments / Exception handling",
+    "kind": "loans"
+  },
+  {
+    "id": "D007",
+    "title": "Loan instalments / Practice exercise",
+    "kind": "loans"
+  },
+  {
+    "id": "D008",
+    "title": "Loan instalments / Cross-team exercise",
+    "kind": "loans"
+  },
+  {
+    "id": "D009",
+    "title": "Budget planning / Operating rule",
+    "kind": "budget"
+  },
+  {
+    "id": "D010",
+    "title": "Budget planning / Worked example",
+    "kind": "budget"
+  },
+  {
+    "id": "D011",
+    "title": "Budget planning / Input checklist",
+    "kind": "budget"
+  },
+  {
+    "id": "D012",
+    "title": "Budget planning / Review procedure",
+    "kind": "budget"
+  },
+  {
+    "id": "D013",
+    "title": "Budget planning / Evidence guide",
+    "kind": "budget"
+  },
+  {
+    "id": "D014",
+    "title": "Budget planning / Exception handling",
+    "kind": "budget"
+  },
+  {
+    "id": "D015",
+    "title": "Budget planning / Practice exercise",
+    "kind": "budget"
+  },
+  {
+    "id": "D016",
+    "title": "Account summary / Operating rule",
+    "kind": "accounts"
+  },
+  {
+    "id": "D017",
+    "title": "Account summary / Worked example",
+    "kind": "accounts"
+  },
+  {
+    "id": "D018",
+    "title": "Account summary / Input checklist",
+    "kind": "accounts"
+  },
+  {
+    "id": "D019",
+    "title": "Account summary / Review procedure",
+    "kind": "accounts"
+  },
+  {
+    "id": "D020",
+    "title": "Account summary / Evidence guide",
+    "kind": "accounts"
+  },
+  {
+    "id": "D021",
+    "title": "Account summary / Exception handling",
+    "kind": "accounts"
+  },
+  {
+    "id": "D022",
+    "title": "Account summary / Practice exercise",
+    "kind": "accounts"
+  },
+  {
+    "id": "D023",
+    "title": "Repayments / Operating rule",
+    "kind": "payments"
+  },
+  {
+    "id": "D024",
+    "title": "Repayments / Worked example",
+    "kind": "payments"
+  },
+  {
+    "id": "D025",
+    "title": "Repayments / Input checklist",
+    "kind": "payments"
+  },
+  {
+    "id": "D026",
+    "title": "Repayments / Review procedure",
+    "kind": "payments"
+  },
+  {
+    "id": "D027",
+    "title": "Repayments / Evidence guide",
+    "kind": "payments"
+  },
+  {
+    "id": "D028",
+    "title": "Repayments / Exception handling",
+    "kind": "payments"
+  },
+  {
+    "id": "D029",
+    "title": "Repayments / Practice exercise",
+    "kind": "payments"
+  },
+  {
+    "id": "D030",
+    "title": "Application documents / Operating rule",
+    "kind": "documents"
+  },
+  {
+    "id": "D031",
+    "title": "Application documents / Worked example",
+    "kind": "documents"
+  },
+  {
+    "id": "D032",
+    "title": "Application documents / Input checklist",
+    "kind": "documents"
+  },
+  {
+    "id": "D033",
+    "title": "Application documents / Review procedure",
+    "kind": "documents"
+  },
+  {
+    "id": "D034",
+    "title": "Application documents / Evidence guide",
+    "kind": "documents"
+  },
+  {
+    "id": "D035",
+    "title": "Application documents / Exception handling",
+    "kind": "documents"
+  },
+  {
+    "id": "D036",
+    "title": "Application documents / Practice exercise",
+    "kind": "documents"
+  },
+  {
+    "id": "D037",
+    "title": "Deposit projections / Operating rule",
+    "kind": "deposits"
+  },
+  {
+    "id": "D038",
+    "title": "Deposit projections / Worked example",
+    "kind": "deposits"
+  },
+  {
+    "id": "D039",
+    "title": "Deposit projections / Input checklist",
+    "kind": "deposits"
+  },
+  {
+    "id": "D040",
+    "title": "Deposit projections / Review procedure",
+    "kind": "deposits"
+  },
+  {
+    "id": "D041",
+    "title": "Deposit projections / Evidence guide",
+    "kind": "deposits"
+  },
+  {
+    "id": "D042",
+    "title": "Deposit projections / Exception handling",
+    "kind": "deposits"
+  },
+  {
+    "id": "D043",
+    "title": "Deposit projections / Practice exercise",
+    "kind": "deposits"
+  },
+  {
+    "id": "D044",
+    "title": "Service requests / Operating rule",
+    "kind": "support"
+  },
+  {
+    "id": "D045",
+    "title": "Service requests / Worked example",
+    "kind": "support"
+  },
+  {
+    "id": "D046",
+    "title": "Service requests / Input checklist",
+    "kind": "support"
+  },
+  {
+    "id": "D047",
+    "title": "Service requests / Review procedure",
+    "kind": "support"
+  },
+  {
+    "id": "D048",
+    "title": "Service requests / Evidence guide",
+    "kind": "support"
+  },
+  {
+    "id": "D049",
+    "title": "Service requests / Exception handling",
+    "kind": "support"
+  },
+  {
+    "id": "D050",
+    "title": "Service requests / Practice exercise",
+    "kind": "support"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "leave",
+    "title": "Leave management / Operating rule",
+    "body": "Compare requested whole days against the remaining allowance. Approval deducts days once.  Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D002",
+    "kind": "leave",
+    "title": "Leave management / Worked example",
+    "body": "Ask \"Show remaining leave days\". Compare the answer against the signed-in sample record. 14 whole leave days remain. Compare requested whole days against the remaining allowance. Approval deducts days once. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D003",
+    "kind": "leave",
+    "title": "Leave management / Input checklist",
+    "body": "Use only fictional values. Use whole days for leave. Choose a course from the training catalogue for training requests. Compare requested whole days against the remaining allowance. Approval deducts days once. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D004",
+    "kind": "leave",
+    "title": "Leave management / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request leave requires Whole leave days. Compare requested whole days against the remaining allowance. Approval deducts days once. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D005",
+    "kind": "leave",
+    "title": "Leave management / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Compare requested whole days against the remaining allowance. Approval deducts days once. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D006",
+    "kind": "leave",
+    "title": "Leave management / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Compare requested whole days against the remaining allowance. Approval deducts days once. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D007",
+    "kind": "leave",
+    "title": "Leave management / Practice exercise",
+    "body": "Run \"Show remaining leave days\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Compare requested whole days against the remaining allowance. Approval deducts days once. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D008",
+    "kind": "leave",
+    "title": "Leave management / Cross-team exercise",
+    "body": "Combine this question with \"Calculate my net payroll\". Verify both routes, both references and one trace. Compare requested whole days against the remaining allowance. Approval deducts days once. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining leave days"
+  },
+  {
+    "id": "D009",
+    "kind": "payroll",
+    "title": "Payroll summary / Operating rule",
+    "body": "The illustrative net amount equals gross pay minus recorded deductions.  Synthetic employee self-service. Human review is required for changes.",
+    "example": "Calculate my net payroll"
+  },
+  {
+    "id": "D010",
+    "kind": "payroll",
+    "title": "Payroll summary / Worked example",
+    "body": "Ask \"Calculate my net payroll\". Compare the answer against the signed-in sample record. Illustrative net pay INR 76,000. The illustrative net amount equals gross pay minus recorded deductions. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Calculate my net payroll"
+  },
+  {
+    "id": "D011",
+    "kind": "payroll",
+    "title": "Payroll summary / Input checklist",
+    "body": "Use only fictional values. Use whole days for leave. Choose a course from the training catalogue for training requests. The illustrative net amount equals gross pay minus recorded deductions. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Calculate my net payroll"
+  },
+  {
+    "id": "D012",
+    "kind": "payroll",
+    "title": "Payroll summary / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request payslip requires Pay period. The illustrative net amount equals gross pay minus recorded deductions. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Calculate my net payroll"
+  },
+  {
+    "id": "D013",
+    "kind": "payroll",
+    "title": "Payroll summary / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The illustrative net amount equals gross pay minus recorded deductions. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Calculate my net payroll"
+  },
+  {
+    "id": "D014",
+    "kind": "payroll",
+    "title": "Payroll summary / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The illustrative net amount equals gross pay minus recorded deductions. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Calculate my net payroll"
+  },
+  {
+    "id": "D015",
+    "kind": "payroll",
+    "title": "Payroll summary / Practice exercise",
+    "body": "Run \"Calculate my net payroll\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The illustrative net amount equals gross pay minus recorded deductions. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Calculate my net payroll"
+  },
+  {
+    "id": "D016",
+    "kind": "attendance",
+    "title": "Attendance / Operating rule",
+    "body": "The weekly summary compares logged hours with scheduled hours.  Synthetic employee self-service. Human review is required for changes.",
+    "example": "Review attendance hours"
+  },
+  {
+    "id": "D017",
+    "kind": "attendance",
+    "title": "Attendance / Worked example",
+    "body": "Ask \"Review attendance hours\". Compare the answer against the signed-in sample record. 37 of 40 hours logged. Difference -3 hours. The weekly summary compares logged hours with scheduled hours. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Review attendance hours"
+  },
+  {
+    "id": "D018",
+    "kind": "attendance",
+    "title": "Attendance / Input checklist",
+    "body": "Use only fictional values. Use whole days for leave. Choose a course from the training catalogue for training requests. The weekly summary compares logged hours with scheduled hours. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Review attendance hours"
+  },
+  {
+    "id": "D019",
+    "kind": "attendance",
+    "title": "Attendance / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request training requires Course title. The weekly summary compares logged hours with scheduled hours. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Review attendance hours"
+  },
+  {
+    "id": "D020",
+    "kind": "attendance",
+    "title": "Attendance / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The weekly summary compares logged hours with scheduled hours. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Review attendance hours"
+  },
+  {
+    "id": "D021",
+    "kind": "attendance",
+    "title": "Attendance / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The weekly summary compares logged hours with scheduled hours. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Review attendance hours"
+  },
+  {
+    "id": "D022",
+    "kind": "attendance",
+    "title": "Attendance / Practice exercise",
+    "body": "Run \"Review attendance hours\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The weekly summary compares logged hours with scheduled hours. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Review attendance hours"
+  },
+  {
+    "id": "D023",
+    "kind": "benefits",
+    "title": "Benefits desk / Operating rule",
+    "body": "The sample wallet tracks an annual allowance and recorded usage.  Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining benefits"
+  },
+  {
+    "id": "D024",
+    "kind": "benefits",
+    "title": "Benefits desk / Worked example",
+    "body": "Ask \"Show remaining benefits\". Compare the answer against the signed-in sample record. Remaining demo allowance INR 11,500. The sample wallet tracks an annual allowance and recorded usage. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining benefits"
+  },
+  {
+    "id": "D025",
+    "kind": "benefits",
+    "title": "Benefits desk / Input checklist",
+    "body": "Use only fictional values. Use whole days for leave. Choose a course from the training catalogue for training requests. The sample wallet tracks an annual allowance and recorded usage. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining benefits"
+  },
+  {
+    "id": "D026",
+    "kind": "benefits",
+    "title": "Benefits desk / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request leave requires Whole leave days. The sample wallet tracks an annual allowance and recorded usage. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining benefits"
+  },
+  {
+    "id": "D027",
+    "kind": "benefits",
+    "title": "Benefits desk / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The sample wallet tracks an annual allowance and recorded usage. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining benefits"
+  },
+  {
+    "id": "D028",
+    "kind": "benefits",
+    "title": "Benefits desk / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The sample wallet tracks an annual allowance and recorded usage. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining benefits"
+  },
+  {
+    "id": "D029",
+    "kind": "benefits",
+    "title": "Benefits desk / Practice exercise",
+    "body": "Run \"Show remaining benefits\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The sample wallet tracks an annual allowance and recorded usage. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show remaining benefits"
+  },
+  {
+    "id": "D030",
+    "kind": "learning",
+    "title": "Training catalogue / Operating rule",
+    "body": "A manager reviews course requests before enrolment.  Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show training options"
+  },
+  {
+    "id": "D031",
+    "kind": "learning",
+    "title": "Training catalogue / Worked example",
+    "body": "Ask \"Show training options\". Compare the answer against the signed-in sample record. Available courses: Data foundations, Team facilitation. A manager reviews course requests before enrolment. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show training options"
+  },
+  {
+    "id": "D032",
+    "kind": "learning",
+    "title": "Training catalogue / Input checklist",
+    "body": "Use only fictional values. Use whole days for leave. Choose a course from the training catalogue for training requests. A manager reviews course requests before enrolment. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show training options"
+  },
+  {
+    "id": "D033",
+    "kind": "learning",
+    "title": "Training catalogue / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request payslip requires Pay period. A manager reviews course requests before enrolment. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show training options"
+  },
+  {
+    "id": "D034",
+    "kind": "learning",
+    "title": "Training catalogue / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. A manager reviews course requests before enrolment. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show training options"
+  },
+  {
+    "id": "D035",
+    "kind": "learning",
+    "title": "Training catalogue / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. A manager reviews course requests before enrolment. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show training options"
+  },
+  {
+    "id": "D036",
+    "kind": "learning",
+    "title": "Training catalogue / Practice exercise",
+    "body": "Run \"Show training options\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. A manager reviews course requests before enrolment. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Show training options"
+  },
+  {
+    "id": "D037",
+    "kind": "onboarding",
+    "title": "Onboarding / Operating rule",
+    "body": "Check outstanding orientation and equipment tasks with the assigned buddy.  Synthetic employee self-service. Human review is required for changes.",
+    "example": "List onboarding tasks"
+  },
+  {
+    "id": "D038",
+    "kind": "onboarding",
+    "title": "Onboarding / Worked example",
+    "body": "Ask \"List onboarding tasks\". Compare the answer against the signed-in sample record. Outstanding: Collect badge, Meet buddy. Check outstanding orientation and equipment tasks with the assigned buddy. Synthetic employee self-service. Human review is required for changes.",
+    "example": "List onboarding tasks"
+  },
+  {
+    "id": "D039",
+    "kind": "onboarding",
+    "title": "Onboarding / Input checklist",
+    "body": "Use only fictional values. Use whole days for leave. Choose a course from the training catalogue for training requests. Check outstanding orientation and equipment tasks with the assigned buddy. Synthetic employee self-service. Human review is required for changes.",
+    "example": "List onboarding tasks"
+  },
+  {
+    "id": "D040",
+    "kind": "onboarding",
+    "title": "Onboarding / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request training requires Course title. Check outstanding orientation and equipment tasks with the assigned buddy. Synthetic employee self-service. Human review is required for changes.",
+    "example": "List onboarding tasks"
+  },
+  {
+    "id": "D041",
+    "kind": "onboarding",
+    "title": "Onboarding / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Check outstanding orientation and equipment tasks with the assigned buddy. Synthetic employee self-service. Human review is required for changes.",
+    "example": "List onboarding tasks"
+  },
+  {
+    "id": "D042",
+    "kind": "onboarding",
+    "title": "Onboarding / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Check outstanding orientation and equipment tasks with the assigned buddy. Synthetic employee self-service. Human review is required for changes.",
+    "example": "List onboarding tasks"
+  },
+  {
+    "id": "D043",
+    "kind": "onboarding",
+    "title": "Onboarding / Practice exercise",
+    "body": "Run \"List onboarding tasks\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Check outstanding orientation and equipment tasks with the assigned buddy. Synthetic employee self-service. Human review is required for changes.",
+    "example": "List onboarding tasks"
+  },
+  {
+    "id": "D044",
+    "kind": "policy",
+    "title": "Workplace handbook / Operating rule",
+    "body": "Coordinate remote days with the team and record the arrangement in the demo calendar.  Synthetic employee self-service. Human review is required for changes.",
+    "example": "Explain remote work policy"
+  },
+  {
+    "id": "D045",
+    "kind": "policy",
+    "title": "Workplace handbook / Worked example",
+    "body": "Ask \"Explain remote work policy\". Compare the answer against the signed-in sample record. Two coordinated remote days per week. Coordinate remote days with the team and record the arrangement in the demo calendar. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Explain remote work policy"
+  },
+  {
+    "id": "D046",
+    "kind": "policy",
+    "title": "Workplace handbook / Input checklist",
+    "body": "Use only fictional values. Use whole days for leave. Choose a course from the training catalogue for training requests. Coordinate remote days with the team and record the arrangement in the demo calendar. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Explain remote work policy"
+  },
+  {
+    "id": "D047",
+    "kind": "policy",
+    "title": "Workplace handbook / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request leave requires Whole leave days. Coordinate remote days with the team and record the arrangement in the demo calendar. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Explain remote work policy"
+  },
+  {
+    "id": "D048",
+    "kind": "policy",
+    "title": "Workplace handbook / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Coordinate remote days with the team and record the arrangement in the demo calendar. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Explain remote work policy"
+  },
+  {
+    "id": "D049",
+    "kind": "policy",
+    "title": "Workplace handbook / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Coordinate remote days with the team and record the arrangement in the demo calendar. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Explain remote work policy"
+  },
+  {
+    "id": "D050",
+    "kind": "policy",
+    "title": "Workplace handbook / Practice exercise",
+    "body": "Run \"Explain remote work policy\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Coordinate remote days with the team and record the arrangement in the demo calendar. Synthetic employee self-service. Human review is required for changes.",
+    "example": "Explain remote work policy"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "maya": {
+    "catalog": [
+      [
+        "P1",
+        "Orbit headphones",
+        2990,
+        8
+      ],
+      [
+        "P2",
+        "Studio headphones",
+        4990,
+        4
+      ],
+      [
+        "P3",
+        "Travel headphones",
+        3490,
+        3
+      ],
+      [
+        "P4",
+        "Mini speaker",
+        1490,
+        0
+      ],
+      [
+        "P5",
+        "Compact keyboard",
+        1990,
+        9
+      ]
+    ],
+    "orders": {
+      "O101": "Processing",
+      "O102": "Delivered"
+    },
+    "points": 420,
+    "approved_requests": []
+  },
+  "arjun": {
+    "catalog": [
+      [
+        "P1",
+        "Orbit headphones",
+        2990,
+        8
+      ],
+      [
+        "P2",
+        "Studio headphones",
+        4990,
+        4
+      ],
+      [
+        "P3",
+        "Travel headphones",
+        3490,
+        3
+      ],
+      [
+        "P4",
+        "Mini speaker",
+        1490,
+        0
+      ],
+      [
+        "P5",
+        "Compact keyboard",
+        1990,
+        9
+      ]
+    ],
+    "orders": {
+      "O101": "Processing",
+      "O102": "Delivered"
+    },
+    "points": 520,
+    "approved_requests": []
+  },
+  "ops": {
+    "catalog": [
+      [
+        "P1",
+        "Orbit headphones",
+        2990,
+        8
+      ],
+      [
+        "P2",
+        "Studio headphones",
+        4990,
+        4
+      ],
+      [
+        "P3",
+        "Travel headphones",
+        3490,
+        3
+      ],
+      [
+        "P4",
+        "Mini speaker",
+        1490,
+        0
+      ],
+      [
+        "P5",
+        "Compact keyboard",
+        1990,
+        9
+      ]
+    ],
+    "orders": {
+      "O101": "Processing",
+      "O102": "Delivered"
+    },
+    "points": 620,
+    "approved_requests": []
+  }
+}

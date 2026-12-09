@@ -1,0 +1,118 @@
+{
+  "key": "commerce",
+  "title": "E-commerce Product Recommendation and Order Management System",
+  "brand": "Market",
+  "color": "#99492c",
+  "notice": "Synthetic merchandise, inventory and orders. No charges or real deliveries.",
+  "number": 5,
+  "port": 8105,
+  "actions": [
+    "Place demo order",
+    "Request cancellation",
+    "Request return"
+  ],
+  "inputs": [
+    "Product ID for one unit",
+    "Processing order ID",
+    "Delivered order ID"
+  ],
+  "example_detail": "P1",
+  "hint": "Try a product category and one maximum price. Use P1 for a purchase, O101 for cancellation or O102 for return review.",
+  "sample": {
+    "catalog": [
+      [
+        "P1",
+        "Orbit headphones",
+        2990,
+        8
+      ],
+      [
+        "P2",
+        "Studio headphones",
+        4990,
+        4
+      ],
+      [
+        "P3",
+        "Travel headphones",
+        3490,
+        3
+      ],
+      [
+        "P4",
+        "Mini speaker",
+        1490,
+        0
+      ],
+      [
+        "P5",
+        "Compact keyboard",
+        1990,
+        9
+      ]
+    ],
+    "orders": {
+      "O101": "Processing",
+      "O102": "Delivered"
+    },
+    "points": 420
+  },
+  "agents": [
+    {
+      "id": "recommend",
+      "title": "Product recommendations",
+      "keywords": "recommend product shop under headphones speaker keyboard",
+      "rule": "Rank available items by query match within the stated budget, then by price.",
+      "example": "Recommend headphones under 4000",
+      "expected": "Available matches: P1 Orbit headphones INR 2990; P3 Travel headphones INR 3490."
+    },
+    {
+      "id": "orders",
+      "title": "Order tracking",
+      "keywords": "order tracking delivery shipment",
+      "rule": "The order ledger is scoped to the signed-in shopper.",
+      "example": "Track my order",
+      "expected": "Orders: O101 Processing, O102 Delivered."
+    },
+    {
+      "id": "stock",
+      "title": "Inventory",
+      "keywords": "stock availability inventory",
+      "rule": "Available units exclude completed reservations. Approval checks inventory again.",
+      "example": "Check stock availability",
+      "expected": "Units: P1 Orbit headphones 8, P2 Studio headphones 4, P3 Travel headphones 3, P4 Mini speaker 0, P5 Compact keyboard 9."
+    },
+    {
+      "id": "returns",
+      "title": "Returns",
+      "keywords": "return refund exchange",
+      "rule": "Only delivered sample orders can enter return review.",
+      "example": "Explain return eligibility",
+      "expected": "Eligible for simulated return review: O102."
+    },
+    {
+      "id": "rewards",
+      "title": "Rewards",
+      "keywords": "reward point loyalty",
+      "rule": "A hundred demo points correspond to one voucher unit.",
+      "example": "Show my reward points",
+      "expected": "420 points, equivalent to 4 whole demo voucher units."
+    },
+    {
+      "id": "shipping",
+      "title": "Shipping options",
+      "keywords": "shipping courier dispatch",
+      "rule": "The sample standard service takes three to five working days after dispatch.",
+      "example": "Explain shipping options",
+      "expected": "Standard delivery takes three to five working days after dispatch."
+    },
+    {
+      "id": "support",
+      "title": "Customer care",
+      "keywords": "support cancel complaint help",
+      "rule": "Include the order reference when requesting cancellation. Dispatched orders cannot be cancelled.",
+      "example": "Explain cancellation support",
+      "expected": "Choose Request cancellation and enter a processing order ID."
+    }
+  ]
+}

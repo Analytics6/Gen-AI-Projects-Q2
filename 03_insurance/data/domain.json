@@ -1,0 +1,100 @@
+{
+  "key": "insurance",
+  "title": "Insurance Claims Processing Multi-Agent Platform",
+  "brand": "Shelter",
+  "color": "#95532b",
+  "notice": "Illustrative claim estimates only. No coverage decisions or payments.",
+  "number": 3,
+  "port": 8103,
+  "actions": [
+    "File claim notice",
+    "Request evidence review",
+    "Request claim appeal"
+  ],
+  "inputs": [
+    "Incident summary",
+    "Evidence label",
+    "Reason for appeal"
+  ],
+  "example_detail": "Demo luggage damage",
+  "hint": "Use the incident reference in the request and describe only fictional evidence.",
+  "sample": {
+    "reference": "CL-410",
+    "status": "Evidence pending",
+    "loss": 78000,
+    "limit": 60000,
+    "deductible": 5000,
+    "required": [
+      "incident note",
+      "estimate",
+      "photos"
+    ],
+    "received": [
+      "incident note"
+    ],
+    "references": [
+      "CL-410",
+      "CL-410",
+      "CL-500"
+    ],
+    "paid": 0
+  },
+  "agents": [
+    {
+      "id": "claims",
+      "title": "Claim intake",
+      "keywords": "claim loss incident notice",
+      "rule": "Record the incident reference and a short description. A reviewer checks the notice before investigation.",
+      "example": "Track my claim",
+      "expected": "CL-410 is Evidence pending."
+    },
+    {
+      "id": "coverage",
+      "title": "Policy coverage",
+      "keywords": "coverage limit policy",
+      "rule": "Use the fictional schedule to identify the limit. Exclusions still require review.",
+      "example": "Show my coverage limit",
+      "expected": "Fictional schedule limit INR 60,000 before review."
+    },
+    {
+      "id": "estimate",
+      "title": "Settlement estimate",
+      "keywords": "estimate settlement deductible payout",
+      "rule": "Subtract the deductible from the reported loss, floor at zero and cap at the sample limit.",
+      "example": "Estimate my settlement after deductible",
+      "expected": "Illustrative amount INR 60,000. Reported loss 78000, deductible 5000, limit 60000. No entitlement established."
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence checklist",
+      "keywords": "evidence proof document missing",
+      "rule": "Check the incident description, estimate and supporting evidence for gaps.",
+      "example": "What evidence is missing",
+      "expected": "Outstanding: estimate, photos."
+    },
+    {
+      "id": "review",
+      "title": "Review flags",
+      "keywords": "flag duplicate review mismatch",
+      "rule": "Repeated references trigger manual comparison. A flag alone proves nothing.",
+      "example": "Check duplicate flags",
+      "expected": "Repeated references for manual comparison: CL-410."
+    },
+    {
+      "id": "payment",
+      "title": "Disbursement status",
+      "keywords": "payment transfer disbursement",
+      "rule": "A recorded amount is a ledger simulation. No money moves.",
+      "example": "Track payment status",
+      "expected": "Recorded demo payments INR 0."
+    },
+    {
+      "id": "appeals",
+      "title": "Appeal support",
+      "keywords": "appeal dispute help",
+      "rule": "Quote the original case reference and describe what needs reconsideration.",
+      "example": "How do I submit an appeal",
+      "expected": "Request claim appeal and quote CL-410 with the reason for reconsideration."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+services:
+  store:
+    build: .
+    ports: ["127.0.0.1:8103:8000"]
+    volumes: ["state:/state"]
+    environment:
+      FIELD_POSTGRES: ${FIELD_POSTGRES:-}
+      FIELD_LLM: ${FIELD_LLM:-local}
+      FIELD_MODEL: ${FIELD_MODEL:-gpt-4o-mini}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LANGSMITH_TRACING: ${LANGSMITH_TRACING:-false}
+      LANGSMITH_PROJECT: ${LANGSMITH_PROJECT:-insurance}
+      LANGSMITH_API_KEY: ${LANGSMITH_API_KEY:-}
+      MLFLOW_TRACKING_URI: ${MLFLOW_TRACKING_URI:-}
+      MLFLOW_EXPERIMENT_ID: ${MLFLOW_EXPERIMENT_ID:-0}
+volumes:
+  state:
+

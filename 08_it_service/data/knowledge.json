@@ -1,0 +1,352 @@
+[
+  {
+    "id": "D001",
+    "kind": "incidents",
+    "title": "Incident triage / Operating rule",
+    "body": "The local priority matrix combines impact and urgency. A duty manager reviews critical incidents.  Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D002",
+    "kind": "incidents",
+    "title": "Incident triage / Worked example",
+    "body": "Ask \"Calculate incident priority\". Compare the answer against the signed-in sample record. INC-51 Investigating. Priority P2 using impact 3 and urgency 2 on scales of 1 to 3. The local priority matrix combines impact and urgency. A duty manager reviews critical incidents. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D003",
+    "kind": "incidents",
+    "title": "Incident triage / Input checklist",
+    "body": "Use only fictional values. Use fictional service names. Never paste credentials or live incident details. The local priority matrix combines impact and urgency. A duty manager reviews critical incidents. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D004",
+    "kind": "incidents",
+    "title": "Incident triage / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Open incident requires Affected service and symptom. The local priority matrix combines impact and urgency. A duty manager reviews critical incidents. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D005",
+    "kind": "incidents",
+    "title": "Incident triage / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. The local priority matrix combines impact and urgency. A duty manager reviews critical incidents. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D006",
+    "kind": "incidents",
+    "title": "Incident triage / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. The local priority matrix combines impact and urgency. A duty manager reviews critical incidents. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D007",
+    "kind": "incidents",
+    "title": "Incident triage / Practice exercise",
+    "body": "Run \"Calculate incident priority\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. The local priority matrix combines impact and urgency. A duty manager reviews critical incidents. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D008",
+    "kind": "incidents",
+    "title": "Incident triage / Cross-team exercise",
+    "body": "Combine this question with \"How do I request access\". Verify both routes, both references and one trace. The local priority matrix combines impact and urgency. A duty manager reviews critical incidents. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Calculate incident priority"
+  },
+  {
+    "id": "D009",
+    "kind": "access",
+    "title": "Access requests / Operating rule",
+    "body": "Record the requested role and justification. Review never provisions a real account.  Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "How do I request access"
+  },
+  {
+    "id": "D010",
+    "kind": "access",
+    "title": "Access requests / Worked example",
+    "body": "Ask \"How do I request access\". Compare the answer against the signed-in sample record. Submit a role and business justification. Approval only records a simulated decision. Record the requested role and justification. Review never provisions a real account. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "How do I request access"
+  },
+  {
+    "id": "D011",
+    "kind": "access",
+    "title": "Access requests / Input checklist",
+    "body": "Use only fictional values. Use fictional service names. Never paste credentials or live incident details. Record the requested role and justification. Review never provisions a real account. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "How do I request access"
+  },
+  {
+    "id": "D012",
+    "kind": "access",
+    "title": "Access requests / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request access requires Role and business reason. Record the requested role and justification. Review never provisions a real account. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "How do I request access"
+  },
+  {
+    "id": "D013",
+    "kind": "access",
+    "title": "Access requests / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Record the requested role and justification. Review never provisions a real account. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "How do I request access"
+  },
+  {
+    "id": "D014",
+    "kind": "access",
+    "title": "Access requests / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Record the requested role and justification. Review never provisions a real account. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "How do I request access"
+  },
+  {
+    "id": "D015",
+    "kind": "access",
+    "title": "Access requests / Practice exercise",
+    "body": "Run \"How do I request access\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Record the requested role and justification. Review never provisions a real account. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "How do I request access"
+  },
+  {
+    "id": "D016",
+    "kind": "sla",
+    "title": "SLA monitoring / Operating rule",
+    "body": "Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work.  Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check remaining SLA minutes"
+  },
+  {
+    "id": "D017",
+    "kind": "sla",
+    "title": "SLA monitoring / Worked example",
+    "body": "Ask \"Check remaining SLA minutes\". Compare the answer against the signed-in sample record. Signed SLA minutes remaining 45. Negative means overdue. Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check remaining SLA minutes"
+  },
+  {
+    "id": "D018",
+    "kind": "sla",
+    "title": "SLA monitoring / Input checklist",
+    "body": "Use only fictional values. Use fictional service names. Never paste credentials or live incident details. Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check remaining SLA minutes"
+  },
+  {
+    "id": "D019",
+    "kind": "sla",
+    "title": "SLA monitoring / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request incident resolution requires Incident ID. Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check remaining SLA minutes"
+  },
+  {
+    "id": "D020",
+    "kind": "sla",
+    "title": "SLA monitoring / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check remaining SLA minutes"
+  },
+  {
+    "id": "D021",
+    "kind": "sla",
+    "title": "SLA monitoring / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check remaining SLA minutes"
+  },
+  {
+    "id": "D022",
+    "kind": "sla",
+    "title": "SLA monitoring / Practice exercise",
+    "body": "Run \"Check remaining SLA minutes\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Subtract elapsed service minutes from the fictional target. Negative values indicate overdue work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check remaining SLA minutes"
+  },
+  {
+    "id": "D023",
+    "kind": "assets",
+    "title": "Asset register / Operating rule",
+    "body": "Only assigned demonstration equipment is visible.  Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "List my assigned assets"
+  },
+  {
+    "id": "D024",
+    "kind": "assets",
+    "title": "Asset register / Worked example",
+    "body": "Ask \"List my assigned assets\". Compare the answer against the signed-in sample record. Assigned: LT-81, Dock-22. Only assigned demonstration equipment is visible. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "List my assigned assets"
+  },
+  {
+    "id": "D025",
+    "kind": "assets",
+    "title": "Asset register / Input checklist",
+    "body": "Use only fictional values. Use fictional service names. Never paste credentials or live incident details. Only assigned demonstration equipment is visible. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "List my assigned assets"
+  },
+  {
+    "id": "D026",
+    "kind": "assets",
+    "title": "Asset register / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Open incident requires Affected service and symptom. Only assigned demonstration equipment is visible. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "List my assigned assets"
+  },
+  {
+    "id": "D027",
+    "kind": "assets",
+    "title": "Asset register / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Only assigned demonstration equipment is visible. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "List my assigned assets"
+  },
+  {
+    "id": "D028",
+    "kind": "assets",
+    "title": "Asset register / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Only assigned demonstration equipment is visible. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "List my assigned assets"
+  },
+  {
+    "id": "D029",
+    "kind": "assets",
+    "title": "Asset register / Practice exercise",
+    "body": "Run \"List my assigned assets\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Only assigned demonstration equipment is visible. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "List my assigned assets"
+  },
+  {
+    "id": "D030",
+    "kind": "knowledge",
+    "title": "Knowledge desk / Operating rule",
+    "body": "Check the approved client status and network availability. Record the displayed error code for the desk.  Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Help troubleshoot VPN connectivity"
+  },
+  {
+    "id": "D031",
+    "kind": "knowledge",
+    "title": "Knowledge desk / Worked example",
+    "body": "Ask \"Help troubleshoot VPN connectivity\". Compare the answer against the signed-in sample record. Record the client status and error code. If connectivity is still affected, open an incident. Check the approved client status and network availability. Record the displayed error code for the desk. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Help troubleshoot VPN connectivity"
+  },
+  {
+    "id": "D032",
+    "kind": "knowledge",
+    "title": "Knowledge desk / Input checklist",
+    "body": "Use only fictional values. Use fictional service names. Never paste credentials or live incident details. Check the approved client status and network availability. Record the displayed error code for the desk. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Help troubleshoot VPN connectivity"
+  },
+  {
+    "id": "D033",
+    "kind": "knowledge",
+    "title": "Knowledge desk / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request access requires Role and business reason. Check the approved client status and network availability. Record the displayed error code for the desk. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Help troubleshoot VPN connectivity"
+  },
+  {
+    "id": "D034",
+    "kind": "knowledge",
+    "title": "Knowledge desk / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Check the approved client status and network availability. Record the displayed error code for the desk. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Help troubleshoot VPN connectivity"
+  },
+  {
+    "id": "D035",
+    "kind": "knowledge",
+    "title": "Knowledge desk / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Check the approved client status and network availability. Record the displayed error code for the desk. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Help troubleshoot VPN connectivity"
+  },
+  {
+    "id": "D036",
+    "kind": "knowledge",
+    "title": "Knowledge desk / Practice exercise",
+    "body": "Run \"Help troubleshoot VPN connectivity\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Check the approved client status and network availability. Record the displayed error code for the desk. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Help troubleshoot VPN connectivity"
+  },
+  {
+    "id": "D037",
+    "kind": "changes",
+    "title": "Change calendar / Operating rule",
+    "body": "Identify overlapping maintenance windows before scheduling work.  Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check maintenance overlap"
+  },
+  {
+    "id": "D038",
+    "kind": "changes",
+    "title": "Change calendar / Worked example",
+    "body": "Ask \"Check maintenance overlap\". Compare the answer against the signed-in sample record. Overlapping hour windows: [([10, 13], [12, 14])] Identify overlapping maintenance windows before scheduling work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check maintenance overlap"
+  },
+  {
+    "id": "D039",
+    "kind": "changes",
+    "title": "Change calendar / Input checklist",
+    "body": "Use only fictional values. Use fictional service names. Never paste credentials or live incident details. Identify overlapping maintenance windows before scheduling work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check maintenance overlap"
+  },
+  {
+    "id": "D040",
+    "kind": "changes",
+    "title": "Change calendar / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Request incident resolution requires Incident ID. Identify overlapping maintenance windows before scheduling work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check maintenance overlap"
+  },
+  {
+    "id": "D041",
+    "kind": "changes",
+    "title": "Change calendar / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Identify overlapping maintenance windows before scheduling work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check maintenance overlap"
+  },
+  {
+    "id": "D042",
+    "kind": "changes",
+    "title": "Change calendar / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Identify overlapping maintenance windows before scheduling work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check maintenance overlap"
+  },
+  {
+    "id": "D043",
+    "kind": "changes",
+    "title": "Change calendar / Practice exercise",
+    "body": "Run \"Check maintenance overlap\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Identify overlapping maintenance windows before scheduling work. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Check maintenance overlap"
+  },
+  {
+    "id": "D044",
+    "kind": "problems",
+    "title": "Recurring problems / Operating rule",
+    "body": "Group related incidents by service and identify the highest count for investigation.  Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Find recurring problems"
+  },
+  {
+    "id": "D045",
+    "kind": "problems",
+    "title": "Recurring problems / Worked example",
+    "body": "Ask \"Find recurring problems\". Compare the answer against the signed-in sample record. Most frequent service: VPN 7 incidents. Group related incidents by service and identify the highest count for investigation. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Find recurring problems"
+  },
+  {
+    "id": "D046",
+    "kind": "problems",
+    "title": "Recurring problems / Input checklist",
+    "body": "Use only fictional values. Use fictional service names. Never paste credentials or live incident details. Group related incidents by service and identify the highest count for investigation. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Find recurring problems"
+  },
+  {
+    "id": "D047",
+    "kind": "problems",
+    "title": "Recurring problems / Review procedure",
+    "body": "Choose Requests, enter the requested detail and confirm. A separate staff account reviews the pending record. Open incident requires Affected service and symptom. Group related incidents by service and identify the highest count for investigation. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Find recurring problems"
+  },
+  {
+    "id": "D048",
+    "kind": "problems",
+    "title": "Recurring problems / Evidence guide",
+    "body": "The account snapshot supplies changing values. This handbook supplies the method. Compare the cited page, record and trace before relying on a result. Group related incidents by service and identify the highest count for investigation. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Find recurring problems"
+  },
+  {
+    "id": "D049",
+    "kind": "problems",
+    "title": "Recurring problems / Exception handling",
+    "body": "If a value is absent or an input fails validation, check units and retry with the worked example. Escalate uncertain interpretations to a reviewer. Group related incidents by service and identify the highest count for investigation. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Find recurring problems"
+  },
+  {
+    "id": "D050",
+    "kind": "problems",
+    "title": "Recurring problems / Practice exercise",
+    "body": "Run \"Find recurring problems\" as both sample users. Identify the selected specialist, compare the underlying records and explain whether the result should differ. Group related incidents by service and identify the highest count for investigation. Local incident simulation. No device commands, account changes or external notifications.",
+    "example": "Find recurring problems"
+  }
+]

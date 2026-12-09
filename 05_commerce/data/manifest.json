@@ -1,0 +1,252 @@
+[
+  {
+    "id": "D001",
+    "title": "Product recommendations / Operating rule",
+    "kind": "recommend"
+  },
+  {
+    "id": "D002",
+    "title": "Product recommendations / Worked example",
+    "kind": "recommend"
+  },
+  {
+    "id": "D003",
+    "title": "Product recommendations / Input checklist",
+    "kind": "recommend"
+  },
+  {
+    "id": "D004",
+    "title": "Product recommendations / Review procedure",
+    "kind": "recommend"
+  },
+  {
+    "id": "D005",
+    "title": "Product recommendations / Evidence guide",
+    "kind": "recommend"
+  },
+  {
+    "id": "D006",
+    "title": "Product recommendations / Exception handling",
+    "kind": "recommend"
+  },
+  {
+    "id": "D007",
+    "title": "Product recommendations / Practice exercise",
+    "kind": "recommend"
+  },
+  {
+    "id": "D008",
+    "title": "Product recommendations / Cross-team exercise",
+    "kind": "recommend"
+  },
+  {
+    "id": "D009",
+    "title": "Order tracking / Operating rule",
+    "kind": "orders"
+  },
+  {
+    "id": "D010",
+    "title": "Order tracking / Worked example",
+    "kind": "orders"
+  },
+  {
+    "id": "D011",
+    "title": "Order tracking / Input checklist",
+    "kind": "orders"
+  },
+  {
+    "id": "D012",
+    "title": "Order tracking / Review procedure",
+    "kind": "orders"
+  },
+  {
+    "id": "D013",
+    "title": "Order tracking / Evidence guide",
+    "kind": "orders"
+  },
+  {
+    "id": "D014",
+    "title": "Order tracking / Exception handling",
+    "kind": "orders"
+  },
+  {
+    "id": "D015",
+    "title": "Order tracking / Practice exercise",
+    "kind": "orders"
+  },
+  {
+    "id": "D016",
+    "title": "Inventory / Operating rule",
+    "kind": "stock"
+  },
+  {
+    "id": "D017",
+    "title": "Inventory / Worked example",
+    "kind": "stock"
+  },
+  {
+    "id": "D018",
+    "title": "Inventory / Input checklist",
+    "kind": "stock"
+  },
+  {
+    "id": "D019",
+    "title": "Inventory / Review procedure",
+    "kind": "stock"
+  },
+  {
+    "id": "D020",
+    "title": "Inventory / Evidence guide",
+    "kind": "stock"
+  },
+  {
+    "id": "D021",
+    "title": "Inventory / Exception handling",
+    "kind": "stock"
+  },
+  {
+    "id": "D022",
+    "title": "Inventory / Practice exercise",
+    "kind": "stock"
+  },
+  {
+    "id": "D023",
+    "title": "Returns / Operating rule",
+    "kind": "returns"
+  },
+  {
+    "id": "D024",
+    "title": "Returns / Worked example",
+    "kind": "returns"
+  },
+  {
+    "id": "D025",
+    "title": "Returns / Input checklist",
+    "kind": "returns"
+  },
+  {
+    "id": "D026",
+    "title": "Returns / Review procedure",
+    "kind": "returns"
+  },
+  {
+    "id": "D027",
+    "title": "Returns / Evidence guide",
+    "kind": "returns"
+  },
+  {
+    "id": "D028",
+    "title": "Returns / Exception handling",
+    "kind": "returns"
+  },
+  {
+    "id": "D029",
+    "title": "Returns / Practice exercise",
+    "kind": "returns"
+  },
+  {
+    "id": "D030",
+    "title": "Rewards / Operating rule",
+    "kind": "rewards"
+  },
+  {
+    "id": "D031",
+    "title": "Rewards / Worked example",
+    "kind": "rewards"
+  },
+  {
+    "id": "D032",
+    "title": "Rewards / Input checklist",
+    "kind": "rewards"
+  },
+  {
+    "id": "D033",
+    "title": "Rewards / Review procedure",
+    "kind": "rewards"
+  },
+  {
+    "id": "D034",
+    "title": "Rewards / Evidence guide",
+    "kind": "rewards"
+  },
+  {
+    "id": "D035",
+    "title": "Rewards / Exception handling",
+    "kind": "rewards"
+  },
+  {
+    "id": "D036",
+    "title": "Rewards / Practice exercise",
+    "kind": "rewards"
+  },
+  {
+    "id": "D037",
+    "title": "Shipping options / Operating rule",
+    "kind": "shipping"
+  },
+  {
+    "id": "D038",
+    "title": "Shipping options / Worked example",
+    "kind": "shipping"
+  },
+  {
+    "id": "D039",
+    "title": "Shipping options / Input checklist",
+    "kind": "shipping"
+  },
+  {
+    "id": "D040",
+    "title": "Shipping options / Review procedure",
+    "kind": "shipping"
+  },
+  {
+    "id": "D041",
+    "title": "Shipping options / Evidence guide",
+    "kind": "shipping"
+  },
+  {
+    "id": "D042",
+    "title": "Shipping options / Exception handling",
+    "kind": "shipping"
+  },
+  {
+    "id": "D043",
+    "title": "Shipping options / Practice exercise",
+    "kind": "shipping"
+  },
+  {
+    "id": "D044",
+    "title": "Customer care / Operating rule",
+    "kind": "support"
+  },
+  {
+    "id": "D045",
+    "title": "Customer care / Worked example",
+    "kind": "support"
+  },
+  {
+    "id": "D046",
+    "title": "Customer care / Input checklist",
+    "kind": "support"
+  },
+  {
+    "id": "D047",
+    "title": "Customer care / Review procedure",
+    "kind": "support"
+  },
+  {
+    "id": "D048",
+    "title": "Customer care / Evidence guide",
+    "kind": "support"
+  },
+  {
+    "id": "D049",
+    "title": "Customer care / Exception handling",
+    "kind": "support"
+  },
+  {
+    "id": "D050",
+    "title": "Customer care / Practice exercise",
+    "kind": "support"
+  }
+]

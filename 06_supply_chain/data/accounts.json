@@ -1,0 +1,104 @@
+{
+  "maya": {
+    "sku": "W-21",
+    "daily": [
+      18,
+      22,
+      20,
+      23,
+      17,
+      21,
+      19
+    ],
+    "lead": 5,
+    "review": 3,
+    "safety": 30,
+    "stock": 75,
+    "inbound": 25,
+    "vendors": {
+      "North": [
+        47,
+        50
+      ],
+      "East": [
+        35,
+        40
+      ]
+    },
+    "scheduled": 7,
+    "projected": 9,
+    "rejected": 4,
+    "inspected": 200,
+    "cost": 80,
+    "carrying": 0.18,
+    "approved_requests": []
+  },
+  "arjun": {
+    "sku": "W-21",
+    "daily": [
+      18,
+      22,
+      20,
+      23,
+      17,
+      21,
+      19
+    ],
+    "lead": 5,
+    "review": 3,
+    "safety": 30,
+    "stock": 85,
+    "inbound": 25,
+    "vendors": {
+      "North": [
+        47,
+        50
+      ],
+      "East": [
+        35,
+        40
+      ]
+    },
+    "scheduled": 7,
+    "projected": 9,
+    "rejected": 4,
+    "inspected": 200,
+    "cost": 80,
+    "carrying": 0.18,
+    "approved_requests": []
+  },
+  "ops": {
+    "sku": "W-21",
+    "daily": [
+      18,
+      22,
+      20,
+      23,
+      17,
+      21,
+      19
+    ],
+    "lead": 5,
+    "review": 3,
+    "safety": 30,
+    "stock": 95,
+    "inbound": 25,
+    "vendors": {
+      "North": [
+        47,
+        50
+      ],
+      "East": [
+        35,
+        40
+      ]
+    },
+    "scheduled": 7,
+    "projected": 9,
+    "rejected": 4,
+    "inspected": 200,
+    "cost": 80,
+    "carrying": 0.18,
+    "approved_requests": []
+  }
+}

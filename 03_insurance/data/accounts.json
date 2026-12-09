@@ -1,0 +1,68 @@
+{
+  "maya": {
+    "reference": "CL-410",
+    "status": "Evidence pending",
+    "loss": 78000,
+    "limit": 60000,
+    "deductible": 5000,
+    "required": [
+      "incident note",
+      "estimate",
+      "photos"
+    ],
+    "received": [
+      "incident note"
+    ],
+    "references": [
+      "CL-410",
+      "CL-410",
+      "CL-500"
+    ],
+    "paid": 0,
+    "approved_requests": []
+  },
+  "arjun": {
+    "reference": "CL-410",
+    "status": "Evidence pending",
+    "loss": 81000,
+    "limit": 60000,
+    "deductible": 5000,
+    "required": [
+      "incident note",
+      "estimate",
+      "photos"
+    ],
+    "received": [
+      "incident note"
+    ],
+    "references": [
+      "CL-410",
+      "CL-410",
+      "CL-500"
+    ],
+    "paid": 0,
+    "approved_requests": []
+  },
+  "ops": {
+    "reference": "CL-410",
+    "status": "Evidence pending",
+    "loss": 84000,
+    "limit": 60000,
+    "deductible": 5000,
+    "required": [
+      "incident note",
+      "estimate",
+      "photos"
+    ],
+    "received": [
+      "incident note"
+    ],
+    "references": [
+      "CL-410",
+      "CL-410",
+      "CL-500"
+    ],
+    "paid": 0,
+    "approved_requests": []
+  }
+}
